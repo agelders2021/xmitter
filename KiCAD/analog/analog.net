@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "C:\\Users\\AlAnd\\Git Backed Projects\\xmitter\\KiCAD\\analog\\analog.kicad_sch")
-		(date "2026-11-24T20:21:45")
+		(date "2026-11-28T15:47:25")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -2217,12 +2217,12 @@
 		(comp
 			(ref "Q10")
 			(value "2N7000")
-			(footprint "Package_TO_SOT_THT:TO-92_Inline")
+			(footprint "Package_TO_SOT_THT:TO-92_Inline_Wide")
 			(datasheet "https://www.vishay.com/docs/70226/70226.pdf")
 			(description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
 			(fields
 				(field
-					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline_Wide")
 				(field
 					(name "Datasheet") "https://www.vishay.com/docs/70226/70226.pdf")
 				(field
@@ -6010,60 +6010,6 @@
 			)
 		)
 		(comp
-			(ref "C33")
-			(value "100nF 50V")
-			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
-			(description "Unpolarized capacitor")
-			(fields
-				(field
-					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Unpolarized capacitor")
-			)
-			(libsource
-				(lib "Device")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Sheetname")
-				(value "Front_Panel")
-			)
-			(property
-				(name "Sheetfile")
-				(value "front_panel.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/Front_Panel/")
-				(tstamps "/19629655-940a-4a8c-badf-c4a5b1597dfd/")
-			)
-			(tstamps "0e4c9d51-7d8e-453c-80ef-9489bdf60749")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "C34")
 			(value "100nF 50V")
 			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
@@ -6157,276 +6103,6 @@
 				(tstamps "/19629655-940a-4a8c-badf-c4a5b1597dfd/")
 			)
 			(tstamps "f28f2805-f483-4b8c-b079-cc139174ce12")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C38")
-			(value "10uF 35V")
-			(footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
-			(description "Polarized capacitor")
-			(fields
-				(field
-					(name "Footprint") "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Polarized capacitor")
-			)
-			(libsource
-				(lib "Device")
-				(part "C_Polarized")
-				(description "Polarized capacitor")
-			)
-			(property
-				(name "Sheetname")
-				(value "Front_Panel")
-			)
-			(property
-				(name "Sheetfile")
-				(value "front_panel.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "CP_*")
-			)
-			(sheetpath
-				(names "/Front_Panel/")
-				(tstamps "/19629655-940a-4a8c-badf-c4a5b1597dfd/")
-			)
-			(tstamps "edf39127-9c0f-4941-8bb4-94f2673b4812")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C45")
-			(value "10uF 35V")
-			(footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
-			(description "Polarized capacitor")
-			(fields
-				(field
-					(name "Footprint") "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Polarized capacitor")
-			)
-			(libsource
-				(lib "Device")
-				(part "C_Polarized")
-				(description "Polarized capacitor")
-			)
-			(property
-				(name "Sheetname")
-				(value "Front_Panel")
-			)
-			(property
-				(name "Sheetfile")
-				(value "front_panel.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "CP_*")
-			)
-			(sheetpath
-				(names "/Front_Panel/")
-				(tstamps "/19629655-940a-4a8c-badf-c4a5b1597dfd/")
-			)
-			(tstamps "dec9c06f-f9e6-4c3c-97fd-9c53a64764ff")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C46")
-			(value "100nF 50V")
-			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
-			(description "Unpolarized capacitor")
-			(fields
-				(field
-					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Unpolarized capacitor")
-			)
-			(libsource
-				(lib "Device")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Sheetname")
-				(value "Front_Panel")
-			)
-			(property
-				(name "Sheetfile")
-				(value "front_panel.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/Front_Panel/")
-				(tstamps "/19629655-940a-4a8c-badf-c4a5b1597dfd/")
-			)
-			(tstamps "b182b469-28c8-4b30-a78d-d1e7faec9945")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C54")
-			(value "100nF 50V")
-			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
-			(description "Unpolarized capacitor")
-			(fields
-				(field
-					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Unpolarized capacitor")
-			)
-			(libsource
-				(lib "Device")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Sheetname")
-				(value "Front_Panel")
-			)
-			(property
-				(name "Sheetfile")
-				(value "front_panel.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/Front_Panel/")
-				(tstamps "/19629655-940a-4a8c-badf-c4a5b1597dfd/")
-			)
-			(tstamps "bfb16e2a-85bd-4160-bde1-16e432122fbd")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C55")
-			(value "10uF 35V")
-			(footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
-			(description "Polarized capacitor")
-			(fields
-				(field
-					(name "Footprint") "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Polarized capacitor")
-			)
-			(libsource
-				(lib "Device")
-				(part "C_Polarized")
-				(description "Polarized capacitor")
-			)
-			(property
-				(name "Sheetname")
-				(value "Front_Panel")
-			)
-			(property
-				(name "Sheetfile")
-				(value "front_panel.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "CP_*")
-			)
-			(sheetpath
-				(names "/Front_Panel/")
-				(tstamps "/19629655-940a-4a8c-badf-c4a5b1597dfd/")
-			)
-			(tstamps "2fca217a-1b4b-44cc-8dcd-cd2a7187b0b2")
 			(units
 				(unit
 					(name "A")
@@ -6675,419 +6351,6 @@
 						)
 						(pin
 							(num "3")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "J17")
-			(value "Conn_01x05_Pin")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical")
-			(description "Generic connector, single row, 01x05, script generated")
-			(fields
-				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Generic connector, single row, 01x05, script generated")
-			)
-			(libsource
-				(lib "Connector")
-				(part "Conn_01x05_Pin")
-				(description "Generic connector, single row, 01x05, script generated")
-			)
-			(property
-				(name "Sheetname")
-				(value "Front_Panel")
-			)
-			(property
-				(name "Sheetfile")
-				(value "front_panel.kicad_sch")
-			)
-			(property
-				(name "dnp")
-			)
-			(property
-				(name "ki_keywords")
-				(value "connector")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Connector*:*_1x??_*")
-			)
-			(sheetpath
-				(names "/Front_Panel/")
-				(tstamps "/19629655-940a-4a8c-badf-c4a5b1597dfd/")
-			)
-			(tstamps "147b1def-89d3-4ec8-9e03-e4ccd37549b3")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "4")
-						)
-						(pin
-							(num "5")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "J18")
-			(value "Conn_01x06_Pin")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical")
-			(description "Generic connector, single row, 01x06, script generated")
-			(fields
-				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Generic connector, single row, 01x06, script generated")
-			)
-			(libsource
-				(lib "Connector")
-				(part "Conn_01x06_Pin")
-				(description "Generic connector, single row, 01x06, script generated")
-			)
-			(property
-				(name "Sheetname")
-				(value "Front_Panel")
-			)
-			(property
-				(name "Sheetfile")
-				(value "front_panel.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "connector")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Connector*:*_1x??_*")
-			)
-			(sheetpath
-				(names "/Front_Panel/")
-				(tstamps "/19629655-940a-4a8c-badf-c4a5b1597dfd/")
-			)
-			(tstamps "29a23153-38e9-45bf-8599-e9a08ee587c1")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "4")
-						)
-						(pin
-							(num "5")
-						)
-						(pin
-							(num "6")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "LCD1")
-			(value "LCD_WH2004A")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x18_P2.54mm_Vertical")
-			(datasheet "https://www.adafruit.com/product/498")
-			(description "Winstar WH2004A-CFH-JT# 20x4 character LCD (Adafruit #498). HD44780 compatible, FSTN Positive Transflective, RGB common-anode LED backlight. 4-bit or 8-bit parallel. External 10-20k contrast pot on V0. Pins: 1=VSS, 2=VDD, 3=V0, 4=RS, 5=RW, 6=E, 7-14=DB0-DB7, 15=A (backlight anode), 16=R (cathode), 17=G, 18=B.")
-			(fields
-				(field
-					(name "Manufacturer") "Winstar")
-				(field
-					(name "MPN") "WH2004A-CFH-JT# / Adafruit #498")
-				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x18_P2.54mm_Vertical")
-				(field
-					(name "Datasheet") "https://www.adafruit.com/product/498")
-				(field
-					(name "Description") "Winstar WH2004A-CFH-JT# 20x4 character LCD (Adafruit #498). HD44780 compatible, FSTN Positive Transflective, RGB common-anode LED backlight. 4-bit or 8-bit parallel. External 10-20k contrast pot on V0. Pins: 1=VSS, 2=VDD, 3=V0, 4=RS, 5=RW, 6=E, 7-14=DB0-DB7, 15=A (backlight anode), 16=R (cathode), 17=G, 18=B.")
-			)
-			(libsource
-				(lib "xmitter")
-				(part "LCD_WH2004A")
-				(description "Winstar WH2004A-CFH-JT# 20x4 character LCD (Adafruit #498). HD44780 compatible, FSTN Positive Transflective, RGB common-anode LED backlight. 4-bit or 8-bit parallel. External 10-20k contrast pot on V0. Pins: 1=VSS, 2=VDD, 3=V0, 4=RS, 5=RW, 6=E, 7-14=DB0-DB7, 15=A (backlight anode), 16=R (cathode), 17=G, 18=B.")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Winstar")
-			)
-			(property
-				(name "MPN")
-				(value "WH2004A-CFH-JT# / Adafruit #498")
-			)
-			(property
-				(name "Sheetname")
-				(value "Front_Panel")
-			)
-			(property
-				(name "Sheetfile")
-				(value "front_panel.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "LCD 20x4 character HD44780 RGB backlight Winstar WH2004A Adafruit 498 FSTN")
-			)
-			(sheetpath
-				(names "/Front_Panel/")
-				(tstamps "/19629655-940a-4a8c-badf-c4a5b1597dfd/")
-			)
-			(tstamps "b814cee2-b0b3-4e0d-85f9-195ca43ad55b")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "4")
-						)
-						(pin
-							(num "5")
-						)
-						(pin
-							(num "6")
-						)
-						(pin
-							(num "7")
-						)
-						(pin
-							(num "8")
-						)
-						(pin
-							(num "9")
-						)
-						(pin
-							(num "10")
-						)
-						(pin
-							(num "11")
-						)
-						(pin
-							(num "12")
-						)
-						(pin
-							(num "13")
-						)
-						(pin
-							(num "14")
-						)
-						(pin
-							(num "15")
-						)
-						(pin
-							(num "16")
-						)
-						(pin
-							(num "17")
-						)
-						(pin
-							(num "18")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "Q1")
-			(value "2N7000")
-			(footprint "Package_TO_SOT_THT:TO-92_Inline_Wide")
-			(datasheet "https://www.vishay.com/docs/70226/70226.pdf")
-			(description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
-			(fields
-				(field
-					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline_Wide")
-				(field
-					(name "Datasheet") "https://www.vishay.com/docs/70226/70226.pdf")
-				(field
-					(name "Description") "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
-			)
-			(libsource
-				(lib "Transistor_FET")
-				(part "2N7000")
-				(description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
-			)
-			(property
-				(name "Sheetname")
-				(value "Front_Panel")
-			)
-			(property
-				(name "Sheetfile")
-				(value "front_panel.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "N-Channel MOSFET Logic-Level")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "TO?92*")
-			)
-			(sheetpath
-				(names "/Front_Panel/")
-				(tstamps "/19629655-940a-4a8c-badf-c4a5b1597dfd/")
-			)
-			(tstamps "bc62c677-a68f-4fd0-b8c5-d54494106933")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "Q3")
-			(value "2N7000")
-			(footprint "Package_TO_SOT_THT:TO-92_Inline_Wide")
-			(datasheet "https://www.vishay.com/docs/70226/70226.pdf")
-			(description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
-			(fields
-				(field
-					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline_Wide")
-				(field
-					(name "Datasheet") "https://www.vishay.com/docs/70226/70226.pdf")
-				(field
-					(name "Description") "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
-			)
-			(libsource
-				(lib "Transistor_FET")
-				(part "2N7000")
-				(description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
-			)
-			(property
-				(name "Sheetname")
-				(value "Front_Panel")
-			)
-			(property
-				(name "Sheetfile")
-				(value "front_panel.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "N-Channel MOSFET Logic-Level")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "TO?92*")
-			)
-			(sheetpath
-				(names "/Front_Panel/")
-				(tstamps "/19629655-940a-4a8c-badf-c4a5b1597dfd/")
-			)
-			(tstamps "0b991ff7-a30a-4217-aaaa-e7f948cd0a19")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "Q4")
-			(value "2N7000")
-			(footprint "Package_TO_SOT_THT:TO-92_Inline_Wide")
-			(datasheet "https://www.vishay.com/docs/70226/70226.pdf")
-			(description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
-			(fields
-				(field
-					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline_Wide")
-				(field
-					(name "Datasheet") "https://www.vishay.com/docs/70226/70226.pdf")
-				(field
-					(name "Description") "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
-			)
-			(libsource
-				(lib "Transistor_FET")
-				(part "2N7000")
-				(description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
-			)
-			(property
-				(name "Sheetname")
-				(value "Front_Panel")
-			)
-			(property
-				(name "Sheetfile")
-				(value "front_panel.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "N-Channel MOSFET Logic-Level")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "TO?92*")
-			)
-			(sheetpath
-				(names "/Front_Panel/")
-				(tstamps "/19629655-940a-4a8c-badf-c4a5b1597dfd/")
-			)
-			(tstamps "b700f4fd-a111-4c7d-be3f-ba25cb393a26")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "1")
 						)
 					)
 				)
@@ -7544,177 +6807,6 @@
 			)
 		)
 		(comp
-			(ref "R49")
-			(value "0R")
-			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
-			(description "Resistor, US symbol")
-			(fields
-				(field
-					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Resistor, US symbol")
-			)
-			(libsource
-				(lib "Device")
-				(part "R_US")
-				(description "Resistor, US symbol")
-			)
-			(property
-				(name "Sheetname")
-				(value "Front_Panel")
-			)
-			(property
-				(name "Sheetfile")
-				(value "front_panel.kicad_sch")
-			)
-			(property
-				(name "dnp")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/Front_Panel/")
-				(tstamps "/19629655-940a-4a8c-badf-c4a5b1597dfd/")
-			)
-			(tstamps "e0e191ad-75e5-4f09-a446-4dc61bed0b17")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R50")
-			(value "0R")
-			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
-			(description "Resistor, US symbol")
-			(fields
-				(field
-					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Resistor, US symbol")
-			)
-			(libsource
-				(lib "Device")
-				(part "R_US")
-				(description "Resistor, US symbol")
-			)
-			(property
-				(name "Sheetname")
-				(value "Front_Panel")
-			)
-			(property
-				(name "Sheetfile")
-				(value "front_panel.kicad_sch")
-			)
-			(property
-				(name "dnp")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/Front_Panel/")
-				(tstamps "/19629655-940a-4a8c-badf-c4a5b1597dfd/")
-			)
-			(tstamps "4671e6ff-e9c4-4e74-9b2d-8130b66a831f")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R51")
-			(value "0R")
-			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
-			(description "Resistor, US symbol")
-			(fields
-				(field
-					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Resistor, US symbol")
-			)
-			(libsource
-				(lib "Device")
-				(part "R_US")
-				(description "Resistor, US symbol")
-			)
-			(property
-				(name "Sheetname")
-				(value "Front_Panel")
-			)
-			(property
-				(name "Sheetfile")
-				(value "front_panel.kicad_sch")
-			)
-			(property
-				(name "dnp")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/Front_Panel/")
-				(tstamps "/19629655-940a-4a8c-badf-c4a5b1597dfd/")
-			)
-			(tstamps "fe5d1de1-a335-40fe-ab19-53467a1a4adf")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "R52")
 			(value "330R")
 			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
@@ -7808,168 +6900,6 @@
 				(tstamps "/19629655-940a-4a8c-badf-c4a5b1597dfd/")
 			)
 			(tstamps "a1a752ba-7163-4996-8da0-d7751d597622")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R54")
-			(value "200R")
-			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
-			(description "Resistor, US symbol")
-			(fields
-				(field
-					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Resistor, US symbol")
-			)
-			(libsource
-				(lib "Device")
-				(part "R_US")
-				(description "Resistor, US symbol")
-			)
-			(property
-				(name "Sheetname")
-				(value "Front_Panel")
-			)
-			(property
-				(name "Sheetfile")
-				(value "front_panel.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/Front_Panel/")
-				(tstamps "/19629655-940a-4a8c-badf-c4a5b1597dfd/")
-			)
-			(tstamps "07a64876-34d5-4fee-95cf-a24f20b65bfe")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R55")
-			(value "120R")
-			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
-			(description "Resistor, US symbol")
-			(fields
-				(field
-					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Resistor, US symbol")
-			)
-			(libsource
-				(lib "Device")
-				(part "R_US")
-				(description "Resistor, US symbol")
-			)
-			(property
-				(name "Sheetname")
-				(value "Front_Panel")
-			)
-			(property
-				(name "Sheetfile")
-				(value "front_panel.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/Front_Panel/")
-				(tstamps "/19629655-940a-4a8c-badf-c4a5b1597dfd/")
-			)
-			(tstamps "0df1c596-c361-4f9a-936d-5414372cdf5a")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R56")
-			(value "120R")
-			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
-			(description "Resistor, US symbol")
-			(fields
-				(field
-					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Resistor, US symbol")
-			)
-			(libsource
-				(lib "Device")
-				(part "R_US")
-				(description "Resistor, US symbol")
-			)
-			(property
-				(name "Sheetname")
-				(value "Front_Panel")
-			)
-			(property
-				(name "Sheetfile")
-				(value "front_panel.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/Front_Panel/")
-				(tstamps "/19629655-940a-4a8c-badf-c4a5b1597dfd/")
-			)
-			(tstamps "67f9099b-7ad3-4f7f-b35d-88a938bebd44")
 			(units
 				(unit
 					(name "A")
@@ -8087,134 +7017,6 @@
 						)
 						(pin
 							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "U10")
-			(value "Adafruit_PCF8575_Breakout")
-			(footprint "xmitter:Adafruit_PCF8575_Breakout")
-			(datasheet "https://learn.adafruit.com/adafruit-pcf8575")
-			(description "Adafruit PCF8575 I2C 16-GPIO expander breakout (PID 5904), default I2C addr 0x20")
-			(fields
-				(field
-					(name "Manufacturer") "Adafruit Industries")
-				(field
-					(name "MPN") "Adafruit #5904")
-				(field
-					(name "Footprint") "xmitter:Adafruit_PCF8575_Breakout")
-				(field
-					(name "Datasheet") "https://learn.adafruit.com/adafruit-pcf8575")
-				(field
-					(name "Description") "Adafruit PCF8575 I2C 16-GPIO expander breakout (PID 5904), default I2C addr 0x20")
-			)
-			(libsource
-				(lib "xmitter")
-				(part "Adafruit_PCF8575_Breakout")
-				(description "Adafruit PCF8575 I2C 16-GPIO expander breakout (PID 5904), default I2C addr 0x20")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Adafruit Industries")
-			)
-			(property
-				(name "MPN")
-				(value "Adafruit #5904")
-			)
-			(property
-				(name "Sheetname")
-				(value "Front_Panel")
-			)
-			(property
-				(name "Sheetfile")
-				(value "front_panel.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "PCF8575 I2C 16 GPIO expander Adafruit breakout")
-			)
-			(sheetpath
-				(names "/Front_Panel/")
-				(tstamps "/19629655-940a-4a8c-badf-c4a5b1597dfd/")
-			)
-			(tstamps "a5945dea-2e7b-43f1-96fd-535a9026acb2")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "VIN")
-						)
-						(pin
-							(num "GND")
-						)
-						(pin
-							(num "SCL")
-						)
-						(pin
-							(num "SDA")
-						)
-						(pin
-							(num "P0")
-						)
-						(pin
-							(num "P1")
-						)
-						(pin
-							(num "P2")
-						)
-						(pin
-							(num "P3")
-						)
-						(pin
-							(num "P4")
-						)
-						(pin
-							(num "P5")
-						)
-						(pin
-							(num "P6")
-						)
-						(pin
-							(num "P7")
-						)
-						(pin
-							(num "IRQ")
-						)
-						(pin
-							(num "A0")
-						)
-						(pin
-							(num "A1")
-						)
-						(pin
-							(num "A2")
-						)
-						(pin
-							(num "P15")
-						)
-						(pin
-							(num "P14")
-						)
-						(pin
-							(num "P13")
-						)
-						(pin
-							(num "P12")
-						)
-						(pin
-							(num "P11")
-						)
-						(pin
-							(num "P10")
-						)
-						(pin
-							(num "P9")
-						)
-						(pin
-							(num "P8")
 						)
 					)
 				)
@@ -8363,8 +7165,8 @@
 				(names "/Front_Panel/")
 				(tstamps "/19629655-940a-4a8c-badf-c4a5b1597dfd/")
 			)
-			(tstamps "f03853aa-6bcd-458f-8474-106d1050c9fb" "be5c47aa-b5dd-43e8-b348-0b6a53ed65c2"
-				"9e431661-8777-4a9a-8f51-4884ebcaead7" "663a3285-f456-4e11-8389-0ddd1379a099"
+			(tstamps "be5c47aa-b5dd-43e8-b348-0b6a53ed65c2" "9e431661-8777-4a9a-8f51-4884ebcaead7"
+				"f03853aa-6bcd-458f-8474-106d1050c9fb" "663a3285-f456-4e11-8389-0ddd1379a099"
 			)
 			(units
 				(unit
@@ -8447,80 +7249,6 @@
 			)
 		)
 		(comp
-			(ref "U15")
-			(value "MCP4725")
-			(footprint "xmitter:Adafruit_MCP4725_Breakout")
-			(datasheet "https://learn.adafruit.com/mcp4725-12-bit-dac-tutorial")
-			(description "Adafruit MCP4725 12-bit single-channel I2C DAC breakout (Adafruit #935). A0 header pin selects I2C address: open = 0x62, tied high = 0x63.")
-			(fields
-				(field
-					(name "Manufacturer") "Adafruit Industries")
-				(field
-					(name "MPN") "Adafruit #935")
-				(field
-					(name "Footprint") "xmitter:Adafruit_MCP4725_Breakout")
-				(field
-					(name "Datasheet") "https://learn.adafruit.com/mcp4725-12-bit-dac-tutorial")
-				(field
-					(name "Description") "Adafruit MCP4725 12-bit single-channel I2C DAC breakout (Adafruit #935). A0 header pin selects I2C address: open = 0x62, tied high = 0x63.")
-			)
-			(libsource
-				(lib "xmitter")
-				(part "MCP4725")
-				(description "Adafruit MCP4725 12-bit single-channel I2C DAC breakout (Adafruit #935). A0 header pin selects I2C address: open = 0x62, tied high = 0x63.")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Adafruit Industries")
-			)
-			(property
-				(name "MPN")
-				(value "Adafruit #935")
-			)
-			(property
-				(name "Sheetname")
-				(value "Front_Panel")
-			)
-			(property
-				(name "Sheetfile")
-				(value "front_panel.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "MCP4725 I2C DAC Adafruit 12-bit single")
-			)
-			(sheetpath
-				(names "/Front_Panel/")
-				(tstamps "/19629655-940a-4a8c-badf-c4a5b1597dfd/")
-			)
-			(tstamps "40d6a3cb-6aa5-4d84-892b-94e8a0d86731")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "4")
-						)
-						(pin
-							(num "5")
-						)
-						(pin
-							(num "6")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "C1")
 			(value "120pF 100V C0G")
 			(footprint "Capacitor_THT:C_Rect_L7.0mm_W3.5mm_P5.00mm")
@@ -8577,11 +7305,11 @@
 		(comp
 			(ref "C2")
 			(value "100nF 50V")
-			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
 			(description "Unpolarized capacitor")
 			(fields
 				(field
-					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -8631,11 +7359,11 @@
 		(comp
 			(ref "C3")
 			(value "100nF 50V")
-			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
 			(description "Unpolarized capacitor")
 			(fields
 				(field
-					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -9007,6 +7735,60 @@
 			)
 		)
 		(comp
+			(ref "C17")
+			(value "10uF 35V")
+			(footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
+			(description "Polarized capacitor, US symbol")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Polarized capacitor, US symbol")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized_US")
+				(description "Polarized capacitor, US symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "VFO_Complete")
+			)
+			(property
+				(name "Sheetfile")
+				(value "vfo_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/VFO_Complete/")
+				(tstamps "/94bbc356-fa50-4d6f-b6f0-2ea7eca96dd3/")
+			)
+			(tstamps "3430d177-6868-4a81-8d2d-4f00e27bd172")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
 			(ref "C23")
 			(value "2pF 100V C0G")
 			(footprint "xmitter:C_Axial_Kemet_Aximax_C41X_L4.5mm_D2.6mm_P7.62mm_Horizontal")
@@ -9208,6 +7990,60 @@
 				(tstamps "/94bbc356-fa50-4d6f-b6f0-2ea7eca96dd3/")
 			)
 			(tstamps "385b4105-ce6c-440c-9f97-d2e7166858eb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C81")
+			(value "10uF 35V")
+			(footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
+			(description "Polarized capacitor, US symbol")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Polarized capacitor, US symbol")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized_US")
+				(description "Polarized capacitor, US symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "VFO_Complete")
+			)
+			(property
+				(name "Sheetfile")
+				(value "vfo_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/VFO_Complete/")
+				(tstamps "/94bbc356-fa50-4d6f-b6f0-2ea7eca96dd3/")
+			)
+			(tstamps "7e5f19bf-d706-4cd4-a249-f01d666deb29")
 			(units
 				(unit
 					(name "A")
@@ -13495,7 +12331,7 @@
 		)
 		(comp
 			(ref "C79")
-			(value "10uF")
+			(value "10uF 35V")
 			(footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
 			(description "Polarized capacitor, US symbol")
 			(fields
@@ -20455,11 +19291,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "C33")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
 				(ref "C34")
 				(pin "1")
 				(pintype "passive")
@@ -20480,11 +19311,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "C38")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
 				(ref "C42")
 				(pin "1")
 				(pintype "passive")
@@ -20495,32 +19321,12 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "C45")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C46")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
 				(ref "C49")
 				(pin "2")
 				(pintype "passive")
 			)
 			(node
 				(ref "C50")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C54")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C55")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -20551,27 +19357,9 @@
 				(pintype "power_in")
 			)
 			(node
-				(ref "J17")
-				(pin "2")
-				(pinfunction "Pin_2_2")
-				(pintype "passive")
-			)
-			(node
 				(ref "J31")
 				(pin "3")
 				(pintype "passive")
-			)
-			(node
-				(ref "LCD1")
-				(pin "15")
-				(pinfunction "A_15")
-				(pintype "passive")
-			)
-			(node
-				(ref "LCD1")
-				(pin "2")
-				(pinfunction "VDD_2")
-				(pintype "power_in")
 			)
 			(node
 				(ref "R10")
@@ -20664,18 +19452,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "U10")
-				(pin "A0")
-				(pinfunction "A0_A0")
-				(pintype "input")
-			)
-			(node
-				(ref "U10")
-				(pin "VIN")
-				(pinfunction "VIN_VIN")
-				(pintype "power_in")
-			)
-			(node
 				(ref "U12")
 				(pin "16")
 				(pinfunction "VCC_16")
@@ -20685,12 +19461,6 @@
 				(ref "U13")
 				(pin "2")
 				(pinfunction "VI_2")
-				(pintype "power_in")
-			)
-			(node
-				(ref "U15")
-				(pin "1")
-				(pinfunction "VIN_1")
 				(pintype "power_in")
 			)
 			(node
@@ -20765,6 +19535,11 @@
 			)
 			(node
 				(ref "C111")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C17")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -20963,6 +19738,11 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C81")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "R104")
 				(pin "1")
 				(pintype "passive")
@@ -20989,142 +19769,6 @@
 				(pin "5")
 				(pinfunction "-VOUT_5")
 				(pintype "power_out")
-			)
-		)
-		(net
-			(code "6")
-			(name "/Front_Panel/LCD_D0")
-			(class "Default")
-			(node
-				(ref "LCD1")
-				(pin "7")
-				(pinfunction "DB0_7")
-				(pintype "bidirectional")
-			)
-			(node
-				(ref "U10")
-				(pin "P0")
-				(pinfunction "P0_P0")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "7")
-			(name "/Front_Panel/LCD_D1")
-			(class "Default")
-			(node
-				(ref "LCD1")
-				(pin "8")
-				(pinfunction "DB1_8")
-				(pintype "bidirectional")
-			)
-			(node
-				(ref "U10")
-				(pin "P1")
-				(pinfunction "P1_P1")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "8")
-			(name "/Front_Panel/LCD_D2")
-			(class "Default")
-			(node
-				(ref "LCD1")
-				(pin "9")
-				(pinfunction "DB2_9")
-				(pintype "bidirectional")
-			)
-			(node
-				(ref "U10")
-				(pin "P2")
-				(pinfunction "P2_P2")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "9")
-			(name "/Front_Panel/LCD_D3")
-			(class "Default")
-			(node
-				(ref "LCD1")
-				(pin "10")
-				(pinfunction "DB3_10")
-				(pintype "bidirectional")
-			)
-			(node
-				(ref "U10")
-				(pin "P3")
-				(pinfunction "P3_P3")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "10")
-			(name "/Front_Panel/LCD_D4")
-			(class "Default")
-			(node
-				(ref "LCD1")
-				(pin "11")
-				(pinfunction "DB4_11")
-				(pintype "bidirectional")
-			)
-			(node
-				(ref "U10")
-				(pin "P4")
-				(pinfunction "P4_P4")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "11")
-			(name "/Front_Panel/LCD_D5")
-			(class "Default")
-			(node
-				(ref "LCD1")
-				(pin "12")
-				(pinfunction "DB5_12")
-				(pintype "bidirectional")
-			)
-			(node
-				(ref "U10")
-				(pin "P5")
-				(pinfunction "P5_P5")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "12")
-			(name "/Front_Panel/LCD_D6")
-			(class "Default")
-			(node
-				(ref "LCD1")
-				(pin "13")
-				(pinfunction "DB6_13")
-				(pintype "bidirectional")
-			)
-			(node
-				(ref "U10")
-				(pin "P6")
-				(pinfunction "P6_P6")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "13")
-			(name "/Front_Panel/LCD_D7")
-			(class "Default")
-			(node
-				(ref "LCD1")
-				(pin "14")
-				(pinfunction "DB7_14")
-				(pintype "bidirectional")
-			)
-			(node
-				(ref "U10")
-				(pin "P7")
-				(pinfunction "P7_P7")
-				(pintype "bidirectional")
 			)
 		)
 		(net
@@ -21586,6 +20230,11 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C17")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "C18")
 				(pin "1")
 				(pintype "passive")
@@ -21686,11 +20335,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "C33")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
 				(ref "C34")
 				(pin "2")
 				(pintype "passive")
@@ -21707,11 +20351,6 @@
 			)
 			(node
 				(ref "C37")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "C38")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -21737,16 +20376,6 @@
 			)
 			(node
 				(ref "C44")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "C45")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "C46")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -21787,16 +20416,6 @@
 			)
 			(node
 				(ref "C53")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "C54")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "C55")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -21931,6 +20550,11 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C81")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "Cx3")
 				(pin "1")
 				(pintype "passive")
@@ -22009,18 +20633,6 @@
 			)
 			(node
 				(ref "J16")
-				(pin "1")
-				(pinfunction "Pin_1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "J17")
-				(pin "1")
-				(pinfunction "Pin_1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "J18")
 				(pin "1")
 				(pinfunction "Pin_1_1")
 				(pintype "passive")
@@ -22149,37 +20761,7 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "LCD1")
-				(pin "1")
-				(pinfunction "VSS_1")
-				(pintype "power_in")
-			)
-			(node
-				(ref "LCD1")
-				(pin "5")
-				(pinfunction "R/W_5")
-				(pintype "input")
-			)
-			(node
-				(ref "Q1")
-				(pin "1")
-				(pinfunction "S_1")
-				(pintype "passive")
-			)
-			(node
 				(ref "Q10")
-				(pin "1")
-				(pinfunction "S_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q3")
-				(pin "1")
-				(pinfunction "S_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q4")
 				(pin "1")
 				(pinfunction "S_1")
 				(pintype "passive")
@@ -22303,12 +20885,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "U10")
-				(pin "GND")
-				(pinfunction "GND_GND")
-				(pintype "power_in")
-			)
-			(node
 				(ref "U12")
 				(pin "12")
 				(pinfunction "~{G}_12")
@@ -22341,12 +20917,6 @@
 				(ref "U14")
 				(pin "8")
 				(pinfunction "GND_8")
-				(pintype "power_in")
-			)
-			(node
-				(ref "U15")
-				(pin "2")
-				(pinfunction "GND_2")
 				(pintype "power_in")
 			)
 			(node
@@ -22675,121 +21245,6 @@
 			)
 		)
 		(net
-			(code "38")
-			(name "LCD_BLUE")
-			(class "Default")
-			(node
-				(ref "J18")
-				(pin "2")
-				(pinfunction "Pin_2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q4")
-				(pin "2")
-				(pinfunction "G_2")
-				(pintype "input")
-			)
-			(node
-				(ref "U10")
-				(pin "P10")
-				(pinfunction "P10_P10")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "39")
-			(name "LCD_ENABLE")
-			(class "Default")
-			(node
-				(ref "J18")
-				(pin "5")
-				(pinfunction "Pin_5_5")
-				(pintype "passive")
-			)
-			(node
-				(ref "LCD1")
-				(pin "6")
-				(pinfunction "E_6")
-				(pintype "input")
-			)
-			(node
-				(ref "U10")
-				(pin "P11")
-				(pinfunction "P11_P11")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "40")
-			(name "LCD_GREEN")
-			(class "Default")
-			(node
-				(ref "J18")
-				(pin "3")
-				(pinfunction "Pin_3_3")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q3")
-				(pin "2")
-				(pinfunction "G_2")
-				(pintype "input")
-			)
-			(node
-				(ref "U10")
-				(pin "P9")
-				(pinfunction "P9_P9")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "41")
-			(name "LCD_RED")
-			(class "Default")
-			(node
-				(ref "J18")
-				(pin "4")
-				(pinfunction "Pin_4_4")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q1")
-				(pin "2")
-				(pinfunction "G_2")
-				(pintype "input")
-			)
-			(node
-				(ref "U10")
-				(pin "P8")
-				(pinfunction "P8_P8")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "42")
-			(name "LCD_VO")
-			(class "Default")
-			(node
-				(ref "J18")
-				(pin "6")
-				(pinfunction "Pin_6_6")
-				(pintype "passive")
-			)
-			(node
-				(ref "LCD1")
-				(pin "3")
-				(pinfunction "V0_3")
-				(pintype "passive")
-			)
-			(node
-				(ref "U15")
-				(pin "6")
-				(pinfunction "VOUT_6")
-				(pintype "output")
-			)
-		)
-		(net
 			(code "43")
 			(name "LDAC_4728")
 			(class "Default")
@@ -22826,7 +21281,7 @@
 		(net
 			(code "45")
 			(name "LM7171_IN")
-			(class "Default")
+			(class "RF")
 			(node
 				(ref "C1")
 				(pin "1")
@@ -22864,7 +21319,7 @@
 		(net
 			(code "46")
 			(name "LM7171_OUT")
-			(class "Default")
+			(class "RF")
 			(node
 				(ref "C4")
 				(pin "2")
@@ -23790,54 +22245,6 @@
 			)
 		)
 		(net
-			(code "91")
-			(name "Net-(J17-Pin_3)")
-			(class "Default")
-			(node
-				(ref "J17")
-				(pin "3")
-				(pinfunction "Pin_3_3")
-				(pintype "passive")
-			)
-			(node
-				(ref "R49")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "92")
-			(name "Net-(J17-Pin_4)")
-			(class "Default")
-			(node
-				(ref "J17")
-				(pin "4")
-				(pinfunction "Pin_4_4")
-				(pintype "passive")
-			)
-			(node
-				(ref "R50")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "93")
-			(name "Net-(J17-Pin_5)")
-			(class "Default")
-			(node
-				(ref "J17")
-				(pin "5")
-				(pinfunction "Pin_5_5")
-				(pintype "passive")
-			)
-			(node
-				(ref "R51")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
 			(code "94")
 			(name "Net-(J19-Pin_2)")
 			(class "Default")
@@ -24029,87 +22436,6 @@
 			)
 		)
 		(net
-			(code "104")
-			(name "Net-(LCD1-B)")
-			(class "Default")
-			(node
-				(ref "LCD1")
-				(pin "18")
-				(pinfunction "B_18")
-				(pintype "passive")
-			)
-			(node
-				(ref "R56")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "105")
-			(name "Net-(LCD1-G)")
-			(class "Default")
-			(node
-				(ref "LCD1")
-				(pin "17")
-				(pinfunction "G_17")
-				(pintype "passive")
-			)
-			(node
-				(ref "R55")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "106")
-			(name "Net-(LCD1-R)")
-			(class "Default")
-			(node
-				(ref "LCD1")
-				(pin "16")
-				(pinfunction "R_16")
-				(pintype "passive")
-			)
-			(node
-				(ref "R54")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "107")
-			(name "Net-(LCD1-RS)")
-			(class "Default")
-			(node
-				(ref "LCD1")
-				(pin "4")
-				(pinfunction "RS_4")
-				(pintype "input")
-			)
-			(node
-				(ref "U10")
-				(pin "P12")
-				(pinfunction "P12_P12")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "108")
-			(name "Net-(Q1-D)")
-			(class "Default")
-			(node
-				(ref "Q1")
-				(pin "3")
-				(pinfunction "D_3")
-				(pintype "passive")
-			)
-			(node
-				(ref "R54")
-				(pin "1")
-				(pintype "passive")
-			)
-		)
-		(net
 			(code "109")
 			(name "Net-(Q2-S)")
 			(class "Default")
@@ -24126,38 +22452,6 @@
 			)
 			(node
 				(ref "R9")
-				(pin "1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "110")
-			(name "Net-(Q3-D)")
-			(class "Default")
-			(node
-				(ref "Q3")
-				(pin "3")
-				(pinfunction "D_3")
-				(pintype "passive")
-			)
-			(node
-				(ref "R55")
-				(pin "1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "111")
-			(name "Net-(Q4-D)")
-			(class "Default")
-			(node
-				(ref "Q4")
-				(pin "3")
-				(pinfunction "D_3")
-				(pintype "passive")
-			)
-			(node
-				(ref "R56")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -24292,54 +22586,6 @@
 				(pin "3")
 				(pinfunction "3_3")
 				(pintype "passive")
-			)
-		)
-		(net
-			(code "118")
-			(name "Net-(R49-Pad1)")
-			(class "Default")
-			(node
-				(ref "R49")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U10")
-				(pin "P15")
-				(pinfunction "P15_P15")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "119")
-			(name "Net-(R50-Pad1)")
-			(class "Default")
-			(node
-				(ref "R50")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U10")
-				(pin "P14")
-				(pinfunction "P14_P14")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "120")
-			(name "Net-(R51-Pad1)")
-			(class "Default")
-			(node
-				(ref "R51")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U10")
-				(pin "P13")
-				(pinfunction "P13_P13")
-				(pintype "bidirectional")
 			)
 		)
 		(net
@@ -25110,7 +23356,7 @@
 		(net
 			(code "162")
 			(name "Q2_DRAIN")
-			(class "Default")
+			(class "RF")
 			(node
 				(ref "C9")
 				(pin "1")
@@ -25137,7 +23383,7 @@
 		(net
 			(code "163")
 			(name "Q2_OUT")
-			(class "Default")
+			(class "RF")
 			(node
 				(ref "J16")
 				(pin "3")
@@ -25158,7 +23404,7 @@
 		(net
 			(code "164")
 			(name "Q2_PIN_3")
-			(class "Default")
+			(class "RF")
 			(node
 				(ref "C77")
 				(pin "1")
@@ -25310,18 +23556,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "U10")
-				(pin "SCL")
-				(pinfunction "SCL_SCL")
-				(pintype "bidirectional")
-			)
-			(node
-				(ref "U15")
-				(pin "3")
-				(pinfunction "SCL_3")
-				(pintype "input")
-			)
-			(node
 				(ref "U17")
 				(pin "SCL")
 				(pinfunction "SCL_SCL")
@@ -25380,18 +23614,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "U10")
-				(pin "SDA")
-				(pinfunction "SDA_SDA")
-				(pintype "bidirectional")
-			)
-			(node
-				(ref "U15")
-				(pin "4")
-				(pinfunction "SDA_4")
-				(pintype "bidirectional")
-			)
-			(node
 				(ref "U17")
 				(pin "SDA")
 				(pinfunction "SDA_SDA")
@@ -25436,7 +23658,7 @@
 		(net
 			(code "175")
 			(name "SI5351_OUT")
-			(class "Default")
+			(class "RF")
 			(node
 				(ref "J9")
 				(pin "1")
@@ -26027,39 +24249,6 @@
 			)
 		)
 		(net
-			(code "209")
-			(name "unconnected-(U10-PadA1)")
-			(class "Default")
-			(node
-				(ref "U10")
-				(pin "A1")
-				(pinfunction "A1_A1")
-				(pintype "input+no_connect")
-			)
-		)
-		(net
-			(code "210")
-			(name "unconnected-(U10-PadA2)")
-			(class "Default")
-			(node
-				(ref "U10")
-				(pin "A2")
-				(pinfunction "A2_A2")
-				(pintype "input+no_connect")
-			)
-		)
-		(net
-			(code "211")
-			(name "unconnected-(U10-PadIRQ)")
-			(class "Default")
-			(node
-				(ref "U10")
-				(pin "IRQ")
-				(pinfunction "IRQ_IRQ")
-				(pintype "open_collector+no_connect")
-			)
-		)
-		(net
 			(code "212")
 			(name "unconnected-(U11-NC-Pad1)")
 			(class "Default")
@@ -26166,17 +24355,6 @@
 				(ref "U14")
 				(pin "15")
 				(pintype "output+no_connect")
-			)
-		)
-		(net
-			(code "222")
-			(name "unconnected-(U15-A0-Pad5)")
-			(class "Default")
-			(node
-				(ref "U15")
-				(pin "5")
-				(pinfunction "A0_5")
-				(pintype "input+no_connect")
 			)
 		)
 		(net

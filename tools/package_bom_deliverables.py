@@ -227,7 +227,7 @@ def build_cart_diff_copy():
     cover = dst.create_sheet("Overview")
     cover["A1"] = "xmitter Rev D — Mouser Cart vs BOM Diff"
     cover["A1"].font = Font(bold=True, size=16)
-    cover["A2"] = f"Cart file : Cart_Nov16_0903AM.xls"
+    cover["A2"] = f"Cart file : Cart_Nov27_1144AM.xls"
     cover["A3"] = f"BOM source: live KiCad netlists (analog, ss_pa, lpf)"
     cover["A4"] = f"Generated : {date.today().isoformat()}"
     cover["A4"].font = Font(italic=True, color="555555")

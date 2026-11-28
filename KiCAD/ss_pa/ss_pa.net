@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "C:\\Users\\AlAnd\\Git Backed Projects\\xmitter\\KiCAD\\ss_pa\\ss_pa.kicad_sch")
-		(date "2026-11-24T14:29:37")
+		(date "2026-11-27T09:53:38")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -2178,12 +2178,12 @@
 		(comp
 			(ref "Q2")
 			(value "BS170")
-			(footprint "Package_TO_SOT_THT:TO-92_Inline")
+			(footprint "Package_TO_SOT_THT:TO-92_Inline_Wide")
 			(datasheet "https://www.onsemi.com/pub/Collateral/BS170-D.PDF")
 			(description "0.5A Id, 60V Vds, N-Channel MOSFET, TO-92")
 			(fields
 				(field
-					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline_Wide")
 				(field
 					(name "Datasheet") "https://www.onsemi.com/pub/Collateral/BS170-D.PDF")
 				(field
@@ -2373,12 +2373,12 @@
 		(comp
 			(ref "Q6")
 			(value "BS170")
-			(footprint "Package_TO_SOT_THT:TO-92_Inline")
+			(footprint "Package_TO_SOT_THT:TO-92_Inline_Wide")
 			(datasheet "https://www.onsemi.com/pub/Collateral/BS170-D.PDF")
 			(description "0.5A Id, 60V Vds, N-Channel MOSFET, TO-92")
 			(fields
 				(field
-					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline_Wide")
 				(field
 					(name "Datasheet") "https://www.onsemi.com/pub/Collateral/BS170-D.PDF")
 				(field
@@ -2428,121 +2428,13 @@
 			)
 		)
 		(comp
-			(ref "R1")
-			(value "0.22R 2W")
-			(footprint "Resistor_THT:R_Axial_DIN0516_L15.5mm_D5.0mm_P20.32mm_Horizontal")
-			(description "Resistor, US symbol")
-			(fields
-				(field
-					(name "Footprint") "Resistor_THT:R_Axial_DIN0516_L15.5mm_D5.0mm_P20.32mm_Horizontal")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Resistor, US symbol")
-			)
-			(libsource
-				(lib "Device")
-				(part "R_US")
-				(description "Resistor, US symbol")
-			)
-			(property
-				(name "Sheetname")
-				(value "PA_Stage")
-			)
-			(property
-				(name "Sheetfile")
-				(value "pa_stage.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/PA_Stage/")
-				(tstamps "/6995ca2b-35a4-4871-8cf2-3a0067e62105/")
-			)
-			(tstamps "8b957522-832f-4498-a152-d87971f102f4")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R2")
-			(value "0.22R 2W")
-			(footprint "Resistor_THT:R_Axial_DIN0516_L15.5mm_D5.0mm_P20.32mm_Horizontal")
-			(description "Resistor, US symbol")
-			(fields
-				(field
-					(name "Footprint") "Resistor_THT:R_Axial_DIN0516_L15.5mm_D5.0mm_P20.32mm_Horizontal")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Resistor, US symbol")
-			)
-			(libsource
-				(lib "Device")
-				(part "R_US")
-				(description "Resistor, US symbol")
-			)
-			(property
-				(name "Sheetname")
-				(value "PA_Stage")
-			)
-			(property
-				(name "Sheetfile")
-				(value "pa_stage.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/PA_Stage/")
-				(tstamps "/6995ca2b-35a4-4871-8cf2-3a0067e62105/")
-			)
-			(tstamps "c4a68f7f-2c34-4ae4-b435-ec67823550cf")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "R3")
-			(value "0.22R 2W")
-			(footprint "Resistor_THT:R_Axial_DIN0516_L15.5mm_D5.0mm_P20.32mm_Horizontal")
+			(value "0.2R 15W")
+			(footprint "Package_TO_SOT_THT:TO-126-2_Vertical")
 			(description "Resistor, US symbol")
 			(fields
 				(field
-					(name "Footprint") "Resistor_THT:R_Axial_DIN0516_L15.5mm_D5.0mm_P20.32mm_Horizontal")
+					(name "Footprint") "Package_TO_SOT_THT:TO-126-2_Vertical")
 				(field
 					(name "Datasheet")
 				)
@@ -2591,12 +2483,12 @@
 		)
 		(comp
 			(ref "R4")
-			(value "0.22R 2W")
-			(footprint "Resistor_THT:R_Axial_DIN0516_L15.5mm_D5.0mm_P20.32mm_Horizontal")
+			(value "0.2R 15W")
+			(footprint "Package_TO_SOT_THT:TO-126-2_Vertical")
 			(description "Resistor, US symbol")
 			(fields
 				(field
-					(name "Footprint") "Resistor_THT:R_Axial_DIN0516_L15.5mm_D5.0mm_P20.32mm_Horizontal")
+					(name "Footprint") "Package_TO_SOT_THT:TO-126-2_Vertical")
 				(field
 					(name "Datasheet")
 				)
@@ -2628,7 +2520,7 @@
 				(names "/PA_Stage/")
 				(tstamps "/6995ca2b-35a4-4871-8cf2-3a0067e62105/")
 			)
-			(tstamps "3b843b01-547c-4239-b28d-d8994fd357bd")
+			(tstamps "0df7548b-35d5-4366-8a1d-7a830da6eb14")
 			(units
 				(unit
 					(name "A")
@@ -3185,12 +3077,12 @@
 		)
 		(comp
 			(ref "R15")
-			(value "2.2R")
-			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(value "2.2R 1W")
+			(footprint "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal")
 			(description "Resistor, US symbol")
 			(fields
 				(field
-					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal")
 				(field
 					(name "Datasheet")
 				)
@@ -3239,12 +3131,12 @@
 		)
 		(comp
 			(ref "R16")
-			(value "2.2R")
-			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(value "2.2R 1W")
+			(footprint "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal")
 			(description "Resistor, US symbol")
 			(fields
 				(field
-					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal")
 				(field
 					(name "Datasheet")
 				)
@@ -3293,7 +3185,7 @@
 		)
 		(comp
 			(ref "R17")
-			(value "220R")
+			(value "47R+FB-43-2401")
 			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
 			(description "Resistor, US symbol")
 			(fields
@@ -3347,7 +3239,7 @@
 		)
 		(comp
 			(ref "R18")
-			(value "220R")
+			(value "47R+FB-43-2401")
 			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
 			(description "Resistor, US symbol")
 			(fields
@@ -3655,6 +3547,114 @@
 				(tstamps "/6995ca2b-35a4-4871-8cf2-3a0067e62105/")
 			)
 			(tstamps "d3410451-4452-454a-ad30-52577d327cd6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R24")
+			(value "0.2R 15W")
+			(footprint "Package_TO_SOT_THT:TO-126-2_Vertical")
+			(description "Resistor, US symbol")
+			(fields
+				(field
+					(name "Footprint") "Package_TO_SOT_THT:TO-126-2_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor, US symbol")
+			)
+			(libsource
+				(lib "Device")
+				(part "R_US")
+				(description "Resistor, US symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "PA_Stage")
+			)
+			(property
+				(name "Sheetfile")
+				(value "pa_stage.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/PA_Stage/")
+				(tstamps "/6995ca2b-35a4-4871-8cf2-3a0067e62105/")
+			)
+			(tstamps "b2ac8f46-85cd-47f3-9b8c-77604bc9aa57")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R25")
+			(value "0.2R 15W")
+			(footprint "Package_TO_SOT_THT:TO-126-2_Vertical")
+			(description "Resistor, US symbol")
+			(fields
+				(field
+					(name "Footprint") "Package_TO_SOT_THT:TO-126-2_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor, US symbol")
+			)
+			(libsource
+				(lib "Device")
+				(part "R_US")
+				(description "Resistor, US symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "PA_Stage")
+			)
+			(property
+				(name "Sheetfile")
+				(value "pa_stage.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/PA_Stage/")
+				(tstamps "/6995ca2b-35a4-4871-8cf2-3a0067e62105/")
+			)
+			(tstamps "8593c2e7-d3a9-4f0a-9f6a-d25f608269cd")
 			(units
 				(unit
 					(name "A")
@@ -5440,11 +5440,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R1")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
 				(ref "R11")
 				(pin "2")
 				(pintype "passive")
@@ -5475,11 +5470,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R2")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
 				(ref "R22")
 				(pin "2")
 				(pintype "passive")
@@ -5490,13 +5480,23 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "R24")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R25")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "R3")
 				(pin "1")
 				(pintype "passive")
 			)
 			(node
 				(ref "R4")
-				(pin "1")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
@@ -6190,17 +6190,17 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R1")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
 				(ref "R19")
 				(pin "2")
 				(pintype "passive")
 			)
 			(node
-				(ref "R2")
+				(ref "R24")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -6251,12 +6251,12 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R3")
+				(ref "R25")
 				(pin "2")
 				(pintype "passive")
 			)
 			(node
-				(ref "R4")
+				(ref "R3")
 				(pin "2")
 				(pintype "passive")
 			)
