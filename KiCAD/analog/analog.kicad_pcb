@@ -5969,7 +5969,7 @@
 	(footprint "Package_DIP:DIP-16_W7.62mm"
 		(layer "F.Cu")
 		(uuid "152169c0-652e-4b5e-9a73-7e1d34995dd8")
-		(at -137.285 2.845)
+		(at 175.3 183.46)
 		(descr "16-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U18"
@@ -6189,7 +6189,7 @@
 			)
 		)
 		(point
-			(at -133.475 11.735)
+			(at 179.11 192.35)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "f47a8301-6fae-478d-a2bf-cc255e49ead5")
@@ -8226,7 +8226,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "1bc90618-a87b-456a-a90f-2b93efe8f654")
-		(at -208.615 73.915)
+		(at 292 111.7)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R71"
@@ -10244,11 +10244,11 @@
 	(footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3_1x03_P5.00mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "25eb3b28-20a8-4753-a923-7f52045462de")
-		(at -180.045 106.225)
+		(at 299.1 121.6 -90)
 		(descr "Terminal Block Phoenix MKDS-1,5-3, 3 pins, pitch 5mm, size 15x9.8mm, drill diameter 1.3mm, pad diameter 2.6mm, http://www.farnell.com/datasheets/100425.pdf")
 		(tags "THT Terminal Block Phoenix MKDS-1,5-3 pitch 5mm size 15x9.8mm drill 1.3mm pad 2.6mm")
 		(property "Reference" "J19"
-			(at 5 -6.32 0)
+			(at 5 -6.32 90)
 			(layer "F.SilkS")
 			(uuid "3fc54cec-53d5-4a28-8531-a35f26c20380")
 			(effects
@@ -10259,7 +10259,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x03"
-			(at 5 5.72 0)
+			(at 5 5.72 90)
 			(layer "F.Fab")
 			(uuid "c9a0e6e7-f8c7-496c-aa95-86cf2fc1a196")
 			(effects
@@ -10270,7 +10270,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3d95db39-642f-48d2-8fd7-e8236921499c")
@@ -10281,7 +10281,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ac1d4ad4-e8e9-428d-adbd-0482a2b4e870")
@@ -10304,46 +10304,6 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -2.62 -5.32)
-			(end 12.62 -5.32)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "522240e6-34c1-41a0-8c83-739ba438cdd1")
-		)
-		(fp_line
-			(start -2.62 -2.3)
-			(end 12.62 -2.3)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a657662b-c329-4afc-b383-b54e495c883a")
-		)
-		(fp_line
-			(start -2.62 2.6)
-			(end 12.62 2.6)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "666943da-416a-4b66-83c5-927d4f702d92")
-		)
-		(fp_line
-			(start -2.62 4.1)
-			(end 12.62 4.1)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "cd5ffb4a-c1b3-4203-bdec-73082f7c5350")
-		)
-		(fp_line
 			(start -2.62 4.72)
 			(end -2.62 -5.32)
 			(stroke
@@ -10364,16 +10324,6 @@
 			(uuid "3cdd7bd5-c19b-4cf4-8a29-7bd158a28e70")
 		)
 		(fp_line
-			(start 12.62 -5.32)
-			(end 12.62 4.72)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "7fe01e47-339e-4a76-b162-bd7ce3c9b20f")
-		)
-		(fp_line
 			(start 12.62 4.72)
 			(end 0.3 4.72)
 			(stroke
@@ -10382,6 +10332,56 @@
 			)
 			(layer "F.SilkS")
 			(uuid "5b1cad2a-23e6-43d8-9a39-462718407d3b")
+		)
+		(fp_line
+			(start -2.62 4.1)
+			(end 12.62 4.1)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "cd5ffb4a-c1b3-4203-bdec-73082f7c5350")
+		)
+		(fp_line
+			(start -2.62 2.6)
+			(end 12.62 2.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "666943da-416a-4b66-83c5-927d4f702d92")
+		)
+		(fp_line
+			(start -2.62 -2.3)
+			(end 12.62 -2.3)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a657662b-c329-4afc-b383-b54e495c883a")
+		)
+		(fp_line
+			(start -2.62 -5.32)
+			(end 12.62 -5.32)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "522240e6-34c1-41a0-8c83-739ba438cdd1")
+		)
+		(fp_line
+			(start 12.62 -5.32)
+			(end 12.62 4.72)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7fe01e47-339e-4a76-b162-bd7ce3c9b20f")
 		)
 		(fp_poly
 			(pts
@@ -10407,44 +10407,24 @@
 			(uuid "cb6dee22-75b8-4b37-b40b-3c8fe28d1e2f")
 		)
 		(fp_line
-			(start -2.5 -5.2)
-			(end 12.5 -5.2)
+			(start -2 4.6)
+			(end -2.5 4.1)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "d518c830-6a76-453b-b371-e65f7e6c4aee")
+			(uuid "21bdb0ce-a73b-4064-829c-83730b6e60ca")
 		)
 		(fp_line
-			(start -2.5 -2.3)
-			(end 12.5 -2.3)
+			(start 12.5 4.6)
+			(end -2 4.6)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "98a52dea-6976-420c-a9ca-e253b82fffc8")
-		)
-		(fp_line
-			(start -2.5 2.6)
-			(end 12.5 2.6)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "833a393e-44f2-4c4d-8b09-a4496fa4728c")
-		)
-		(fp_line
-			(start -2.5 4.1)
-			(end -2.5 -5.2)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "6451705e-4190-4be4-b3a6-b883d19e2b4a")
+			(uuid "c9fbe446-8aba-4c9d-8a90-bb787a85b42d")
 		)
 		(fp_line
 			(start -2.5 4.1)
@@ -10457,24 +10437,24 @@
 			(uuid "4551bf2d-d8d6-4dee-901c-ef2cdb59b06b")
 		)
 		(fp_line
-			(start -2 4.6)
-			(end -2.5 4.1)
+			(start -2.5 4.1)
+			(end -2.5 -5.2)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "21bdb0ce-a73b-4064-829c-83730b6e60ca")
+			(uuid "6451705e-4190-4be4-b3a6-b883d19e2b4a")
 		)
 		(fp_line
-			(start 0.955 -1.138)
-			(end -1.138 0.955)
+			(start -2.5 2.6)
+			(end 12.5 2.6)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "f45896e0-4976-4ffc-8237-360d3496fd82")
+			(uuid "833a393e-44f2-4c4d-8b09-a4496fa4728c")
 		)
 		(fp_line
 			(start 1.138 -0.955)
@@ -10487,16 +10467,6 @@
 			(uuid "3d89b67e-5dc0-4758-b8e1-ba739d669335")
 		)
 		(fp_line
-			(start 5.955 -1.138)
-			(end 3.862 0.955)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "48992f38-41d6-4ca8-bdc7-b3a44ee57032")
-		)
-		(fp_line
 			(start 6.138 -0.955)
 			(end 4.045 1.138)
 			(stroke
@@ -10505,16 +10475,6 @@
 			)
 			(layer "F.Fab")
 			(uuid "58b0902e-52fd-4d13-86db-982af26e2920")
-		)
-		(fp_line
-			(start 10.955 -1.138)
-			(end 8.862 0.955)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "b02de399-e310-4c38-85df-502c3d62cd63")
 		)
 		(fp_line
 			(start 11.138 -0.955)
@@ -10527,6 +10487,56 @@
 			(uuid "963dce1f-847a-4eed-b4fc-db2b367d6343")
 		)
 		(fp_line
+			(start 0.955 -1.138)
+			(end -1.138 0.955)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f45896e0-4976-4ffc-8237-360d3496fd82")
+		)
+		(fp_line
+			(start 5.955 -1.138)
+			(end 3.862 0.955)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "48992f38-41d6-4ca8-bdc7-b3a44ee57032")
+		)
+		(fp_line
+			(start 10.955 -1.138)
+			(end 8.862 0.955)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b02de399-e310-4c38-85df-502c3d62cd63")
+		)
+		(fp_line
+			(start -2.5 -2.3)
+			(end 12.5 -2.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "98a52dea-6976-420c-a9ca-e253b82fffc8")
+		)
+		(fp_line
+			(start -2.5 -5.2)
+			(end 12.5 -5.2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d518c830-6a76-453b-b371-e65f7e6c4aee")
+		)
+		(fp_line
 			(start 12.5 -5.2)
 			(end 12.5 4.6)
 			(stroke
@@ -10535,16 +10545,6 @@
 			)
 			(layer "F.Fab")
 			(uuid "99de3fdd-082d-4cd2-8130-89275d50009f")
-		)
-		(fp_line
-			(start 12.5 4.6)
-			(end -2 4.6)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "c9fbe446-8aba-4c9d-8a90-bb787a85b42d")
 		)
 		(fp_circle
 			(center 0 0)
@@ -10580,7 +10580,7 @@
 			(uuid "0351890e-3ad6-4193-a1fd-e92bccb37772")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 5 3.2 0)
+			(at 5 3.2 90)
 			(layer "F.Fab")
 			(uuid "bba64c33-603d-4127-9c5b-424c221d7243")
 			(effects
@@ -10591,7 +10591,7 @@
 			)
 		)
 		(pad "1" thru_hole roundrect
-			(at 0 0)
+			(at 0 0 270)
 			(size 2.6 2.6)
 			(drill 1.3)
 			(layers "*.Cu" "*.Mask")
@@ -10603,7 +10603,7 @@
 			(uuid "c6a235ef-3ade-4da8-920d-a82927fc342b")
 		)
 		(pad "2" thru_hole circle
-			(at 5 0)
+			(at 5 0 270)
 			(size 2.6 2.6)
 			(drill 1.3)
 			(layers "*.Cu" "*.Mask")
@@ -10614,7 +10614,7 @@
 			(uuid "8409f7ad-77d8-4906-88de-5cfb35ec1ded")
 		)
 		(pad "3" thru_hole circle
-			(at 10 0)
+			(at 10 0 270)
 			(size 2.6 2.6)
 			(drill 1.3)
 			(layers "*.Cu" "*.Mask")
@@ -13764,7 +13764,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "303d2e59-0cd9-4d21-9194-f6506574d033")
-		(at -208.615 77.965)
+		(at 302.58 115.6 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R72"
@@ -13824,16 +13824,6 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 1.04 0)
-			(end 1.81 0)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "639fa7ab-89a6-4c4a-9668-865549dcd8fd")
-		)
-		(fp_line
 			(start 9.12 0)
 			(end 8.35 0)
 			(stroke
@@ -13842,6 +13832,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "4c62622c-42b2-4190-8334-16a90d53ac7e")
+		)
+		(fp_line
+			(start 1.04 0)
+			(end 1.81 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "639fa7ab-89a6-4c4a-9668-865549dcd8fd")
 		)
 		(fp_rect
 			(start 1.81 -1.37)
@@ -13866,16 +13866,6 @@
 			(uuid "e78b03da-fc81-42bb-b9f4-e40edcc21b51")
 		)
 		(fp_line
-			(start 0 0)
-			(end 1.93 0)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "64e1a665-98f7-4de9-be77-7cb5daeb9561")
-		)
-		(fp_line
 			(start 10.16 0)
 			(end 8.23 0)
 			(stroke
@@ -13884,6 +13874,16 @@
 			)
 			(layer "F.Fab")
 			(uuid "1ea91861-6cbb-454c-a807-9b3224b9b25f")
+		)
+		(fp_line
+			(start 0 0)
+			(end 1.93 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "64e1a665-98f7-4de9-be77-7cb5daeb9561")
 		)
 		(fp_rect
 			(start 1.93 -1.25)
@@ -13908,7 +13908,7 @@
 			)
 		)
 		(pad "1" thru_hole circle
-			(at 0 0)
+			(at 0 0 180)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -13918,7 +13918,7 @@
 			(uuid "ee641f11-1665-419d-896c-3fae43fadf76")
 		)
 		(pad "2" thru_hole circle
-			(at 10.16 0)
+			(at 10.16 0 180)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -21703,7 +21703,7 @@
 	(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "436e5133-05de-485e-acee-16f08a84a8c4")
-		(at 275.55 138.15)
+		(at 275.95 134.15)
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C6"
@@ -26468,11 +26468,11 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "5bb6e8ca-c99d-4290-bdcd-9c8b4a7a36f6")
-		(at -133.075 57.985)
+		(at 268.66 156.5 90)
 		(descr "Through hole straight pin header, 1x05, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x05 2.54mm single row")
 		(property "Reference" "J23"
-			(at 0 -2.38 0)
+			(at 0 -2.38 90)
 			(layer "F.SilkS")
 			(uuid "13cd2213-4788-471a-a83c-58b30a156f8f")
 			(effects
@@ -26483,7 +26483,7 @@
 			)
 		)
 		(property "Value" "Conn_01x05_Pin"
-			(at 0 12.54 0)
+			(at 0 12.54 90)
 			(layer "F.Fab")
 			(uuid "57b49307-424d-484e-ae2e-fff980bec4a8")
 			(effects
@@ -26494,7 +26494,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "11bab1f6-f0ab-4a5c-a690-9d418e0a6930")
@@ -26505,7 +26505,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x05, script generated"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3c271d1e-e6c3-43dc-9282-c161e90d1bd9")
@@ -26548,14 +26548,14 @@
 			(uuid "884c1746-6d5b-4d50-bc28-0d1c110b1f4e")
 		)
 		(fp_line
-			(start -1.38 1.27)
-			(end -1.38 11.54)
+			(start 1.38 1.27)
+			(end 1.38 11.54)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "ab896ceb-de47-45bd-8122-c87fca364196")
+			(uuid "87be7cf1-8ce3-4781-bc2a-f68f2fcc19a5")
 		)
 		(fp_line
 			(start -1.38 1.27)
@@ -26568,6 +26568,16 @@
 			(uuid "6b078d14-69f4-46a1-b21c-0a6f71709b4f")
 		)
 		(fp_line
+			(start -1.38 1.27)
+			(end -1.38 11.54)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ab896ceb-de47-45bd-8122-c87fca364196")
+		)
+		(fp_line
 			(start -1.38 11.54)
 			(end 1.38 11.54)
 			(stroke
@@ -26576,16 +26586,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "45efb6ad-d817-468c-a430-a6ddcdf4b8ea")
-		)
-		(fp_line
-			(start 1.38 1.27)
-			(end 1.38 11.54)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "87be7cf1-8ce3-4781-bc2a-f68f2fcc19a5")
 		)
 		(fp_rect
 			(start -1.77 -1.77)
@@ -26599,24 +26599,14 @@
 			(uuid "720039c3-469c-48eb-9ad5-67209de45dba")
 		)
 		(fp_line
-			(start -1.27 -0.635)
-			(end -0.635 -1.27)
+			(start 1.27 -1.27)
+			(end 1.27 11.43)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "1acddb58-d56f-4ece-a349-116a526be24d")
-		)
-		(fp_line
-			(start -1.27 11.43)
-			(end -1.27 -0.635)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "df665aff-3f08-44c8-9b4e-6d18abf99f97")
+			(uuid "41f05e98-0a1d-4b5c-9cb5-e85e34cfde5d")
 		)
 		(fp_line
 			(start -0.635 -1.27)
@@ -26629,14 +26619,14 @@
 			(uuid "c40b08f7-b50c-4cdf-8650-4baf082954d6")
 		)
 		(fp_line
-			(start 1.27 -1.27)
-			(end 1.27 11.43)
+			(start -1.27 -0.635)
+			(end -0.635 -1.27)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "41f05e98-0a1d-4b5c-9cb5-e85e34cfde5d")
+			(uuid "1acddb58-d56f-4ece-a349-116a526be24d")
 		)
 		(fp_line
 			(start 1.27 11.43)
@@ -26648,8 +26638,18 @@
 			(layer "F.Fab")
 			(uuid "70443ea9-34ec-4195-83a6-1b791f622d69")
 		)
+		(fp_line
+			(start -1.27 11.43)
+			(end -1.27 -0.635)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "df665aff-3f08-44c8-9b4e-6d18abf99f97")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 5.08 90)
+			(at 0 5.08 0)
 			(layer "F.Fab")
 			(uuid "21200a7c-4a60-4272-8587-ec39c1ea2c9c")
 			(effects
@@ -26660,7 +26660,7 @@
 			)
 		)
 		(pad "1" thru_hole rect
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -26671,7 +26671,7 @@
 			(uuid "25c24f0c-39fd-45c4-836b-cbc809a657d6")
 		)
 		(pad "2" thru_hole circle
-			(at 0 2.54)
+			(at 0 2.54 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -26682,7 +26682,7 @@
 			(uuid "307ffc13-b481-45bb-a5f8-33a3ad417c6d")
 		)
 		(pad "3" thru_hole circle
-			(at 0 5.08)
+			(at 0 5.08 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -26693,7 +26693,7 @@
 			(uuid "be2db862-4c8f-4bef-9d0a-9976e2364d30")
 		)
 		(pad "4" thru_hole circle
-			(at 0 7.62)
+			(at 0 7.62 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -26704,7 +26704,7 @@
 			(uuid "f9557f96-d419-4ef6-acb3-4fbdea01e997")
 		)
 		(pad "5" thru_hole circle
-			(at 0 10.16)
+			(at 0 10.16 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -59365,11 +59365,11 @@
 	(footprint "Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "ad35d180-3b80-44b8-a5de-596fb23b0ae0")
-		(at -145.445 23.075)
+		(at 287 119.3 -90)
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=6*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 6mm width 2.5mm Capacitor")
 		(property "Reference" "C51"
-			(at 2.5 -2.5 0)
+			(at 2.5 -2.5 90)
 			(layer "F.SilkS")
 			(uuid "803aa42f-8520-40c7-b090-488bd750668e")
 			(effects
@@ -59380,7 +59380,7 @@
 			)
 		)
 		(property "Value" "10nF 50V"
-			(at 2.5 2.5 0)
+			(at 2.5 2.5 90)
 			(layer "F.Fab")
 			(uuid "7ee37b15-d9ce-424b-a076-6532668a98a3")
 			(effects
@@ -59391,7 +59391,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a58a7d43-66e5-475f-878e-f6e95f70293d")
@@ -59402,7 +59402,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4170484a-780d-4082-bfca-cad804ca825f")
@@ -59425,26 +59425,6 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.62 -1.37)
-			(end 5.62 -1.37)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "824388eb-ddcb-43ae-93c8-c5d2f8d60765")
-		)
-		(fp_line
-			(start -0.62 -0.835)
-			(end -0.62 -1.37)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "42172aa6-6b29-4d53-957d-e52a220d183e")
-		)
-		(fp_line
 			(start -0.62 1.37)
 			(end -0.62 0.835)
 			(stroke
@@ -59455,14 +59435,14 @@
 			(uuid "0a1c17c2-f027-4479-ae0a-49d63e16a893")
 		)
 		(fp_line
-			(start 5.62 -1.37)
-			(end 5.62 -0.835)
+			(start 5.62 1.37)
+			(end -0.62 1.37)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "0ddd99e0-c9fe-4da3-bba0-ae55de368646")
+			(uuid "b09319b6-a43c-4f93-ac1e-5da62ad221cb")
 		)
 		(fp_line
 			(start 5.62 0.835)
@@ -59475,14 +59455,34 @@
 			(uuid "a8bc0da9-ed4e-4c0c-a712-07b7d7897036")
 		)
 		(fp_line
-			(start 5.62 1.37)
-			(end -0.62 1.37)
+			(start -0.62 -0.835)
+			(end -0.62 -1.37)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "b09319b6-a43c-4f93-ac1e-5da62ad221cb")
+			(uuid "42172aa6-6b29-4d53-957d-e52a220d183e")
+		)
+		(fp_line
+			(start -0.62 -1.37)
+			(end 5.62 -1.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "824388eb-ddcb-43ae-93c8-c5d2f8d60765")
+		)
+		(fp_line
+			(start 5.62 -1.37)
+			(end 5.62 -0.835)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0ddd99e0-c9fe-4da3-bba0-ae55de368646")
 		)
 		(fp_rect
 			(start -1.05 -1.5)
@@ -59507,7 +59507,7 @@
 			(uuid "e461dbb3-c3dc-4bc4-b0ee-0f3d87e1942d")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 2.5 0 0)
+			(at 2.5 0 90)
 			(layer "F.Fab")
 			(uuid "a30aebed-df8d-447b-8a2f-1f83daf99939")
 			(effects
@@ -59518,7 +59518,7 @@
 			)
 		)
 		(pad "1" thru_hole circle
-			(at 0 0)
+			(at 0 0 270)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -59528,7 +59528,7 @@
 			(uuid "d579dadc-0f23-4a82-8ca3-1e0c8fb94bd5")
 		)
 		(pad "2" thru_hole circle
-			(at 5 0)
+			(at 5 0 270)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -60191,11 +60191,11 @@
 	(footprint "Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "afd7552f-23f7-436a-b1e1-cdbd338fa0a2")
-		(at -145.445 19.025)
+		(at 286.5 133.9 90)
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=6*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 6mm width 2.5mm Capacitor")
 		(property "Reference" "C47"
-			(at 2.5 -2.5 0)
+			(at 2.5 -2.5 90)
 			(layer "F.SilkS")
 			(uuid "9f0909a7-6ccf-4cf5-8284-40c58a31ddfc")
 			(effects
@@ -60206,7 +60206,7 @@
 			)
 		)
 		(property "Value" "10nF 50V"
-			(at 2.5 2.5 0)
+			(at 2.5 2.5 90)
 			(layer "F.Fab")
 			(uuid "7f5daae1-2add-4e74-bf1e-b015fb5cf38c")
 			(effects
@@ -60217,7 +60217,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dd6b20b3-f400-4ba0-9d8e-4b6c00465873")
@@ -60228,7 +60228,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a75faab9-835d-4c65-93f9-4029d18a9965")
@@ -60251,6 +60251,16 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
+			(start 5.62 -1.37)
+			(end 5.62 -0.835)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "beed70ce-c8f4-4be0-b9c0-923a8de1685f")
+		)
+		(fp_line
 			(start -0.62 -1.37)
 			(end 5.62 -1.37)
 			(stroke
@@ -60271,26 +60281,6 @@
 			(uuid "dee78565-d9b0-4655-8878-9d8e0f4a8184")
 		)
 		(fp_line
-			(start -0.62 1.37)
-			(end -0.62 0.835)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "ca677a33-630f-4d98-9097-fffe4896e794")
-		)
-		(fp_line
-			(start 5.62 -1.37)
-			(end 5.62 -0.835)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "beed70ce-c8f4-4be0-b9c0-923a8de1685f")
-		)
-		(fp_line
 			(start 5.62 0.835)
 			(end 5.62 1.37)
 			(stroke
@@ -60309,6 +60299,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "f9dc53d2-b6d0-4901-a20e-4ccf9507ff61")
+		)
+		(fp_line
+			(start -0.62 1.37)
+			(end -0.62 0.835)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ca677a33-630f-4d98-9097-fffe4896e794")
 		)
 		(fp_rect
 			(start -1.05 -1.5)
@@ -60333,7 +60333,7 @@
 			(uuid "273ca565-d61e-43c4-acfc-35c709558684")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 2.5 0 0)
+			(at 2.5 0 90)
 			(layer "F.Fab")
 			(uuid "95ea03ab-9a51-4735-8066-b73a8707853b")
 			(effects
@@ -60344,7 +60344,7 @@
 			)
 		)
 		(pad "1" thru_hole circle
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -60354,7 +60354,7 @@
 			(uuid "aed00c69-800b-481b-b82d-5780170a4056")
 		)
 		(pad "2" thru_hole circle
-			(at 5 0)
+			(at 5 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -62630,7 +62630,7 @@
 	(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "b4649f2d-d41d-4cea-8ccc-c5af70549667")
-		(at -145.445 14.975)
+		(at 181.8 180 180)
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C42"
@@ -62690,44 +62690,14 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.12 -1.37)
-			(end 5.12 -1.37)
+			(start 5.12 1.37)
+			(end -0.12 1.37)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "9b240e0b-dd90-4fc0-8350-d38bc72231ff")
-		)
-		(fp_line
-			(start -0.12 -1.033)
-			(end -0.12 -1.37)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "1aceba98-3671-4b70-9676-ff284ef49f37")
-		)
-		(fp_line
-			(start -0.12 1.37)
-			(end -0.12 1.033)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "51084aa4-0c8f-4e7d-8643-64f45abbd914")
-		)
-		(fp_line
-			(start 5.12 -1.37)
-			(end 5.12 -1.033)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "2c324a05-8d15-47b4-936a-dfb7713c1aad")
+			(uuid "33ba70c7-68de-41e9-b0aa-c61d310ca175")
 		)
 		(fp_line
 			(start 5.12 1.033)
@@ -62740,14 +62710,44 @@
 			(uuid "079e97b3-a352-4236-b530-c1cdc234a7b7")
 		)
 		(fp_line
-			(start 5.12 1.37)
-			(end -0.12 1.37)
+			(start 5.12 -1.37)
+			(end 5.12 -1.033)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "33ba70c7-68de-41e9-b0aa-c61d310ca175")
+			(uuid "2c324a05-8d15-47b4-936a-dfb7713c1aad")
+		)
+		(fp_line
+			(start -0.12 1.37)
+			(end -0.12 1.033)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "51084aa4-0c8f-4e7d-8643-64f45abbd914")
+		)
+		(fp_line
+			(start -0.12 -1.033)
+			(end -0.12 -1.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1aceba98-3671-4b70-9676-ff284ef49f37")
+		)
+		(fp_line
+			(start -0.12 -1.37)
+			(end 5.12 -1.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9b240e0b-dd90-4fc0-8350-d38bc72231ff")
 		)
 		(fp_rect
 			(start -1.05 -1.5)
@@ -62783,7 +62783,7 @@
 			)
 		)
 		(pad "1" thru_hole circle
-			(at 0 0)
+			(at 0 0 180)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -62793,7 +62793,7 @@
 			(uuid "d21626fd-f297-44d0-b165-1f766febad5d")
 		)
 		(pad "2" thru_hole circle
-			(at 5 0)
+			(at 5 0 180)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -69882,7 +69882,7 @@
 	(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "c7ec39bd-566e-4e24-8d7f-bd1d5ae8e48a")
-		(at 269.65 138.45 180)
+		(at 270.05 134.45 180)
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C7"
@@ -72109,7 +72109,7 @@
 	(footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "d0702fbf-6c9a-42f9-ae3e-8a0fb6e06fd8")
-		(at -144.655225 51.125)
+		(at 186.4 183.2)
 		(descr "CP, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=7mm, Electrolytic Capacitor")
 		(tags "CP Radial series Radial pin pitch 2.00mm diameter 5mm height 7mm Electrolytic Capacitor")
 		(property "Reference" "C43"
@@ -84172,7 +84172,7 @@
 	(footprint "xmitter:Adafruit_757_BSS138_LevelShifter"
 		(layer "F.Cu")
 		(uuid "f47a9692-b278-4f17-a581-27cbbfb0048d")
-		(at 273.65 149.15)
+		(at 274.05 145.15)
 		(descr "Adafruit #757 4-channel I2C-safe Bi-directional Logic Level Converter breakout (BSS138-based). PCB approximately 20.3 x 14.0 mm. Two 6-pin 0.1 inch headers on the long edges, row-to-row centerline distance 12.7 mm (0.5 inch). LV side (left column, pins 1-6): LV, GND, LV1, LV2, LV3, LV4. HV side (right column, pins 7-12): HV, GND, HV1, HV2, HV3, HV4. Both GND pins are tied together on the breakout. 10K pull-ups to LV and HV already present on the breakout; no external pull-ups needed when the breakouts downstream also carry pull-ups. VERIFY actual row-to-row spacing against physical stock before fab.")
 		(tags "Adafruit level-shifter BSS138 I2C bidirectional 757 breakout")
 		(property "Reference" "U2"
@@ -88140,6 +88140,19 @@
 		(at 290.3 212.4 90)
 		(layer "F.SilkS")
 		(uuid "80d6b485-9f15-439f-bb67-4cd5564697e2")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "    Paddle\nTip Ring Sleeve"
+		(at 292.3 135.5 90)
+		(layer "F.SilkS")
+		(uuid "be8c1179-f478-4104-8719-d5fac63a9582")
 		(effects
 			(font
 				(size 1.5 1.5)
