@@ -3,7 +3,7 @@
 	(generator "manual")
 	(generator_version "9.0")
 	(layer "F.Cu")
-	(descr "Adafruit Si5351A clock generator STEMMA QT breakout - mounts on M2.5 standoffs above PCB, 10 jumper wires from breakout pin holes down to landing pads. Two 5-pin rows: TOP row = CLK2 / GND / CLK1 / GND / CLK0 (with GND spacers for RF isolation between clocks); BOTTOM row = VIN / 3V / GND / SDA / SCL. Board 25.4 x 17.78 mm (1.00 x 0.70 in), mounting holes at 20.32 x 12.70 mm (0.80 x 0.50 in), pin rows share Y with mounting holes at +/-6.35 mm - all verified against physical breakout 2026-07-08.")
+	(descr "Adafruit Si5351A clock generator STEMMA QT breakout - mounts on M2.5 standoffs above PCB, 10 jumper wires from breakout pin holes down to landing pads. Two 5-pin rows: TOP row = CLK0 / GND / CLK1 / GND / CLK2 (with GND spacers for RF isolation between clocks); BOTTOM row = VIN / 3V3 / GND / SCL / SDA. Board 25.4 x 17.78 mm (1.00 x 0.70 in), mounting holes at 20.32 x 12.70 mm (0.80 x 0.50 in), pin rows share Y with mounting holes at +/-6.35 mm - all verified against physical breakout 2026-07-08.")
 	(tags "adafruit si5351a clock generator stemma qt breakout")
 	(attr through_hole)
 	(property "Reference" "U**"
@@ -65,7 +65,7 @@
 			(font (size 0.7 0.7) (thickness 0.12))
 		)
 	)
-	(fp_text user "CLK2  G  CLK1  G  CLK0"
+	(fp_text user "CLK0  G  CLK1  G  CLK2"
 		(at 0 -7.62 0)
 		(layer "F.SilkS")
 		(uuid "00000000-0000-0000-0000-000000000013")
@@ -73,7 +73,7 @@
 			(font (size 0.6 0.6) (thickness 0.10))
 		)
 	)
-	(fp_text user "SDA  SCL  GND  3V3  VIN"
+	(fp_text user "VIN  3V3  GND  SCL  SDA"
 		(at 0 7.62 0)
 		(layer "F.SilkS")
 		(uuid "00000000-0000-0000-0000-000000000014")
