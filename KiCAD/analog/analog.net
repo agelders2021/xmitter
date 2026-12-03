@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "C:\\Users\\AlAnd\\Git Backed Projects\\xmitter\\KiCAD\\analog\\analog.kicad_sch")
-		(date "2026-12-02T20:54:08")
+		(date "2026-12-03T11:23:56")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -2035,23 +2035,23 @@
 			)
 		)
 		(comp
-			(ref "Q5")
-			(value "2N7000")
-			(footprint "Package_TO_SOT_THT:TO-92_Inline_Wide")
-			(datasheet "https://www.vishay.com/docs/70226/70226.pdf")
-			(description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
+			(ref "Q9")
+			(value "2N7002")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
+			(datasheet "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF")
+			(description "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23")
 			(fields
 				(field
-					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline_Wide")
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
-					(name "Datasheet") "https://www.vishay.com/docs/70226/70226.pdf")
+					(name "Datasheet") "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF")
 				(field
-					(name "Description") "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
+					(name "Description") "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23")
 			)
 			(libsource
 				(lib "Transistor_FET")
-				(part "2N7000")
-				(description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
+				(part "2N7002")
+				(description "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23")
 			)
 			(property
 				(name "Sheetname")
@@ -2063,143 +2063,29 @@
 			)
 			(property
 				(name "ki_keywords")
-				(value "N-Channel MOSFET Logic-Level")
+				(value "N-Channel Switching MOSFET")
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "TO?92*")
+				(value "SOT?23*")
 			)
 			(sheetpath
 				(names "/Arduino/")
 				(tstamps "/2d83d0b5-86d4-4ced-ab68-6465e3dc2d72/")
 			)
-			(tstamps "28414ec7-ae07-4fc6-835d-55df4f8672ee")
+			(tstamps "a5beed6a-463c-4052-9dff-4e8b301af8d0")
 			(units
 				(unit
 					(name "A")
 					(pins
 						(pin
-							(num "2")
+							(num "1")
 						)
 						(pin
 							(num "3")
 						)
 						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "Q6")
-			(value "2N7000")
-			(footprint "Package_TO_SOT_THT:TO-92_Inline_Wide")
-			(datasheet "https://www.vishay.com/docs/70226/70226.pdf")
-			(description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
-			(fields
-				(field
-					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline_Wide")
-				(field
-					(name "Datasheet") "https://www.vishay.com/docs/70226/70226.pdf")
-				(field
-					(name "Description") "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
-			)
-			(libsource
-				(lib "Transistor_FET")
-				(part "2N7000")
-				(description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
-			)
-			(property
-				(name "Sheetname")
-				(value "Arduino")
-			)
-			(property
-				(name "Sheetfile")
-				(value "arduino.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "N-Channel MOSFET Logic-Level")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "TO?92*")
-			)
-			(sheetpath
-				(names "/Arduino/")
-				(tstamps "/2d83d0b5-86d4-4ced-ab68-6465e3dc2d72/")
-			)
-			(tstamps "3f4d9faf-78ea-4797-8497-d246fe440484")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
 							(num "2")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "Q7")
-			(value "2N7000")
-			(footprint "Package_TO_SOT_THT:TO-92_Inline_Wide")
-			(datasheet "https://www.vishay.com/docs/70226/70226.pdf")
-			(description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
-			(fields
-				(field
-					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline_Wide")
-				(field
-					(name "Datasheet") "https://www.vishay.com/docs/70226/70226.pdf")
-				(field
-					(name "Description") "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
-			)
-			(libsource
-				(lib "Transistor_FET")
-				(part "2N7000")
-				(description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
-			)
-			(property
-				(name "Sheetname")
-				(value "Arduino")
-			)
-			(property
-				(name "Sheetfile")
-				(value "arduino.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "N-Channel MOSFET Logic-Level")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "TO?92*")
-			)
-			(sheetpath
-				(names "/Arduino/")
-				(tstamps "/2d83d0b5-86d4-4ced-ab68-6465e3dc2d72/")
-			)
-			(tstamps "d7808eb3-9eb2-4b49-8378-8879d144356b")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "1")
 						)
 					)
 				)
@@ -2207,22 +2093,22 @@
 		)
 		(comp
 			(ref "Q10")
-			(value "2N7000")
-			(footprint "Package_TO_SOT_THT:TO-92_Inline_Wide")
-			(datasheet "https://www.vishay.com/docs/70226/70226.pdf")
-			(description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
+			(value "2N7002")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
+			(datasheet "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF")
+			(description "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23")
 			(fields
 				(field
-					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline_Wide")
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
-					(name "Datasheet") "https://www.vishay.com/docs/70226/70226.pdf")
+					(name "Datasheet") "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF")
 				(field
-					(name "Description") "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
+					(name "Description") "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23")
 			)
 			(libsource
 				(lib "Transistor_FET")
-				(part "2N7000")
-				(description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
+				(part "2N7002")
+				(description "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23")
 			)
 			(property
 				(name "Sheetname")
@@ -2234,29 +2120,143 @@
 			)
 			(property
 				(name "ki_keywords")
-				(value "N-Channel MOSFET Logic-Level")
+				(value "N-Channel Switching MOSFET")
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "TO?92*")
+				(value "SOT?23*")
 			)
 			(sheetpath
 				(names "/Arduino/")
 				(tstamps "/2d83d0b5-86d4-4ced-ab68-6465e3dc2d72/")
 			)
-			(tstamps "74f91b6b-d109-45ec-8d54-3873d41c92a0")
+			(tstamps "81810ff6-e5a8-48b1-8a41-fdb6a4008283")
 			(units
 				(unit
 					(name "A")
 					(pins
 						(pin
-							(num "2")
+							(num "1")
 						)
 						(pin
 							(num "3")
 						)
 						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q11")
+			(value "2N7002")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
+			(datasheet "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF")
+			(description "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23")
+			(fields
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+				(field
+					(name "Datasheet") "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF")
+				(field
+					(name "Description") "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23")
+			)
+			(libsource
+				(lib "Transistor_FET")
+				(part "2N7002")
+				(description "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23")
+			)
+			(property
+				(name "Sheetname")
+				(value "Arduino")
+			)
+			(property
+				(name "Sheetfile")
+				(value "arduino.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "N-Channel Switching MOSFET")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?23*")
+			)
+			(sheetpath
+				(names "/Arduino/")
+				(tstamps "/2d83d0b5-86d4-4ced-ab68-6465e3dc2d72/")
+			)
+			(tstamps "dce5af4d-5a4f-42c3-b95d-1e6e763964eb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
 							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q12")
+			(value "2N7002")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
+			(datasheet "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF")
+			(description "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23")
+			(fields
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+				(field
+					(name "Datasheet") "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF")
+				(field
+					(name "Description") "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23")
+			)
+			(libsource
+				(lib "Transistor_FET")
+				(part "2N7002")
+				(description "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23")
+			)
+			(property
+				(name "Sheetname")
+				(value "Arduino")
+			)
+			(property
+				(name "Sheetfile")
+				(value "arduino.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "N-Channel Switching MOSFET")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?23*")
+			)
+			(sheetpath
+				(names "/Arduino/")
+				(tstamps "/2d83d0b5-86d4-4ced-ab68-6465e3dc2d72/")
+			)
+			(tstamps "a0c260df-0b01-421f-b749-34cb97324d39")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
 						)
 					)
 				)
@@ -3911,8 +3911,8 @@
 		)
 		(comp
 			(ref "U18")
-			(value "CD14538B")
-			(footprint "Package_DIP:DIP-16_W7.62mm")
+			(value "CD14538BM")
+			(footprint "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm")
 			(datasheet "https://www.ti.com/lit/ds/symlink/cd14538b.pdf")
 			(description "Dual precision retriggerable/resettable monostable multivibrator, CMOS, PDIP-16, VDD=3-18V")
 			(fields
@@ -3921,7 +3921,7 @@
 				(field
 					(name "MPN") "CD14538BE")
 				(field
-					(name "Footprint") "Package_DIP:DIP-16_W7.62mm")
+					(name "Footprint") "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm")
 				(field
 					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/cd14538b.pdf")
 				(field
@@ -4501,8 +4501,8 @@
 		)
 		(comp
 			(ref "D3")
-			(value "1N4733A")
-			(footprint "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal")
+			(value "MMSZ4733A-7-F")
+			(footprint "Diode_SMD:D_SOD-123")
 			(datasheet "https://www.onsemi.com/pdf/datasheet/1n4736at-d.pdf")
 			(description "5.1V 1W Zener diode, DO-41")
 			(fields
@@ -4511,7 +4511,7 @@
 				(field
 					(name "MPN") "1N4733A")
 				(field
-					(name "Footprint") "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal")
+					(name "Footprint") "Diode_SMD:D_SOD-123")
 				(field
 					(name "Datasheet") "https://www.onsemi.com/pdf/datasheet/1n4736at-d.pdf")
 				(field
@@ -5616,13 +5616,13 @@
 		)
 		(comp
 			(ref "U4")
-			(value "MCP4922-EP")
-			(footprint "Package_DIP:DIP-14_W7.62mm")
+			(value "MCP4922-E/SL")
+			(footprint "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm")
 			(datasheet "http://ww1.microchip.com/downloads/en/devicedoc/21897a.pdf")
 			(description "Dual 12-bit Digital to Analog Converter, SPI Interface, PDIP-14")
 			(fields
 				(field
-					(name "Footprint") "Package_DIP:DIP-14_W7.62mm")
+					(name "Footprint") "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm")
 				(field
 					(name "Datasheet") "http://ww1.microchip.com/downloads/en/devicedoc/21897a.pdf")
 				(field
@@ -5706,13 +5706,13 @@
 		)
 		(comp
 			(ref "U9")
-			(value "74HCT125")
-			(footprint "xmitter:DIP-14_W7.62mm")
+			(value "SN74HCT125D")
+			(footprint "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm")
 			(datasheet "https://www.ti.com/lit/ds/symlink/sn74hct125.pdf")
 			(description "Quad bus buffer with 3-state outputs, TTL-level inputs (HCT family). Use for 3.3V to 5V unidirectional level shifting.")
 			(fields
 				(field
-					(name "Footprint") "xmitter:DIP-14_W7.62mm")
+					(name "Footprint") "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm")
 				(field
 					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/sn74hct125.pdf")
 				(field
@@ -5819,13 +5819,13 @@
 		)
 		(comp
 			(ref "U11")
-			(value "TL071CP")
-			(footprint "Package_DIP:DIP-8_W7.62mm")
+			(value "TL071CD")
+			(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
 			(datasheet "https://www.ti.com/lit/ds/symlink/lm7171.pdf")
 			(description "Single Very High Speed High Output Current Voltage Feedback Amplifier, DIP-8")
 			(fields
 				(field
-					(name "Footprint") "Package_DIP:DIP-8_W7.62mm")
+					(name "Footprint") "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
 				(field
 					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/lm7171.pdf")
 				(field
@@ -6452,8 +6452,8 @@
 		)
 		(comp
 			(ref "U12")
-			(value "AM26LS32ACN")
-			(footprint "Package_DIP:DIP-16_W7.62mm")
+			(value "AM26LS32ACD")
+			(footprint "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm")
 			(datasheet "https://www.ti.com/lit/ds/symlink/am26ls32ac.pdf")
 			(description "Quad Differential Line Receiver, RS-422/RS-423, DIP-16, TTL outputs, VCC=5V")
 			(fields
@@ -6462,7 +6462,7 @@
 				(field
 					(name "MPN") "AM26LS32ACN")
 				(field
-					(name "Footprint") "Package_DIP:DIP-16_W7.62mm")
+					(name "Footprint") "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm")
 				(field
 					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/am26ls32ac.pdf")
 				(field
@@ -6556,13 +6556,13 @@
 		)
 		(comp
 			(ref "U14")
-			(value "CD74HC4050E")
-			(footprint "xmitter:DIP-16_W7.62mm")
+			(value "CD74HC4050M")
+			(footprint "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm")
 			(datasheet "https://www.ti.com/lit/ds/symlink/cd74hc4050.pdf")
 			(description "Hex non-inverting buffer, HC family (CMOS), 5V tolerant inputs on 3.3V V_DD. Use for logic buffering / level translation / high-impedance isolation.")
 			(fields
 				(field
-					(name "Footprint") "xmitter:DIP-16_W7.62mm")
+					(name "Footprint") "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm")
 				(field
 					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/cd74hc4050.pdf")
 				(field
@@ -8743,13 +8743,13 @@
 		)
 		(comp
 			(ref "U1")
-			(value "LM7171xIN")
-			(footprint "Package_DIP:DIP-8_W7.62mm")
+			(value "LM7171AIM")
+			(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
 			(datasheet "https://www.ti.com/lit/ds/symlink/lm7171.pdf")
 			(description "Single Very High Speed High Output Current Voltage Feedback Amplifier, DIP-8")
 			(fields
 				(field
-					(name "Footprint") "Package_DIP:DIP-8_W7.62mm")
+					(name "Footprint") "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
 				(field
 					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/lm7171.pdf")
 				(field
@@ -9794,12 +9794,12 @@
 		)
 		(comp
 			(ref "D1")
-			(value "1N5822")
-			(footprint "Diode_THT:D_DO-201AD_P15.24mm_Horizontal")
+			(value "SS34")
+			(footprint "Diode_SMD:D_SMA")
 			(description "Schottky diode")
 			(fields
 				(field
-					(name "Footprint") "Diode_THT:D_DO-201AD_P15.24mm_Horizontal")
+					(name "Footprint") "Diode_SMD:D_SMA")
 				(field
 					(name "Datasheet")
 				)
@@ -9848,8 +9848,8 @@
 		)
 		(comp
 			(ref "D5")
-			(value "1N4001")
-			(footprint "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal")
+			(value "M1")
+			(footprint "Diode_SMD:D_SMA")
 			(datasheet "http://www.vishay.com/docs/88503/1n4001.pdf")
 			(description "50V 1A General Purpose Rectifier Diode, DO-41")
 			(fields
@@ -9858,7 +9858,7 @@
 				(field
 					(name "Sim.Pins") "1=K 2=A")
 				(field
-					(name "Footprint") "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal")
+					(name "Footprint") "Diode_SMD:D_SMA")
 				(field
 					(name "Datasheet") "http://www.vishay.com/docs/88503/1n4001.pdf")
 				(field
@@ -9914,8 +9914,8 @@
 		)
 		(comp
 			(ref "D7")
-			(value "1N4001")
-			(footprint "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal")
+			(value "M1")
+			(footprint "Diode_SMD:D_SMA")
 			(datasheet "http://www.vishay.com/docs/88503/1n4001.pdf")
 			(description "50V 1A General Purpose Rectifier Diode, DO-41")
 			(fields
@@ -9924,7 +9924,7 @@
 				(field
 					(name "Sim.Pins") "1=K 2=A")
 				(field
-					(name "Footprint") "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal")
+					(name "Footprint") "Diode_SMD:D_SMA")
 				(field
 					(name "Datasheet") "http://www.vishay.com/docs/88503/1n4001.pdf")
 				(field
@@ -11129,13 +11129,13 @@
 		)
 		(comp
 			(ref "U7")
-			(value "LT1054")
-			(footprint "Package_DIP:DIP-8_W7.62mm")
+			(value "LT1054CS8")
+			(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
 			(datasheet "https://www.analog.com/media/en/technical-documentation/data-sheets/1054lfh.pdf")
 			(description "Switched-Capacitor Voltage Converter with Regulator, output current 100mA, operating range 3.5V to 15V, low loss 1.1V at 100mA, DIP-8/SO-8")
 			(fields
 				(field
-					(name "Footprint") "Package_DIP:DIP-8_W7.62mm")
+					(name "Footprint") "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
 				(field
 					(name "Datasheet") "https://www.analog.com/media/en/technical-documentation/data-sheets/1054lfh.pdf")
 				(field
@@ -11813,13 +11813,13 @@
 		)
 		(comp
 			(ref "D8")
-			(value "1N5711")
-			(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+			(value "1N5711W")
+			(footprint "Diode_SMD:D_SOD-123")
 			(datasheet "https://www.microsemi.com/document-portal/doc_download/8865-lds-0040-datasheet")
 			(description "70V 33mA Schottky diode, DO-35")
 			(fields
 				(field
-					(name "Footprint") "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+					(name "Footprint") "Diode_SMD:D_SOD-123")
 				(field
 					(name "Datasheet") "https://www.microsemi.com/document-portal/doc_download/8865-lds-0040-datasheet")
 				(field
@@ -11867,13 +11867,13 @@
 		)
 		(comp
 			(ref "D10")
-			(value "1N5711")
-			(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+			(value "1N5711W")
+			(footprint "Diode_SMD:D_SOD-123")
 			(datasheet "https://www.microsemi.com/document-portal/doc_download/8865-lds-0040-datasheet")
 			(description "70V 33mA Schottky diode, DO-35")
 			(fields
 				(field
-					(name "Footprint") "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+					(name "Footprint") "Diode_SMD:D_SOD-123")
 				(field
 					(name "Datasheet") "https://www.microsemi.com/document-portal/doc_download/8865-lds-0040-datasheet")
 				(field
@@ -11921,13 +11921,13 @@
 		)
 		(comp
 			(ref "D11")
-			(value "1N5711")
-			(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+			(value "1N5711W")
+			(footprint "Diode_SMD:D_SOD-123")
 			(datasheet "https://www.microsemi.com/document-portal/doc_download/8865-lds-0040-datasheet")
 			(description "70V 33mA Schottky diode, DO-35")
 			(fields
 				(field
-					(name "Footprint") "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+					(name "Footprint") "Diode_SMD:D_SOD-123")
 				(field
 					(name "Datasheet") "https://www.microsemi.com/document-portal/doc_download/8865-lds-0040-datasheet")
 				(field
@@ -12644,13 +12644,13 @@
 		)
 		(comp
 			(ref "U19")
-			(value "LM386")
-			(footprint "Package_DIP:DIP-8_W7.62mm")
+			(value "LM386M-1")
+			(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
 			(datasheet "http://www.ti.com/lit/ds/symlink/lm386.pdf")
 			(description "Low Voltage Audio Power Amplifier, DIP-8/SOIC-8/SSOP-8")
 			(fields
 				(field
-					(name "Footprint") "Package_DIP:DIP-8_W7.62mm")
+					(name "Footprint") "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
 				(field
 					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/lm386.pdf")
 				(field
@@ -13864,13 +13864,13 @@
 		)
 		(comp
 			(ref "D9")
-			(value "1N5711")
-			(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+			(value "1N5711W")
+			(footprint "Diode_SMD:D_SOD-123")
 			(datasheet "https://www.microsemi.com/document-portal/doc_download/8865-lds-0040-datasheet")
 			(description "70V 33mA Schottky diode, DO-35")
 			(fields
 				(field
-					(name "Footprint") "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+					(name "Footprint") "Diode_SMD:D_SOD-123")
 				(field
 					(name "Datasheet") "https://www.microsemi.com/document-portal/doc_download/8865-lds-0040-datasheet")
 				(field
@@ -15127,13 +15127,13 @@
 		)
 		(comp
 			(ref "U201")
-			(value "LM393")
-			(footprint "Package_DIP:DIP-8_W7.62mm")
+			(value "LM393D")
+			(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
 			(datasheet "http://www.ti.com/lit/ds/symlink/lm393.pdf")
 			(description "Low-Power, Low-Offset Voltage, Dual Comparators, DIP-8/SOIC-8/TO-99-8")
 			(fields
 				(field
-					(name "Footprint") "Package_DIP:DIP-8_W7.62mm")
+					(name "Footprint") "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
 				(field
 					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/lm393.pdf")
 				(field
@@ -15211,8 +15211,8 @@
 		)
 		(comp
 			(ref "U202")
-			(value "CD74HC4066")
-			(footprint "Package_DIP:DIP-14_W7.62mm")
+			(value "CD74HC4066M")
+			(footprint "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm")
 			(datasheet "https://www.ti.com/lit/ds/symlink/cd74hc4066.pdf")
 			(description "Quad bilateral analog switch, CMOS, PDIP-14, VCC=2-10V. Each switch turned on by high-level voltage on its control input.")
 			(fields
@@ -15221,7 +15221,7 @@
 				(field
 					(name "MPN") "CD74HC4066E")
 				(field
-					(name "Footprint") "Package_DIP:DIP-14_W7.62mm")
+					(name "Footprint") "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm")
 				(field
 					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/cd74hc4066.pdf")
 				(field
@@ -16844,6 +16844,44 @@
 					(num "2")
 					(name "G")
 					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "D")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Transistor_FET")
+			(part "2N7002")
+			(description "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23")
+			(docs "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF")
+			(footprints
+				(fp "SOT?23*")
+			)
+			(fields
+				(field
+					(name "Reference") "Q")
+				(field
+					(name "Value") "2N7002")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+				(field
+					(name "Datasheet") "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF")
+				(field
+					(name "Description") "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "G")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "S")
+					(type "passive")
 				)
 				(pin
 					(num "3")
@@ -20181,14 +20219,14 @@
 			)
 			(node
 				(ref "Q10")
-				(pin "1")
-				(pinfunction "S_1")
+				(pin "2")
+				(pinfunction "S_2")
 				(pintype "passive")
 			)
 			(node
-				(ref "Q7")
-				(pin "1")
-				(pinfunction "S_1")
+				(ref "Q9")
+				(pin "2")
+				(pinfunction "S_2")
 				(pintype "passive")
 			)
 			(node
@@ -20526,9 +20564,9 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "Q7")
-				(pin "2")
-				(pinfunction "G_2")
+				(ref "Q9")
+				(pin "1")
+				(pinfunction "G_1")
 				(pintype "input")
 			)
 			(node
@@ -21765,35 +21803,12 @@
 		)
 		(net
 			(code "114")
-			(name "Net-(Q5-S)")
-			(class "Default")
-			(node
-				(ref "Q5")
-				(pin "1")
-				(pinfunction "S_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q6")
-				(pin "1")
-				(pinfunction "S_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q7")
-				(pin "3")
-				(pinfunction "D_3")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "115")
 			(name "Net-(Q10-G)")
 			(class "Default")
 			(node
 				(ref "Q10")
-				(pin "2")
-				(pinfunction "G_2")
+				(pin "1")
+				(pinfunction "G_1")
 				(pintype "input")
 			)
 			(node
@@ -21801,6 +21816,29 @@
 				(pin "7")
 				(pinfunction "~{Q}_A_7")
 				(pintype "output")
+			)
+		)
+		(net
+			(code "115")
+			(name "Net-(Q11-S)")
+			(class "Default")
+			(node
+				(ref "Q11")
+				(pin "2")
+				(pinfunction "S_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q12")
+				(pin "2")
+				(pinfunction "S_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q9")
+				(pin "3")
+				(pinfunction "D_3")
+				(pintype "passive")
 			)
 		)
 		(net
@@ -23140,9 +23178,9 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "Q5")
-				(pin "2")
-				(pinfunction "G_2")
+				(ref "Q12")
+				(pin "1")
+				(pinfunction "G_1")
 				(pintype "input")
 			)
 			(node
@@ -23157,7 +23195,7 @@
 			(name "SS_PA_INRUSH")
 			(class "Default")
 			(node
-				(ref "Q6")
+				(ref "Q11")
 				(pin "3")
 				(pinfunction "D_3")
 				(pintype "passive")
@@ -23179,9 +23217,9 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "Q6")
-				(pin "2")
-				(pinfunction "G_2")
+				(ref "Q11")
+				(pin "1")
+				(pinfunction "G_1")
 				(pintype "input")
 			)
 			(node
@@ -23245,7 +23283,7 @@
 			(name "SS_PWR_RLY")
 			(class "Default")
 			(node
-				(ref "Q5")
+				(ref "Q12")
 				(pin "3")
 				(pinfunction "D_3")
 				(pintype "passive")
@@ -23876,7 +23914,7 @@
 				(ref "U20")
 				(pin "38")
 				(pinfunction "BAUD0_38")
-				(pintype "input")
+				(pintype "input+no_connect")
 			)
 		)
 		(net
@@ -23887,7 +23925,7 @@
 				(ref "U20")
 				(pin "37")
 				(pinfunction "BAUD1_37")
-				(pintype "input")
+				(pintype "input+no_connect")
 			)
 		)
 		(net
@@ -23898,7 +23936,7 @@
 				(ref "U20")
 				(pin "7")
 				(pinfunction "DEBUG_7")
-				(pintype "output")
+				(pintype "output+no_connect")
 			)
 		)
 		(net
@@ -23909,7 +23947,7 @@
 				(ref "U20")
 				(pin "30")
 				(pinfunction "HM_30")
-				(pintype "bidirectional")
+				(pintype "bidirectional+no_connect")
 			)
 		)
 		(net
@@ -23920,7 +23958,7 @@
 				(ref "U20")
 				(pin "29")
 				(pinfunction "HP_29")
-				(pintype "bidirectional")
+				(pintype "bidirectional+no_connect")
 			)
 		)
 		(net
@@ -23931,7 +23969,7 @@
 				(ref "U20")
 				(pin "21")
 				(pinfunction "IO1_21")
-				(pintype "bidirectional")
+				(pintype "bidirectional+no_connect")
 			)
 		)
 		(net
@@ -23942,7 +23980,7 @@
 				(ref "U20")
 				(pin "22")
 				(pinfunction "IO2_22")
-				(pintype "bidirectional")
+				(pintype "bidirectional+no_connect")
 			)
 		)
 		(net
@@ -23953,7 +23991,7 @@
 				(ref "U20")
 				(pin "23")
 				(pinfunction "IO3_23")
-				(pintype "bidirectional")
+				(pintype "bidirectional+no_connect")
 			)
 		)
 		(net
@@ -23964,7 +24002,7 @@
 				(ref "U20")
 				(pin "24")
 				(pinfunction "IO4_24")
-				(pintype "bidirectional")
+				(pintype "bidirectional+no_connect")
 			)
 		)
 		(net
@@ -23975,7 +24013,7 @@
 				(ref "U20")
 				(pin "48")
 				(pinfunction "LED0_48")
-				(pintype "output")
+				(pintype "output+no_connect")
 			)
 		)
 		(net
@@ -23986,7 +24024,7 @@
 				(ref "U20")
 				(pin "1")
 				(pinfunction "LED1_1")
-				(pintype "output")
+				(pintype "output+no_connect")
 			)
 		)
 		(net
@@ -23997,7 +24035,7 @@
 				(ref "U20")
 				(pin "2")
 				(pinfunction "LED2_2")
-				(pintype "output")
+				(pintype "output+no_connect")
 			)
 		)
 		(net
@@ -24239,7 +24277,7 @@
 				(ref "U20")
 				(pin "3")
 				(pinfunction "RST_3")
-				(pintype "input")
+				(pintype "input+no_connect")
 			)
 		)
 		(net
@@ -24250,7 +24288,7 @@
 				(ref "U20")
 				(pin "4")
 				(pinfunction "S0_4")
-				(pintype "input")
+				(pintype "input+no_connect")
 			)
 		)
 		(net
@@ -24261,7 +24299,7 @@
 				(ref "U20")
 				(pin "5")
 				(pinfunction "S1_5")
-				(pintype "input")
+				(pintype "input+no_connect")
 			)
 		)
 		(net
@@ -24272,7 +24310,7 @@
 				(ref "U20")
 				(pin "45")
 				(pinfunction "SEL_45")
-				(pintype "input")
+				(pintype "input+no_connect")
 			)
 		)
 		(net
@@ -24283,7 +24321,7 @@
 				(ref "U20")
 				(pin "26")
 				(pinfunction "TNOW_26")
-				(pintype "output")
+				(pintype "output+no_connect")
 			)
 		)
 		(net
@@ -24294,7 +24332,7 @@
 				(ref "U20")
 				(pin "16")
 				(pinfunction "XI_16")
-				(pintype "passive")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
@@ -24305,7 +24343,7 @@
 				(ref "U20")
 				(pin "17")
 				(pinfunction "XO_17")
-				(pintype "passive")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
@@ -24316,7 +24354,7 @@
 				(ref "U20")
 				(pin "6")
 				(pinfunction "xOSC_6")
-				(pintype "input")
+				(pintype "input+no_connect")
 			)
 		)
 	)
