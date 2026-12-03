@@ -1974,6 +1974,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "xmitter:CH9350L"
 			(pin_names
 				(offset 1.016)
@@ -3068,6 +3183,12 @@
 		)
 	)
 	(junction
+		(at 179.07 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "20153905-4014-4f4e-96a5-164e96431fb9")
+	)
+	(junction
 		(at 147.32 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3092,10 +3213,100 @@
 		(uuid "e2751613-09d8-476c-9fec-8acd3e70da31")
 	)
 	(junction
+		(at 232.41 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ec9d6140-84fa-4076-a08d-d5c916cd4220")
+	)
+	(junction
 		(at 198.12 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fed4fafa-0655-4b9c-92f8-c2f04adf039f")
+	)
+	(no_connect
+		(at 149.86 104.14)
+		(uuid "2052a4cb-5993-4a6c-a0f0-6297bc95d5ed")
+	)
+	(no_connect
+		(at 125.73 82.55)
+		(uuid "242b2fb9-9b3b-41f9-8448-06034e5889c5")
+	)
+	(no_connect
+		(at 125.73 77.47)
+		(uuid "2d8e712e-9440-4991-a65e-79078a95deec")
+	)
+	(no_connect
+		(at 154.94 68.58)
+		(uuid "2f754d0b-e133-4f54-851d-f0d44aa2cba4")
+	)
+	(no_connect
+		(at 137.16 68.58)
+		(uuid "38d19fb8-ab9b-4e7a-9066-fa0e5b39cd4e")
+	)
+	(no_connect
+		(at 157.48 68.58)
+		(uuid "461db8f9-7776-4634-8701-59a62c010f65")
+	)
+	(no_connect
+		(at 161.29 97.79)
+		(uuid "47e3edc8-d631-4765-adb4-960ff87ab15b")
+	)
+	(no_connect
+		(at 154.94 104.14)
+		(uuid "4dabbc65-cf7f-4d33-8362-2934113f9e81")
+	)
+	(no_connect
+		(at 125.73 85.09)
+		(uuid "4fb7f240-f917-46ab-84b7-c0e4eeb53bd1")
+	)
+	(no_connect
+		(at 125.73 72.39)
+		(uuid "56bff40c-67d9-462b-916f-646cd9bb9557")
+	)
+	(no_connect
+		(at 152.4 104.14)
+		(uuid "5d5cd322-c2f9-4eac-8d05-dfb2e7aed71c")
+	)
+	(no_connect
+		(at 125.73 87.63)
+		(uuid "608a515c-d351-479e-9290-e65c04cc76df")
+	)
+	(no_connect
+		(at 125.73 74.93)
+		(uuid "642dbce2-64b4-40a2-8be7-9af878d1c96a")
+	)
+	(no_connect
+		(at 161.29 87.63)
+		(uuid "9da1134f-8c88-420a-9f52-0b831af9520d")
+	)
+	(no_connect
+		(at 161.29 90.17)
+		(uuid "a333ffe6-d111-4291-b900-aad768f6d508")
+	)
+	(no_connect
+		(at 139.7 104.14)
+		(uuid "a33985ee-9607-427a-8fa2-c6a1046dec63")
+	)
+	(no_connect
+		(at 132.08 68.58)
+		(uuid "aa909ea4-e4f7-4eb5-b24b-db64c0fac9c4")
+	)
+	(no_connect
+		(at 125.73 80.01)
+		(uuid "d7f3299c-797c-4efc-8527-2e2e3d66258a")
+	)
+	(no_connect
+		(at 137.16 104.14)
+		(uuid "db947c85-c200-491c-a475-a1133e04b30e")
+	)
+	(no_connect
+		(at 129.54 68.58)
+		(uuid "f71c795c-ed6a-4655-b927-d592b68ae064")
+	)
+	(no_connect
+		(at 157.48 104.14)
+		(uuid "f8abed29-48cc-4b9b-aa6f-246c07e84a45")
 	)
 	(wire
 		(pts
@@ -3126,6 +3337,16 @@
 			(type default)
 		)
 		(uuid "094011f0-a083-4e06-8db2-4dd0ee23376e")
+	)
+	(wire
+		(pts
+			(xy 200.66 48.26) (xy 193.04 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0afdcd60-7093-4b77-bc50-6bc4a2d21e94")
 	)
 	(wire
 		(pts
@@ -3269,6 +3490,16 @@
 	)
 	(wire
 		(pts
+			(xy 175.26 48.26) (xy 179.07 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8fa953f-f55f-461b-8874-496ff66f7b1e")
+	)
+	(wire
+		(pts
 			(xy 198.12 82.55) (xy 193.04 82.55)
 		)
 		(stroke
@@ -3276,6 +3507,16 @@
 			(type default)
 		)
 		(uuid "d9f4168b-441f-4432-8ddc-f1e7b5c95c47")
+	)
+	(wire
+		(pts
+			(xy 179.07 48.26) (xy 185.42 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f90cfef9-ed54-4c1c-920f-34087ce43203")
 	)
 	(wire
 		(pts
@@ -3289,7 +3530,7 @@
 	)
 	(global_label "5V_LOCAL"
 		(shape output)
-		(at 177.8 48.26 180)
+		(at 175.26 48.26 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3299,7 +3540,7 @@
 		)
 		(uuid "2b9da3e5-60f0-4894-aaa9-92167070202a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 165.8038 48.26 0)
+			(at 163.2638 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3723,6 +3964,84 @@
 			(project "analog"
 				(path "/d3de40b8-856b-4fbd-829c-f45ffcd55742/48ae1636-0dce-46c4-b942-be79689d8b7b"
 					(reference "U20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 232.41 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "11e193cf-4073-4b0f-9906-65f4a42fa9ba")
+		(property "Reference" "#FLG03"
+			(at 232.41 89.535 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 232.41 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 232.41 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 232.41 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "09eae9cb-b2be-4763-95fd-6a587c152240")
+		)
+		(instances
+			(project "analog"
+				(path "/d3de40b8-856b-4fbd-829c-f45ffcd55742/48ae1636-0dce-46c4-b942-be79689d8b7b"
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -4218,6 +4537,84 @@
 			(project "analog"
 				(path "/d3de40b8-856b-4fbd-829c-f45ffcd55742/48ae1636-0dce-46c4-b942-be79689d8b7b"
 					(reference "#PWR0233")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 179.07 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4c2659a6-3689-4268-8a23-d8c7541cd558")
+		(property "Reference" "#FLG05"
+			(at 179.07 46.355 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 179.07 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 179.07 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 179.07 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c8633b3-977b-4c13-b7d8-1f17c0f9b83b")
+		)
+		(instances
+			(project "analog"
+				(path "/d3de40b8-856b-4fbd-829c-f45ffcd55742/48ae1636-0dce-46c4-b942-be79689d8b7b"
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)
@@ -5041,7 +5438,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 185.42 48.26 0)
+		(at 200.66 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5052,7 +5449,7 @@
 		(fields_autoplaced yes)
 		(uuid "e21f18ec-9ed8-4aed-b5b0-e7d1e8a4ca97")
 		(property "Reference" "#PWR0236"
-			(at 185.42 52.07 0)
+			(at 200.66 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5063,7 +5460,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 185.42 43.18 0)
+			(at 200.66 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5073,7 +5470,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 185.42 48.26 0)
+			(at 200.66 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5084,7 +5481,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 185.42 48.26 0)
+			(at 200.66 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5095,7 +5492,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 185.42 48.26 0)
+			(at 200.66 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5119,7 +5516,7 @@
 	)
 	(symbol
 		(lib_id "Device:FerriteBead")
-		(at 181.61 48.26 90)
+		(at 189.23 48.26 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5130,7 +5527,7 @@
 		(fields_autoplaced yes)
 		(uuid "f5b95a08-50e7-4a95-b03e-0db3c76e719a")
 		(property "Reference" "FB1"
-			(at 181.5592 40.64 90)
+			(at 189.1792 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5140,7 +5537,7 @@
 			)
 		)
 		(property "Value" "Wurth 742792097"
-			(at 181.5592 43.18 90)
+			(at 189.1792 43.18 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5150,7 +5547,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
-			(at 181.61 50.038 90)
+			(at 189.23 50.038 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5161,7 +5558,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 181.61 48.26 0)
+			(at 189.23 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5172,7 +5569,7 @@
 			)
 		)
 		(property "Description" "Ferrite bead"
-			(at 181.61 48.26 0)
+			(at 189.23 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
