@@ -254,11 +254,133 @@ def cheat_edit_net_properties():
     ])
 
 
+def cheat_update_pcb_and_ratsnest():
+    return ("3. Update PCB from schematic + refresh ratsnest", [
+        ("h1",   "Primary action: Update PCB from Schematic (F8)"),
+        ("bul",  "Pulls schematic edits into pcbnew: new/removed components,"),
+        ("cont", "renamed nets, changed footprints, changed values."),
+        ("bul",  "Ratsnest is recomputed automatically as part of the update."),
+        ("bul",  "Save the schematic first (Ctrl+S in eeschema).  F8 reads the"),
+        ("cont", "on-disk file, not the in-memory state - unsaved changes are"),
+        ("cont", "invisible to pcbnew."),
+
+        ("gap",  ""),
+        ("h1",   "F8 dialog options - safe defaults"),
+        ("bul",  "Tick 'Re-link footprints to schematic symbols based on their"),
+        ("cont", "reference designators' - essential.  Prevents the duplicate-"),
+        ("cont", "footprint bug when UUIDs drift after heavy schematic edits."),
+        ("bul",  "Leave 'Delete footprints with no symbols' UNCHECKED during"),
+        ("cont", "mid-layout.  Prevents accidental loss of placed footprints"),
+        ("cont", "if a schematic edit went wrong.  Re-enable on a dedicated"),
+        ("cont", "cleanup pass once you've confirmed the schematic is right."),
+        ("bul",  "Leave 'Replace footprints with those specified in schematic'"),
+        ("cont", "UNCHECKED unless you deliberately changed footprint libs and"),
+        ("cont", "want the swap to propagate blindly."),
+
+        ("gap",  ""),
+        ("h1",   "Review the diff preview before applying"),
+        ("bul",  "Dialog shows add/remove/modify per component."),
+        ("bul",  "Clean sync shows only the changes you expect."),
+        ("bul",  "If you see 'add Rxx' AND 'delete Rxx' on the same ref,"),
+        ("cont", "that is the UUID-mismatch pattern.  Bail out (close without"),
+        ("cont", "applying) and re-run with reference-based matching ticked."),
+
+        ("gap",  ""),
+        ("h1",   "Ratsnest display controls (no schematic pull)"),
+        ("bul",  "Backtick (`)  - toggle ratsnest visibility."),
+        ("bul",  "View -> Show Ratsnest - same toggle, menu version."),
+        ("bul",  "Right-click a pad -> 'Highlight Net' - isolate one net's"),
+        ("cont", "ratsnest + copper for easier reading."),
+        ("bul",  "Appearance panel (right side) -> Nets tab -> eye icon to"),
+        ("cont", "hide/show ratsnest for individual nets."),
+
+        ("gap",  ""),
+        ("h1",   "If ratsnest looks stale after moving parts"),
+        ("bul",  "KiCad auto-recomputes ratsnest on component moves - should"),
+        ("cont", "be live.  If display is wrong, backtick to toggle it."),
+        ("bul",  "Edit -> Cleanup Tracks and Vias - occasionally triggers a"),
+        ("cont", "refresh as a side effect."),
+        ("bul",  "Save the PCB file - forces a full recompute on reload."),
+        ("bul",  "None of these fix a schematic-vs-PCB mismatch.  Only F8 does."),
+
+        ("gap",  ""),
+        ("h1",   "If F8 reports 'nothing to update'"),
+        ("bul",  "Confirm you saved the schematic.  Eeschema title bar shows"),
+        ("cont", "an asterisk '*' next to the filename when there are unsaved"),
+        ("cont", "changes."),
+        ("bul",  "Confirm the sheet you edited is in the schematic hierarchy"),
+        ("cont", "(referenced from the root schematic).  Orphan .kicad_sch"),
+        ("cont", "files on disk but not in hierarchy don't propagate."),
+    ])
+
+
+def cheat_connector_orientation():
+    return ("4. Connector orientation on the PCB", [
+        ("h1",   "Core rule"),
+        ("bul",  "The USER-facing side of any connector (wire entry, jack"),
+        ("cont", "opening, plug face) must face the BOARD EDGE / chassis"),
+        ("cont", "panel, not the interior of the board."),
+        ("bul",  "Wires / cables approach from outside; nothing on the board"),
+        ("cont", "should be in the path."),
+
+        ("gap",  ""),
+        ("h1",   "Phoenix MKDS screw terminals - reading the silkscreen"),
+        ("bul",  "WIDE plain rectangle on one side = closed back of housing."),
+        ("cont", "This side faces INWARD toward the board center."),
+        ("bul",  "NARROW parallel lines on the other side = wire-entry mouth."),
+        ("cont", "This side faces OUTWARD toward the board edge."),
+        ("bul",  "Screw heads (circles over pads) are accessed from above"),
+        ("cont", "regardless of orientation - irrelevant to the choice."),
+
+        ("gap",  ""),
+        ("h1",   "Fixing a wrong-oriented connector (mid-design)"),
+        ("bul",  "Click footprint, press R twice (180 degrees total), OR"),
+        ("cont", "right-click -> Rotate -> 180."),
+        ("bul",  "Phoenix MKDS footprints are SYMMETRIC about the pin"),
+        ("cont", "centerline, so a 180 rotation keeps pads in the EXACT"),
+        ("cont", "same positions.  No net breakage, no re-routing needed."),
+        ("bul",  "Multi-select all affected connectors first (box-select"),
+        ("cont", "or Ctrl+click) to flip the whole row at once."),
+
+        ("gap",  ""),
+        ("h1",   "Same principle applies to other connectors"),
+        ("bul",  "RJ45 jacks - the cable-insertion opening faces outward,"),
+        ("cont", "not the solder-tail side."),
+        ("bul",  "SMA / BNC - mating surface toward chassis panel; solder"),
+        ("cont", "tails and GND tabs toward board interior."),
+        ("bul",  "Barrel power jacks - jack opening toward panel."),
+        ("bul",  "USB-A receptacles - jack mouth toward panel."),
+        ("bul",  "DC pin headers / shrouded boxed headers - the key / notch"),
+        ("cont", "position determines cable orientation, but the mating"),
+        ("cont", "face still points outward."),
+
+        ("gap",  ""),
+        ("h1",   "Verify in 3D view before committing"),
+        ("bul",  "Pcbnew -> View -> 3D Viewer (Alt+3)."),
+        ("bul",  "Rotate the 3D model (right-click drag) and confirm each"),
+        ("cont", "connector's opening points toward board edge."),
+        ("bul",  "3D model is the source of truth - if the silkscreen and"),
+        ("cont", "3D disagree on orientation, trust the 3D model."),
+
+        ("gap",  ""),
+        ("h1",   "Common mistake pattern"),
+        ("bul",  "Placing all connectors facing INWARD by default (because"),
+        ("cont", "the KiCad footprint pads are at a specific offset from"),
+        ("cont", "the body, and the first rotation feels 'natural')."),
+        ("bul",  "Catch it by: lay out all connectors first, then do a 3D"),
+        ("cont", "sanity check BEFORE routing anything."),
+        ("bul",  "If you catch it post-routing: the 180 rotation is still"),
+        ("cont", "safe because pads are symmetric - traces stay attached."),
+    ])
+
+
 # Table of contents ---------------------------------------------------------
 
 CHEATS = [
     cheat_netclasses,
     cheat_edit_net_properties,
+    cheat_update_pcb_and_ratsnest,
+    cheat_connector_orientation,
 ]
 
 
