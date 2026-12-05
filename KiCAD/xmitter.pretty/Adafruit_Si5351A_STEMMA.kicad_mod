@@ -65,21 +65,65 @@
 			(font (size 0.7 0.7) (thickness 0.12))
 		)
 	)
-	(fp_text user "CLK0  G  CLK1  G  CLK2"
-		(at 0 -7.62 0)
+	(fp_text user "CLK0"
+		(at -5.08 -7.8 0)
 		(layer "F.SilkS")
 		(uuid "00000000-0000-0000-0000-000000000013")
-		(effects
-			(font (size 0.6 0.6) (thickness 0.10))
-		)
+		(effects (font (size 0.6 0.6) (thickness 0.10)))
 	)
-	(fp_text user "VIN  3V3  GND  SCL  SDA"
-		(at 0 7.62 0)
+	(fp_text user "G"
+		(at -2.54 -7.8 0)
 		(layer "F.SilkS")
 		(uuid "00000000-0000-0000-0000-000000000014")
-		(effects
-			(font (size 0.6 0.6) (thickness 0.10))
-		)
+		(effects (font (size 0.6 0.6) (thickness 0.10)))
+	)
+	(fp_text user "CLK1"
+		(at 0 -7.8 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-000000000015")
+		(effects (font (size 0.6 0.6) (thickness 0.10)))
+	)
+	(fp_text user "G"
+		(at 2.54 -7.8 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-000000000016")
+		(effects (font (size 0.6 0.6) (thickness 0.10)))
+	)
+	(fp_text user "CLK2"
+		(at 5.08 -7.8 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-000000000017")
+		(effects (font (size 0.6 0.6) (thickness 0.10)))
+	)
+	(fp_text user "VIN"
+		(at -5.08 7.8 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-000000000018")
+		(effects (font (size 0.6 0.6) (thickness 0.10)))
+	)
+	(fp_text user "3V3"
+		(at -2.54 7.8 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-000000000019")
+		(effects (font (size 0.6 0.6) (thickness 0.10)))
+	)
+	(fp_text user "GND"
+		(at 0 7.8 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00000000001a")
+		(effects (font (size 0.6 0.6) (thickness 0.10)))
+	)
+	(fp_text user "SCL"
+		(at 2.54 7.8 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00000000001b")
+		(effects (font (size 0.6 0.6) (thickness 0.10)))
+	)
+	(fp_text user "SDA"
+		(at 5.08 7.8 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00000000001c")
+		(effects (font (size 0.6 0.6) (thickness 0.10)))
 	)
 
 	(pad "" np_thru_hole circle
