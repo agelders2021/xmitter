@@ -4930,12 +4930,6 @@
 		(uuid "b6d41e01-317e-4e45-a8dc-185ddef2ea61")
 	)
 	(junction
-		(at 128.27 160.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "be954e6e-db34-4043-b8a0-edb6c58597a5")
-	)
-	(junction
 		(at 147.32 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4952,6 +4946,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e6feae30-e3b4-495c-ab3b-1aff4b516058")
+	)
+	(junction
+		(at 130.81 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f5c8fcc6-9b6c-4941-b856-38b92d7a674a")
 	)
 	(junction
 		(at 38.1 55.88)
@@ -5273,6 +5273,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 160.02) (xy 130.81 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34e74c1a-6ea9-4e8e-aa33-00f28c85d1f3")
+	)
+	(wire
+		(pts
 			(xy 85.09 73.66) (xy 88.9 73.66)
 		)
 		(stroke
@@ -5280,6 +5290,16 @@
 			(type default)
 		)
 		(uuid "37eb0254-dda5-45c4-bb94-f0a77241b70f")
+	)
+	(wire
+		(pts
+			(xy 130.81 160.02) (xy 130.81 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3840ab03-997b-4839-bce6-5c6602234efd")
 	)
 	(wire
 		(pts
@@ -5403,7 +5423,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 144.78) (xy 147.32 144.78)
+			(xy 128.27 144.78) (xy 130.81 144.78)
 		)
 		(stroke
 			(width 0)
@@ -5600,6 +5620,16 @@
 			(type default)
 		)
 		(uuid "93730250-abbe-4a37-aef7-d8b0aaa191ef")
+	)
+	(wire
+		(pts
+			(xy 130.81 144.78) (xy 147.32 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94f4980e-efce-4867-a94e-10a8fbac785e")
 	)
 	(wire
 		(pts
@@ -5933,16 +5963,6 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 160.02) (xy 147.32 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7c3f31d-5572-425c-a41d-371450f054b7")
-	)
-	(wire
-		(pts
 			(xy 87.63 16.51) (xy 82.55 16.51)
 		)
 		(stroke
@@ -6020,16 +6040,6 @@
 			(type default)
 		)
 		(uuid "e4283b9d-b589-424d-8512-cf39f5415e19")
-	)
-	(wire
-		(pts
-			(xy 125.73 160.02) (xy 128.27 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4801fc4-6c66-4492-aef4-adf79b1b5c10")
 	)
 	(wire
 		(pts
@@ -7966,85 +7976,6 @@
 		)
 	)
 	(symbol
-		(lib_id "xmitter:GND")
-		(at 128.27 167.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "00261298-7038-4e85-adbe-1d8afa689ccf")
-		(property "Reference" "#PWR020"
-			(at 128.27 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 128.27 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 128.27 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 128.27 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 128.27 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "279f6b9c-c899-4beb-a5e1-3daffe39a7e5")
-		)
-		(instances
-			(project "analog"
-				(path "/d3de40b8-856b-4fbd-829c-f45ffcd55742/2d83d0b5-86d4-4ced-ab68-6465e3dc2d72"
-					(reference "#PWR020")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "xmitter:MCP4728")
 		(at 69.85 35.56 0)
 		(unit 1)
@@ -8328,86 +8259,6 @@
 			(project "analog"
 				(path "/d3de40b8-856b-4fbd-829c-f45ffcd55742/2d83d0b5-86d4-4ced-ab68-6465e3dc2d72"
 					(reference "J24")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_US")
-		(at 121.92 160.02 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "042a6c66-7992-4453-abe0-e85b7e4f314c")
-		(property "Reference" "R62"
-			(at 121.92 153.67 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 121.92 156.21 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 122.174 159.004 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 121.92 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 121.92 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d976a075-ec76-4e51-b982-c53d6eb9f047")
-		)
-		(pin "1"
-			(uuid "d1e9dcb3-306f-4be9-a849-18cbbc6572ad")
-		)
-		(instances
-			(project "analog"
-				(path "/d3de40b8-856b-4fbd-829c-f45ffcd55742/2d83d0b5-86d4-4ced-ab68-6465e3dc2d72"
-					(reference "R62")
 					(unit 1)
 				)
 			)
@@ -12934,85 +12785,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 118.11 160.02 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7f918c50-d7fd-4156-8dfa-d4e468f0f0a2")
-		(property "Reference" "#PWR091"
-			(at 121.92 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 114.3 160.0199 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 118.11 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 118.11 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 118.11 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "646fcee0-e8e3-440e-bf88-76027bfe456c")
-		)
-		(instances
-			(project "analog"
-				(path "/d3de40b8-856b-4fbd-829c-f45ffcd55742/2d83d0b5-86d4-4ced-ab68-6465e3dc2d72"
-					(reference "#PWR091")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_US")
 		(at 69.85 135.89 270)
 		(mirror x)
@@ -16802,88 +16574,6 @@
 			(project "analog"
 				(path "/d3de40b8-856b-4fbd-829c-f45ffcd55742/2d83d0b5-86d4-4ced-ab68-6465e3dc2d72"
 					(reference "C43")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 128.27 163.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f10fde37-3c2e-4f6d-97e3-bf7cf8aa822d")
-		(property "Reference" "C64"
-			(at 132.08 162.5599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1uF 100V"
-			(at 132.08 165.0999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm"
-			(at 129.2352 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 128.27 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 128.27 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a2ee2854-ace8-4535-88b6-ab207a485365")
-		)
-		(pin "2"
-			(uuid "b1791711-e94b-47b0-bd6c-29f6a15503c1")
-		)
-		(instances
-			(project "analog"
-				(path "/d3de40b8-856b-4fbd-829c-f45ffcd55742/2d83d0b5-86d4-4ced-ab68-6465e3dc2d72"
-					(reference "C64")
 					(unit 1)
 				)
 			)
