@@ -2574,121 +2574,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:PWR_FLAG"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#FLG"
-				(at 0 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "PWR_FLAG"
-				(at 0 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Special symbol for telling ERC where power comes from"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "flag power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_0"
-				(pin power_out line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "xmitter:Adafruit_PCF8575_Breakout"
 			(pin_names
 				(offset 1.016)
@@ -4774,12 +4659,6 @@
 		(uuid "042b2a9a-9173-45dd-b65c-1dd695ce72d7")
 	)
 	(junction
-		(at 85.09 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0dc5fffe-f210-459d-b344-8fffe34e4853")
-	)
-	(junction
 		(at 156.21 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4968,14 +4847,6 @@
 	(no_connect
 		(at 119.38 85.09)
 		(uuid "0e106137-dd58-4781-a86d-0689e43d8acc")
-	)
-	(no_connect
-		(at 88.9 83.82)
-		(uuid "11e8a746-f3d8-409c-a7fc-bf5cacc7f2d3")
-	)
-	(no_connect
-		(at 88.9 81.28)
-		(uuid "2abc1dc0-72f4-491a-98bf-d9d86cce88c6")
 	)
 	(no_connect
 		(at 59.69 41.91)
@@ -5283,7 +5154,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 73.66) (xy 88.9 73.66)
+			(xy 82.55 73.66) (xy 88.9 73.66)
 		)
 		(stroke
 			(width 0)
@@ -5553,6 +5424,16 @@
 	)
 	(wire
 		(pts
+			(xy 222.25 41.91) (xy 215.9 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e425c5a-b038-4a5a-91cc-7dba3c978b1d")
+	)
+	(wire
+		(pts
 			(xy 27.94 74.93) (xy 33.02 74.93)
 		)
 		(stroke
@@ -5710,16 +5591,6 @@
 			(type default)
 		)
 		(uuid "a2332f89-6afd-4860-b399-97e032158c14")
-	)
-	(wire
-		(pts
-			(xy 82.55 73.66) (xy 85.09 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a643ac93-b61f-4165-8df7-973eb9c69324")
 	)
 	(wire
 		(pts
@@ -6898,6 +6769,30 @@
 			)
 		)
 	)
+	(global_label "TX"
+		(shape output)
+		(at 88.9 83.82 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6a3b835f-b693-4e0d-8450-64a651962ee4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.7377 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "MBL600_B"
 		(shape input)
 		(at 96.52 124.46 180)
@@ -7258,6 +7153,30 @@
 			)
 		)
 	)
+	(global_label "RX"
+		(shape input)
+		(at 88.9 81.28 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a4bd0fb1-7e95-4f4e-a05c-e7fff2b1b7f0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.4353 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "BUTTON"
 		(shape input)
 		(at 193.04 90.17 180)
@@ -7498,7 +7417,7 @@
 	)
 	(global_label "SS_PWR_PRE"
 		(shape input)
-		(at 215.9 41.91 0)
+		(at 222.25 41.91 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7508,7 +7427,7 @@
 		)
 		(uuid "c595a945-83a6-4bf8-8f5e-ddfea45189d6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 230.9198 41.91 0)
+			(at 237.2698 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13180,84 +13099,6 @@
 			(project "analog"
 				(path "/d3de40b8-856b-4fbd-829c-f45ffcd55742/2d83d0b5-86d4-4ced-ab68-6465e3dc2d72"
 					(reference "C78")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 85.09 73.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8ac0f10f-7cff-45a9-8cef-66b0d8f8354f")
-		(property "Reference" "#FLG06"
-			(at 85.09 71.755 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 85.09 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 85.09 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 85.09 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 85.09 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "41cf868b-7a5b-44cc-8275-be86234a1709")
-		)
-		(instances
-			(project "analog"
-				(path "/d3de40b8-856b-4fbd-829c-f45ffcd55742/2d83d0b5-86d4-4ced-ab68-6465e3dc2d72"
-					(reference "#FLG06")
 					(unit 1)
 				)
 			)
