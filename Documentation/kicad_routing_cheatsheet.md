@@ -25,9 +25,14 @@ immediately is way faster than untangling it later.
 ├──────────────────────┼──────────────────────────────────────────────────────────────┤
 │ V                    │ Drop a via at cursor and switch to next layer (mid-trace)    │
 │ Ctrl+/               │ Toggle active layer without dropping a via                   │
-│ Page Up / Page Down  │ Cycle through copper layers                                  │
-│ + / −                │ Switch to next/previous copper layer                         │
+│ Page Up               │ Switch active layer to F.Cu (front copper)                  │
+│ Page Down             │ Switch active layer to B.Cu (back copper)                   │
+│ + / −                │ Cycle to next/previous copper layer (works with >2 layers)   │
 └──────────────────────┴──────────────────────────────────────────────────────────────┘
+
+PgUp / PgDn work anytime — not just while routing.  For mouse-only
+flipping, the layer swatches in the top toolbar (left side of the
+canvas) act as one-click shortcuts for each enabled copper layer.
 
 ## Track width & router mode
 

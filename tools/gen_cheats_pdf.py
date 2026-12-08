@@ -415,6 +415,17 @@ def cheat_routing_traces_vias():
         ("body", "Values'."),
 
         ("gap",  ""),
+        ("h1",   "Switch active layer (anytime)"),
+        ("mono", "    PgUp           -> F.Cu (front copper)"),
+        ("mono", "    PgDn           -> B.Cu (back copper)"),
+        ("mono", "    + / -          -> cycle to next/previous copper layer"),
+        ("mono", "    V (mid-route)  -> drop via + switch to opposite layer"),
+        ("mono", "    Ctrl+/         -> toggle active layer (no via)"),
+        ("bul",  "The top toolbar (left of canvas) has clickable layer swatches."),
+        ("cont", "Same effect, mouse-friendly, works even if Appearance panel is"),
+        ("cont", "scrolled or collapsed."),
+
+        ("gap",  ""),
         ("h1",   "Place a via (switch layers mid-trace)"),
         ("bul",  "Start a trace with X on, say, F.Cu."),
         ("bul",  "Route until you want to switch sides."),
