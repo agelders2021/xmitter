@@ -264,6 +264,67 @@ diodes, etc.) are accessible from both sides — no via needed; just
 route to the pad on whichever layer you're on.  SMD pads are
 single-sided — route on the matching layer, or via over to it.
 
+## GND stitching vias (dual-GND plane boards)
+
+On this board the two inner layers are both GND planes (In1.Cu and
+In2.Cu).  A signal via that goes from F.Cu to B.Cu passes BETWEEN
+those two GND planes but doesn't connect them to each other.  The
+signal's return current needs to hop from In1.Cu to In2.Cu, and it
+can only do that at a point where the two planes are shorted together
+— i.e. a GND via.
+
+Without a nearby GND via, the return current detours to the closest
+GND via wherever that is, making a long loop around the signal via.
+That loop is an antenna, and on a transmitter board it's a direct
+source of EMI and self-interference.
+
+**Fix: drop a GND stitching via next to every signal via that crosses
+F.Cu ↔ B.Cu.**
+
+### How to place a GND stitching via
+
+Prerequisite: both inner GND zones are filled (`B` to refill).
+
+1. Finish your signal via.  Note its position.
+2. With no tool active, press `V` → "Add Via" tool activates.
+3. Click a point ~0.5–1 mm away from the signal via (inside the GND
+   pour, which it already is).
+4. The via drops at the cursor.  Because the drill passes through
+   both GND zones, the via automatically takes net = GND (the zones
+   claim any via inside their pour whose net is not otherwise set).
+5. No net dialog needed, no manual assignment.  Press `Esc` to exit
+   the via tool.
+
+Verify: hover the new via → status bar should read `Net: GND`.  If
+it shows a different net or `<no net>`, select the via → `E` → set
+Net = GND → OK.
+
+### When else to stitch
+
+- **Around the board perimeter**, every ~10–15 mm, especially near
+  connectors and board-edge cable entries.  Confines return currents
+  inside the board instead of radiating.
+- **Along the RF path** (Si5351 → DGFET → Chebyshev LPF → LM7171
+  output).  Every ~5 mm along a sensitive signal is overkill for
+  14 MHz but cheap insurance.
+- **Around fast digital switching** (Metro shift-register outputs,
+  SPI).  Stitches every ~1 cm give those edges clean return paths.
+- **Next to every decoupling cap**.  The cap's GND pad ties into
+  both planes via a short via — the cap can then supply transient
+  current from the plane directly, with no trace inductance.
+
+### Multi-via stitching pattern (visual)
+
+```
+signal via
+  ●       ← trace comes in from F.Cu
+  ●       ← GND stitch via, ~0.5–1 mm away
+```
+
+For high-current GND transitions (e.g. PA return currents), drop
+2–4 GND vias in parallel at the transition.  Via array ~2 mm on a
+side.  Lowers inductance proportionally to via count.
+
 ## Practical routing order (this board)
 
 Consensus heuristic: **critical nets first regardless of length, then
