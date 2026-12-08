@@ -374,6 +374,125 @@ def cheat_connector_orientation():
     ])
 
 
+def cheat_routing_traces_vias():
+    return ("5. Routing traces, vias, and back-side routing", [
+        ("h1",   "Route a single trace - step by step"),
+        ("bul",  "Set the ACTIVE layer first.  Right-side Appearance panel ->"),
+        ("cont", "click F.Cu (red/orange) or B.Cu (blue/green).  New segments"),
+        ("cont", "land on the active layer."),
+        ("bul",  "Hover over a pad on the net you want to route, press X."),
+        ("cont", "A trace stub appears attached to the cursor."),
+        ("bul",  "Left-click at each corner to anchor a segment.  The trace"),
+        ("cont", "follows the cursor between clicks."),
+        ("bul",  "Finish by clicking the destination pad, or double-click"),
+        ("cont", "anywhere to stop at that point.  Esc aborts without saving"),
+        ("cont", "the current trace."),
+        ("bul",  "Backspace while routing removes the last placed segment."),
+
+        ("gap",  ""),
+        ("h1",   "Corner angle"),
+        ("bul",  "Default is 45 degrees (H / V / diagonal).  Press / to cycle"),
+        ("cont", "45 -> 90 -> free-angle."),
+        ("bul",  "Keep 45 for general routing; free-angle only for curved RF"),
+        ("cont", "paths or where geometry demands it."),
+
+        ("gap",  ""),
+        ("h1",   "Router behavior modes"),
+        ("bul",  "Highlight collisions (default): stub turns red at obstacles,"),
+        ("cont", "trace stops.  You reposition manually."),
+        ("bul",  "Shove: existing traces get pushed aside to make room."),
+        ("bul",  "Walk around: router auto-detours around the obstacle."),
+        ("bul",  "Shift+Space cycles modes mid-route.  Preferences -> PCB"),
+        ("cont", "Editor -> Routing sets the startup default."),
+
+        ("gap",  ""),
+        ("h1",   "Width / via size while routing"),
+        ("mono", "    W / Shift+W   cycle track width presets (from netclass)"),
+        ("mono", "    ' (apostrophe) cycle via size presets"),
+        ("mono", "    E on a trace   open Properties -> override width"),
+        ("body", "Presets come from the current netclass.  To widen one trace"),
+        ("body", "without touching the class, use E and untick 'Use Netclass"),
+        ("body", "Values'."),
+
+        ("gap",  ""),
+        ("h1",   "Place a via (switch layers mid-trace)"),
+        ("bul",  "Start a trace with X on, say, F.Cu."),
+        ("bul",  "Route until you want to switch sides."),
+        ("bul",  "Press V.  A via appears at the cursor and the trace"),
+        ("cont", "continues on the opposite layer.  Active-layer swatch in"),
+        ("cont", "the Appearance panel flips."),
+        ("bul",  "Continue clicking to lay segments on the new layer."),
+        ("bul",  "Finish with a click on the destination pad."),
+
+        ("gap",  ""),
+        ("h1",   "Standalone via (not during routing)"),
+        ("bul",  "Press V with no tool active - opens the 'Add Via' tool."),
+        ("bul",  "Click to place.  Via inherits the active layer's netclass"),
+        ("cont", "via size."),
+        ("bul",  "Useful for stitching vias (multiple parallel vias on a"),
+        ("cont", "high-current node, GND stitching along a tight return path)."),
+
+        ("gap",  ""),
+        ("h1",   "Routing on the back side (B.Cu)"),
+        ("body", "The Metro ESP32-S3 (U16) is mounted on B.Cu with top-side"),
+        ("body", "components above it.  Most housekeeping routes on B.Cu;"),
+        ("body", "power / RF / fault latch go on F.Cu."),
+        ("gap",  ""),
+        ("bul",  "Watch the trace color.  F.Cu = red/orange, B.Cu = blue/green"),
+        ("cont", "in the default scheme.  Wrong color = wrong active layer -"),
+        ("cont", "Esc, flip layer, start over."),
+        ("bul",  "To start a trace on B.Cu: PgDn to make B.Cu active, hover"),
+        ("cont", "a pad, press X.  Segments land on B.Cu."),
+        ("bul",  "PgUp / PgDn cycle layers WITHOUT dropping a via (vs. V"),
+        ("cont", "which drops one).  Use for just switching focus."),
+        ("bul",  "View -> Flip Board (Ctrl+F) mirrors the view so B.Cu reads"),
+        ("cont", "left-to-right as if looking through the board.  Useful when"),
+        ("cont", "B.Cu routing must avoid F.Cu pads you can't see otherwise."),
+        ("cont", "Flip back when done so silk / outline read correctly."),
+
+        ("gap",  ""),
+        ("h1",   "Through-hole vs SMD pad access"),
+        ("bul",  "THT pads (socket headers, screw terminals, diodes, ICs in"),
+        ("cont", "DIP) are accessible from both sides - no via needed, route"),
+        ("cont", "on either layer directly to the pad."),
+        ("bul",  "SMD pads are single-sided.  Route on the matching layer or"),
+        ("cont", "via over to it first."),
+        ("bul",  "The Metro's socket pins are THT - top-side components can"),
+        ("cont", "connect to Metro pins on F.Cu without a via."),
+
+        ("gap",  ""),
+        ("h1",   "Zones for GND / power fills"),
+        ("bul",  "Instead of hand-routing GND (174+ nets on this board), drop"),
+        ("cont", "a filled zone with net = GND on both F.Cu and B.Cu."),
+        ("bul",  "Right toolbar -> 'Add filled zone' -> click to outline"),
+        ("cont", "just inside the board edge -> Zone Properties: Net=GND,"),
+        ("cont", "Layer=F.Cu -> OK -> double-click to close polygon."),
+        ("bul",  "B refills all zones after routing changes.  Habit: B every"),
+        ("cont", "few traces so the fill stays current."),
+
+        ("gap",  ""),
+        ("h1",   "Practical order on THIS board"),
+        ("bul",  "Power and GND strategy FIRST.  +13.8V (HighCurrent, 2.0mm),"),
+        ("cont", "then +12V / -12V / +5V / +3.3V (Power, 0.5mm).  GND via pour."),
+        ("bul",  "RF next - Si5351 -> DGFET -> LPF -> LM7171 PP.  Short, no"),
+        ("cont", "vias where avoidable, GND return underneath."),
+        ("bul",  "Fault-shutdown latch loops - LM393 + CD74HC4066 + startup RC."),
+        ("bul",  "Short / obvious housekeeping - decouplers, pull-ups, bypass."),
+        ("bul",  "Long flexible runs LAST - I2C, SPI, GPIO, shift registers,"),
+        ("cont", "LEDs.  These have the most slack and can snake around"),
+        ("cont", "everything placed before them."),
+
+        ("gap",  ""),
+        ("h1",   "Sanity checks while routing"),
+        ("bul",  "Every ~10 traces: hover a trace, confirm status bar shows"),
+        ("cont", "the expected net name + class (e.g. 'HighCurrent' not 'Power')."),
+        ("bul",  "Run DRC (Inspect -> Design Rules Checker) periodically."),
+        ("cont", "Catching a clearance mistake now is faster than later."),
+        ("bul",  "B to refill zones before DRC, so pour-connected pads show"),
+        ("cont", "as connected (not unrouted)."),
+    ])
+
+
 # Table of contents ---------------------------------------------------------
 
 CHEATS = [
@@ -381,6 +500,7 @@ CHEATS = [
     cheat_edit_net_properties,
     cheat_update_pcb_and_ratsnest,
     cheat_connector_orientation,
+    cheat_routing_traces_vias,
 ]
 
 

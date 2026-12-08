@@ -39,6 +39,7 @@ immediately is way faster than untangling it later.
 │ Ctrl+Shift+H         │ Toggle "highlight collisions" router mode                    │
 │ Ctrl+Shift+B         │ Toggle "shove" (push and shove) router mode                  │
 │ Ctrl+Shift+W         │ Toggle "walk around" router mode                             │
+│ Shift+Space          │ Cycle router modes (highlight → shove → walk around)         │
 └──────────────────────┴──────────────────────────────────────────────────────────────┘
 
 ## Edit & select
@@ -168,3 +169,117 @@ there are no fillable zones in the file — go back to point 1 or 2.
 5. Click the destination pad to end.
 6. `B` to refill the GND pour.
 7. Repeat.
+
+## Step-by-step: routing a single trace
+
+The forgetful-user walkthrough.  Assumes PCB editor is open with a net
+you want to connect (airwire visible between two pads).
+
+1. **Set the active copper layer.**  Click the layer name in the
+   right-side **Appearance** panel (F.Cu for top, B.Cu for bottom).
+   The active layer shows as a highlighted swatch; new segments land
+   on that layer.
+2. **Start the router.**  Hover the cursor over a pad on the net, then
+   press `X`.  A trace stub appears attached to the cursor, color-
+   matched to the active layer.
+3. **Lay segments.**  Left-click to anchor each corner.  The trace
+   follows the cursor between clicks.  Default corner mode is 45°
+   (horizontal, vertical, or 45° diagonal) — press `/` to cycle to
+   90° or free-angle if needed.
+4. **Dodge obstacles.**  If you push into another trace or pad, the
+   router behavior depends on mode:
+   - *Highlight collisions* (default): the stub turns red and stops;
+     reposition.
+   - *Shove*: existing traces get pushed aside to make room.
+   - *Walk around*: router auto-detours around the obstacle.
+   Switch modes mid-route with `Shift+Space`.
+5. **Finish the trace.**  Click the destination pad, or double-click
+   anywhere to stop at that point.  `Esc` aborts without saving the
+   current trace.
+
+## Placing a via (switching layers mid-trace)
+
+Vias are placed implicitly, as a side effect of changing layers while
+actively routing.
+
+1. Start a trace (`X`) on, say, F.Cu.
+2. Route until you want to switch sides.
+3. Press `V`.  A via appears at the current cursor position and the
+   trace continues on the opposite layer (B.Cu in this case).  The
+   active layer swatch in the Appearance panel flips.
+4. Continue clicking to lay segments on the new layer.
+5. Finish with a click on the destination pad.
+
+Via size comes from the current netclass.  To cycle presets mid-route,
+press `'` (apostrophe).  Each netclass has its own via diameter/drill
+set in Board Setup → Net Classes.
+
+If you need to drop a standalone via (not during routing), press `V`
+in no-tool mode — it opens the "Add Via" tool and you click to place.
+
+## Routing on the back side
+
+The Metro ESP32-S3 (U16) is mounted on B.Cu with top-side components
+riding above, so most of the housekeeping gets routed on B.Cu while
+the PA/power/RF side lives on F.Cu.  Three habits to build:
+
+1. **Watch the color.**  F.Cu is red/orange, B.Cu is blue/green (per
+   default color scheme).  If your trace color doesn't match the side
+   you intend, your active layer is wrong — stop, `Esc`, flip layer.
+2. **Flip the active layer quickly.**  With no tool active: click the
+   layer name in the Appearance panel.  While routing: press `V`
+   (which also drops a via) or `PgUp`/`PgDn` to cycle layers without
+   dropping a via.
+3. **Use "Flip Board" to see B.Cu from the component side.**  Menu
+   View → Flip Board (`Ctrl+F`) mirrors the view.  Useful when B.Cu
+   routing has to avoid top-side pads/components you can't see
+   otherwise.  Flip back when done so silk and board outline read
+   correctly.
+
+### Starting a trace on B.Cu
+
+The same `X` hotkey works, but make sure B.Cu is the active layer
+first — otherwise the trace starts on F.Cu and you'll have to via
+through immediately.  Fastest sequence:
+
+1. Click `B.Cu` in the Appearance panel (or `PgDn` from F.Cu).
+2. Hover the starting pad → `X`.
+3. Route as usual.  Segments land on B.Cu.
+
+### Going between layers
+
+Mid-trace: `V` (drops a via, switches to opposite layer).
+Standalone (with no active trace): place a via with `V`, then start a
+new trace on the opposite side.
+
+### Pads on the opposite layer
+
+Through-hole pads (socket headers, J-connectors, screw terminals,
+diodes, etc.) are accessible from both sides — no via needed; just
+route to the pad on whichever layer you're on.  SMD pads are
+single-sided — route on the matching layer, or via over to it.
+
+## Practical routing order (this board)
+
+Consensus heuristic: **critical nets first regardless of length, then
+short/obvious connections, then long flexible runs last.**  The short-
+obvious ones have no routing flexibility, so locking them in early stops
+a long net from stealing the one channel they need.
+
+Suggested pass order on the analog board:
+
+1. **Power and GND strategy first.**  +13.8 V star-feed, then +5 V,
+   +12 V, −12 V, +3.3 V.  Wide traces per netclass.  Draw F.Cu + B.Cu
+   GND zones early so most of the 174 GND unconnects clear by pour,
+   not by trace.
+2. **Sensitive RF / analog next.**  Si5351 → DGFET → Chebyshev LPF →
+   LM7171 PP output path.  Keep short, controlled, no vias in the RF
+   path if avoidable.
+3. **Fault-shutdown latch loops.**  LM393 + CD74HC4066 + startup RC —
+   these have tight timing/noise constraints, route cleanly.
+4. **Short, obvious housekeeping connections.**  Decoupling caps,
+   pull-ups, bypass networks adjacent to their ICs — anything with a
+   single sensible path.
+5. **Long flexible runs last.**  I²C (SDA/SCL), SPI, GPIO housekeeping,
+   shift-register chains, UART, LED indicators — these have the most
+   slack and can snake around whatever's already placed.
