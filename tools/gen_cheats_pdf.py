@@ -541,6 +541,92 @@ def cheat_routing_traces_vias():
     ])
 
 
+def cheat_keepout():
+    return ("6. Keepout / Rule Area - protect a GND patch from routing", [
+        ("h1",   "When to use this"),
+        ("body", "You want GND on an inner signal layer under a specific"),
+        ("body", "region (e.g. ISig = In2.Cu under the RF front end), and"),
+        ("body", "you want to GUARANTEE that no signal trace ever cuts"),
+        ("body", "through that pour and breaks the GND continuity."),
+        ("gap",  ""),
+        ("body", "A GND zone alone is not enough.  Routing a trace across"),
+        ("body", "it just carves a clearance channel through the fill,"),
+        ("body", "breaking the plane exactly where you wanted it intact."),
+        ("body", "You need a KEEPOUT on the same layer to block routing."),
+
+        ("gap",  ""),
+        ("h1",   "Three objects, same layer"),
+        ("bul",  "Filled zone (Net = GND, Layer = ISig) - provides the pour"),
+        ("bul",  "Rule area (Layer = ISig, No tracks ticked, No vias UNticked)"),
+        ("cont", "- blocks signal traces, allows GND stitching vias"),
+        ("bul",  "Lock on both - so routine editing cannot delete or resize"),
+
+        ("gap",  ""),
+        ("h1",   "Step 1 - draw the GND zone"),
+        ("bul",  "Set active layer to ISig (or whatever inner signal layer)."),
+        ("bul",  "Right toolbar -> Add filled zone (solid-square icon)."),
+        ("bul",  "Click first corner -> Zone Properties dialog:"),
+        ("cont", "Net = GND"),
+        ("cont", "Layer = ISig"),
+        ("cont", "Priority = 0 (nothing else on layer to conflict)"),
+        ("cont", "Clearance / min thickness / thermal gap = defaults"),
+        ("bul",  "Click remaining corners around the protected region."),
+        ("bul",  "Double-click to close, then B to fill."),
+
+        ("gap",  ""),
+        ("h1",   "Step 2 - add the rule area (keepout)"),
+        ("bul",  "Right toolbar -> Add rule area."),
+        ("bul",  "Click first corner -> Rule Area Properties:"),
+        ("cont", "Layer: tick ISig only"),
+        ("cont", "No tracks: TICKED  (blocks signal routing)"),
+        ("cont", "No vias:   UNticked (GND stitch vias still work)"),
+        ("cont", "No zones:  UNticked (keeps the GND zone from step 1)"),
+        ("cont", "No pads:   UNticked (existing pads keep working)"),
+        ("bul",  "Trace the SAME outline as the GND zone (corners snap"),
+        ("cont", "to existing zone vertices as you hover near them)."),
+        ("bul",  "Double-click to close."),
+
+        ("gap",  ""),
+        ("h1",   "Step 3 - lock both"),
+        ("bul",  "Box-select both overlapping objects."),
+        ("bul",  "Confirm Zones ticked in the Selection Filter."),
+        ("bul",  "Right-click -> Lock."),
+        ("bul",  "Padlock icon shows on hover.  Neither moves, resizes,"),
+        ("cont", "nor deletes until you unlock."),
+
+        ("gap",  ""),
+        ("h1",   "Verify"),
+        ("bul",  "Try to route a trace through the keepout on ISig."),
+        ("cont", "Router should refuse - stub turns red / forbidden cursor."),
+        ("bul",  "Try the same on F.Cu or B.Cu - should work normally."),
+        ("cont", "Keepout is scoped to ISig only."),
+        ("bul",  "Press B to confirm GND zone is still filled."),
+
+        ("gap",  ""),
+        ("h1",   "Troubleshooting"),
+        ("bul",  "Router lets you draw through: rule area has no layer (or"),
+        ("cont", "wrong layer).  E on outline -> Layers -> tick ISig."),
+        ("bul",  "GND zone isn't filling in the keepout: rule area has"),
+        ("cont", "'No zones' checked.  E -> untick -> B."),
+        ("bul",  "Stitching vias blocked: rule area has 'No vias' checked."),
+        ("cont", "E -> untick."),
+        ("bul",  "Can't delete anything: still locked.  Right-click -> Unlock."),
+
+        ("gap",  ""),
+        ("h1",   "Where else this pattern applies"),
+        ("bul",  "Under RF front-end (receiver LNA, mixer, etc.)"),
+        ("bul",  "Under voltage references (noise-free VREF)"),
+        ("bul",  "Under ADC input / sample-and-hold traces"),
+        ("bul",  "Under precision instrumentation amps (clean GND = good CMRR)"),
+        ("bul",  "Under crystal / oscillator footprints (clock jitter containment)"),
+        ("body", "Any time 'no signals on this layer here, but keep GND"),
+        ("body", "continuous' matters, this is the right tool."),
+
+        ("gap",  ""),
+        ("body", "Full write-up: Documentation/keepout.md"),
+    ])
+
+
 # Table of contents ---------------------------------------------------------
 
 CHEATS = [
@@ -549,6 +635,7 @@ CHEATS = [
     cheat_update_pcb_and_ratsnest,
     cheat_connector_orientation,
     cheat_routing_traces_vias,
+    cheat_keepout,
 ]
 
 

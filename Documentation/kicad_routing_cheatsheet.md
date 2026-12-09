@@ -325,6 +325,39 @@ For high-current GND transitions (e.g. PA return currents), drop
 2–4 GND vias in parallel at the transition.  Via array ~2 mm on a
 side.  Lowers inductance proportionally to via count.
 
+## Keepout / Rule Area — protect a GND patch from routing
+
+When you want GND on an inner signal layer (e.g. ISig = In2.Cu on
+this board) UNDER a specific region and nothing to cut through it.
+Full write-up in `Documentation/keepout.md`; quick version here.
+
+**Three objects, same layer:**
+
+1. **Filled zone** (Net=GND, Layer=ISig) — provides the actual pour.
+2. **Rule area** (Layer=ISig, No tracks ticked, No vias UNticked) —
+   blocks any signal trace from being routed through.
+3. **Lock** both so routine edits don't delete them.
+
+**Workflow:**
+
+1. Set active layer = ISig (or whichever).
+2. Right toolbar → **Add filled zone** → click corners → Zone
+   Properties: Net=GND, Layer=ISig, defaults OK → double-click to
+   close → `B` to fill.
+3. Right toolbar → **Add rule area** → click corners (same outline;
+   corners snap to existing zone vertices) → Rule Properties: Layer=
+   tick ISig only, tick **No tracks**, leave No vias UNticked →
+   double-click to close.
+4. Box-select both → right-click → **Lock**.
+
+**Omit step 2 and the GND zone is useless**: signals routed across it
+just carve clearance channels through the pour, breaking the GND
+reference exactly where you wanted it intact.
+
+**Use for:** RF front-ends, voltage references, ADC input paths,
+precision in-amps, crystal / oscillator footprints — anywhere "no
+signals allowed on this layer here, but keep GND continuous" matters.
+
 ## Practical routing order (this board)
 
 Consensus heuristic: **critical nets first regardless of length, then
