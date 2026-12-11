@@ -47,7 +47,7 @@ from gen_board_boms import (
 )
 
 
-CART_XLS = Path(r"C:\Users\AlAnd\Downloads\Cart_Nov27_1144AM.xls")
+CART_XLS = Path(r"C:\Users\AlAnd\Downloads\Cart_Dec10_0604PM.xls")
 OUT      = Path(__file__).resolve().parent / "_cart_diff.xlsx"
 BOARD_ORDER = ["analog", "ss_pa", "lpf"]
 

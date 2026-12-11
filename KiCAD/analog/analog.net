@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "C:\\Users\\AlAnd\\Git Backed Projects\\xmitter\\KiCAD\\analog\\analog.kicad_sch")
-		(date "2026-12-07T08:38:08")
+		(date "2026-12-10T17:05:48")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -18899,7 +18899,7 @@
 		(net
 			(code "4")
 			(name "+13.8V")
-			(class "Power,HighCurrent")
+			(class "Default")
 			(node
 				(ref "C108")
 				(pin "1")
@@ -20932,7 +20932,7 @@
 		(net
 			(code "71")
 			(name "Net-(D1-A)")
-			(class "HighCurrent")
+			(class "Default")
 			(node
 				(ref "D1")
 				(pin "2")
@@ -21197,7 +21197,7 @@
 		(net
 			(code "84")
 			(name "Net-(J5-Pin_2)")
-			(class "HighCurrent")
+			(class "Default")
 			(node
 				(ref "F2")
 				(pin "2")
@@ -22655,6 +22655,12 @@
 			(name "RX")
 			(class "Default")
 			(node
+				(ref "U16")
+				(pin "D0")
+				(pinfunction "D0/RX_D0")
+				(pintype "input")
+			)
+			(node
 				(ref "U20")
 				(pin "28")
 				(pinfunction "TXD_28")
@@ -22999,7 +23005,7 @@
 		(net
 			(code "190")
 			(name "SS_PA_POWER")
-			(class "HighCurrent")
+			(class "Default")
 			(node
 				(ref "J33")
 				(pin "2")
@@ -23113,6 +23119,12 @@
 			(code "195")
 			(name "TX")
 			(class "Default")
+			(node
+				(ref "U16")
+				(pin "D1")
+				(pinfunction "D1/TX_D1")
+				(pintype "output")
+			)
 			(node
 				(ref "U20")
 				(pin "27")
@@ -23531,28 +23543,6 @@
 		)
 		(net
 			(code "233")
-			(name "unconnected-(U16-D0{slash}RX-PadD0)")
-			(class "Default")
-			(node
-				(ref "U16")
-				(pin "D0")
-				(pinfunction "D0/RX_D0")
-				(pintype "input+no_connect")
-			)
-		)
-		(net
-			(code "234")
-			(name "unconnected-(U16-D1{slash}TX-PadD1)")
-			(class "Default")
-			(node
-				(ref "U16")
-				(pin "D1")
-				(pinfunction "D1/TX_D1")
-				(pintype "output+no_connect")
-			)
-		)
-		(net
-			(code "235")
 			(name "unconnected-(U16-Pad5V)")
 			(class "Default")
 			(node
@@ -23563,7 +23553,7 @@
 			)
 		)
 		(net
-			(code "236")
+			(code "234")
 			(name "unconnected-(U16-PadAREF)")
 			(class "Default")
 			(node
@@ -23574,7 +23564,7 @@
 			)
 		)
 		(net
-			(code "237")
+			(code "235")
 			(name "unconnected-(U17-PadA0)")
 			(class "Default")
 			(node
@@ -23585,7 +23575,7 @@
 			)
 		)
 		(net
-			(code "238")
+			(code "236")
 			(name "unconnected-(U17-PadA1)")
 			(class "Default")
 			(node
@@ -23596,7 +23586,7 @@
 			)
 		)
 		(net
-			(code "239")
+			(code "237")
 			(name "unconnected-(U17-PadA2)")
 			(class "Default")
 			(node
@@ -23607,7 +23597,7 @@
 			)
 		)
 		(net
-			(code "240")
+			(code "238")
 			(name "unconnected-(U17-PadIRQ)")
 			(class "Default")
 			(node
@@ -23618,7 +23608,7 @@
 			)
 		)
 		(net
-			(code "241")
+			(code "239")
 			(name "unconnected-(U17-PadP0)")
 			(class "Default")
 			(node
@@ -23629,7 +23619,7 @@
 			)
 		)
 		(net
-			(code "242")
+			(code "240")
 			(name "unconnected-(U17-PadP8)")
 			(class "Default")
 			(node
@@ -23640,7 +23630,7 @@
 			)
 		)
 		(net
-			(code "243")
+			(code "241")
 			(name "unconnected-(U17-PadP9)")
 			(class "Default")
 			(node
@@ -23651,7 +23641,7 @@
 			)
 		)
 		(net
-			(code "244")
+			(code "242")
 			(name "unconnected-(U18-Q_B-Pad10)")
 			(class "Default")
 			(node
@@ -23662,7 +23652,7 @@
 			)
 		)
 		(net
-			(code "245")
+			(code "243")
 			(name "unconnected-(U19-GAIN-Pad1)")
 			(class "Default")
 			(node
@@ -23673,7 +23663,7 @@
 			)
 		)
 		(net
-			(code "246")
+			(code "244")
 			(name "unconnected-(U19-GAIN-Pad8)")
 			(class "Default")
 			(node
@@ -23684,7 +23674,7 @@
 			)
 		)
 		(net
-			(code "247")
+			(code "245")
 			(name "unconnected-(U20-BAUD0-Pad38)")
 			(class "Default")
 			(node
@@ -23695,7 +23685,7 @@
 			)
 		)
 		(net
-			(code "248")
+			(code "246")
 			(name "unconnected-(U20-BAUD1-Pad37)")
 			(class "Default")
 			(node
@@ -23706,7 +23696,7 @@
 			)
 		)
 		(net
-			(code "249")
+			(code "247")
 			(name "unconnected-(U20-DEBUG-Pad7)")
 			(class "Default")
 			(node
@@ -23717,7 +23707,7 @@
 			)
 		)
 		(net
-			(code "250")
+			(code "248")
 			(name "unconnected-(U20-HM-Pad30)")
 			(class "Default")
 			(node
@@ -23728,7 +23718,7 @@
 			)
 		)
 		(net
-			(code "251")
+			(code "249")
 			(name "unconnected-(U20-HP-Pad29)")
 			(class "Default")
 			(node
@@ -23739,7 +23729,7 @@
 			)
 		)
 		(net
-			(code "252")
+			(code "250")
 			(name "unconnected-(U20-IO1-Pad21)")
 			(class "Default")
 			(node
@@ -23750,7 +23740,7 @@
 			)
 		)
 		(net
-			(code "253")
+			(code "251")
 			(name "unconnected-(U20-IO2-Pad22)")
 			(class "Default")
 			(node
@@ -23761,7 +23751,7 @@
 			)
 		)
 		(net
-			(code "254")
+			(code "252")
 			(name "unconnected-(U20-IO3-Pad23)")
 			(class "Default")
 			(node
@@ -23772,7 +23762,7 @@
 			)
 		)
 		(net
-			(code "255")
+			(code "253")
 			(name "unconnected-(U20-IO4-Pad24)")
 			(class "Default")
 			(node
@@ -23783,7 +23773,7 @@
 			)
 		)
 		(net
-			(code "256")
+			(code "254")
 			(name "unconnected-(U20-LED0-Pad48)")
 			(class "Default")
 			(node
@@ -23794,7 +23784,7 @@
 			)
 		)
 		(net
-			(code "257")
+			(code "255")
 			(name "unconnected-(U20-LED1-Pad1)")
 			(class "Default")
 			(node
@@ -23805,7 +23795,7 @@
 			)
 		)
 		(net
-			(code "258")
+			(code "256")
 			(name "unconnected-(U20-LED2-Pad2)")
 			(class "Default")
 			(node
@@ -23816,7 +23806,7 @@
 			)
 		)
 		(net
-			(code "259")
+			(code "257")
 			(name "unconnected-(U20-NC-Pad8)")
 			(class "Default")
 			(node
@@ -23827,7 +23817,7 @@
 			)
 		)
 		(net
-			(code "260")
+			(code "258")
 			(name "unconnected-(U20-NC-Pad9)")
 			(class "Default")
 			(node
@@ -23838,7 +23828,7 @@
 			)
 		)
 		(net
-			(code "261")
+			(code "259")
 			(name "unconnected-(U20-NC-Pad10)")
 			(class "Default")
 			(node
@@ -23849,7 +23839,7 @@
 			)
 		)
 		(net
-			(code "262")
+			(code "260")
 			(name "unconnected-(U20-NC-Pad11)")
 			(class "Default")
 			(node
@@ -23860,7 +23850,7 @@
 			)
 		)
 		(net
-			(code "263")
+			(code "261")
 			(name "unconnected-(U20-NC-Pad12)")
 			(class "Default")
 			(node
@@ -23871,7 +23861,7 @@
 			)
 		)
 		(net
-			(code "264")
+			(code "262")
 			(name "unconnected-(U20-NC-Pad13)")
 			(class "Default")
 			(node
@@ -23882,7 +23872,7 @@
 			)
 		)
 		(net
-			(code "265")
+			(code "263")
 			(name "unconnected-(U20-NC-Pad14)")
 			(class "Default")
 			(node
@@ -23893,7 +23883,7 @@
 			)
 		)
 		(net
-			(code "266")
+			(code "264")
 			(name "unconnected-(U20-NC-Pad15)")
 			(class "Default")
 			(node
@@ -23904,7 +23894,7 @@
 			)
 		)
 		(net
-			(code "267")
+			(code "265")
 			(name "unconnected-(U20-NC-Pad19)")
 			(class "Default")
 			(node
@@ -23915,7 +23905,7 @@
 			)
 		)
 		(net
-			(code "268")
+			(code "266")
 			(name "unconnected-(U20-NC-Pad20)")
 			(class "Default")
 			(node
@@ -23926,7 +23916,7 @@
 			)
 		)
 		(net
-			(code "269")
+			(code "267")
 			(name "unconnected-(U20-NC-Pad25)")
 			(class "Default")
 			(node
@@ -23937,7 +23927,7 @@
 			)
 		)
 		(net
-			(code "270")
+			(code "268")
 			(name "unconnected-(U20-NC-Pad33)")
 			(class "Default")
 			(node
@@ -23948,7 +23938,7 @@
 			)
 		)
 		(net
-			(code "271")
+			(code "269")
 			(name "unconnected-(U20-NC-Pad34)")
 			(class "Default")
 			(node
@@ -23959,7 +23949,7 @@
 			)
 		)
 		(net
-			(code "272")
+			(code "270")
 			(name "unconnected-(U20-NC-Pad35)")
 			(class "Default")
 			(node
@@ -23970,7 +23960,7 @@
 			)
 		)
 		(net
-			(code "273")
+			(code "271")
 			(name "unconnected-(U20-NC-Pad36)")
 			(class "Default")
 			(node
@@ -23981,7 +23971,7 @@
 			)
 		)
 		(net
-			(code "274")
+			(code "272")
 			(name "unconnected-(U20-NC-Pad39)")
 			(class "Default")
 			(node
@@ -23992,7 +23982,7 @@
 			)
 		)
 		(net
-			(code "275")
+			(code "273")
 			(name "unconnected-(U20-NC-Pad40)")
 			(class "Default")
 			(node
@@ -24003,7 +23993,7 @@
 			)
 		)
 		(net
-			(code "276")
+			(code "274")
 			(name "unconnected-(U20-NC-Pad43)")
 			(class "Default")
 			(node
@@ -24014,7 +24004,7 @@
 			)
 		)
 		(net
-			(code "277")
+			(code "275")
 			(name "unconnected-(U20-NC-Pad44)")
 			(class "Default")
 			(node
@@ -24025,7 +24015,7 @@
 			)
 		)
 		(net
-			(code "278")
+			(code "276")
 			(name "unconnected-(U20-NC-Pad46)")
 			(class "Default")
 			(node
@@ -24036,7 +24026,7 @@
 			)
 		)
 		(net
-			(code "279")
+			(code "277")
 			(name "unconnected-(U20-NC-Pad47)")
 			(class "Default")
 			(node
@@ -24047,7 +24037,7 @@
 			)
 		)
 		(net
-			(code "280")
+			(code "278")
 			(name "unconnected-(U20-RST-Pad3)")
 			(class "Default")
 			(node
@@ -24058,7 +24048,7 @@
 			)
 		)
 		(net
-			(code "281")
+			(code "279")
 			(name "unconnected-(U20-S0-Pad4)")
 			(class "Default")
 			(node
@@ -24069,7 +24059,7 @@
 			)
 		)
 		(net
-			(code "282")
+			(code "280")
 			(name "unconnected-(U20-S1-Pad5)")
 			(class "Default")
 			(node
@@ -24080,7 +24070,7 @@
 			)
 		)
 		(net
-			(code "283")
+			(code "281")
 			(name "unconnected-(U20-SEL-Pad45)")
 			(class "Default")
 			(node
@@ -24091,7 +24081,7 @@
 			)
 		)
 		(net
-			(code "284")
+			(code "282")
 			(name "unconnected-(U20-TNOW-Pad26)")
 			(class "Default")
 			(node
@@ -24102,7 +24092,7 @@
 			)
 		)
 		(net
-			(code "285")
+			(code "283")
 			(name "unconnected-(U20-XI-Pad16)")
 			(class "Default")
 			(node
@@ -24113,7 +24103,7 @@
 			)
 		)
 		(net
-			(code "286")
+			(code "284")
 			(name "unconnected-(U20-XO-Pad17)")
 			(class "Default")
 			(node
@@ -24124,7 +24114,7 @@
 			)
 		)
 		(net
-			(code "287")
+			(code "285")
 			(name "unconnected-(U20-xOSC-Pad6)")
 			(class "Default")
 			(node
