@@ -47,7 +47,7 @@ from gen_board_boms import (
 )
 
 
-CART_XLS = Path(r"C:\Users\AlAnd\Downloads\Cart_Dec10_0604PM.xls")
+CART_XLS = Path(r"C:\Users\AlAnd\Downloads\Cart_Dec11_1007AM.xls")
 OUT      = Path(__file__).resolve().parent / "_cart_diff.xlsx"
 BOARD_ORDER = ["analog", "ss_pa", "lpf"]
 
@@ -459,6 +459,9 @@ def load_cart() -> list[CartLine]:
                 or "analog switch" in desc_lo or "voltage converter" in desc_lo:
             c.kind_hint = "U"
             c.mpn_key = norm_mpn(mfr)
+        elif "inductor" in desc_lo or "choke" in desc_lo:
+            c.kind_hint = "L"
+            c.mpn_key = norm_mpn(mfr)
         elif "trimmer" in desc_lo:
             c.kind_hint = "C_TRIM"
         elif "polyfuse" in desc_lo or "fuse" in desc_lo:
@@ -621,9 +624,9 @@ def match_cart_to_demand(demand_groups, cart_lines):
             if abs(c.ohms - d.ohms) / max(d.ohms, 1e-9) < 0.01:
                 consume(d, c)
 
-    # ── MPN match (semis, ICs, relays, LDOs) ────────────────────────────────
+    # ── MPN match (semis, ICs, relays, LDOs, inductors) ─────────────────────
     for d in demand_items:
-        if d.kind not in ("U", "D", "Q", "K", "F", "SW"):
+        if d.kind not in ("U", "D", "Q", "K", "F", "SW", "L"):
             continue
         d_key = norm_mpn(d.value)
         if not d_key:
@@ -648,8 +651,25 @@ def match_cart_to_demand(demand_groups, cart_lines):
     # be ≥4 chars AND contain a digit — short tokens like "757" would false-
     # match too easily (e.g. ingesting into an unrelated footprint).
     def canon(s): return re.sub(r"[^A-Z0-9]", "", (s or "").upper())
+    def fp_contains(mfr_canon: str, fp_canon: str) -> bool:
+        """Substring check that treats 'X' in the FOOTPRINT as a wildcard
+        for a single alphanumeric. The convention in this repo is that
+        footprint names use X where a Samtec/Kemet/etc. part number has
+        a variant-code slot (e.g. SAMTEC_USB-A-S-X-X-TH accepts
+        USB-A-S-S-B-TH, and Kemet_Aximax_C41X accepts C410, C412)."""
+        if not mfr_canon:
+            return False
+        if mfr_canon in fp_canon:
+            return True
+        L = len(mfr_canon)
+        for i in range(len(fp_canon) - L + 1):
+            sub = fp_canon[i:i+L]
+            if all(fp_ch == 'X' or fp_ch == mfr_ch
+                   for fp_ch, mfr_ch in zip(sub, mfr_canon)):
+                return True
+        return False
     for d in demand_items:
-        if d.kind not in ("U", "D", "Q", "K", "F", "SW", "J"):
+        if d.kind not in ("U", "D", "Q", "K", "F", "SW", "J", "L"):
             continue
         if demand_remaining[id(d)] <= 0:
             continue
@@ -666,15 +686,23 @@ def match_cart_to_demand(demand_groups, cart_lines):
             if cart_remaining[c.line] <= 0:
                 continue
             mfr_canon = canon(c.mfr)
-            if len(mfr_canon) < 3 or not re.search(r"\d", mfr_canon):
-                continue
             manuf_canon = canon(c.manufacturer)
             manuf_in_fp = bool(manuf_canon) and manuf_canon in fp_canon
+            # Reject TOO-short tokens that would false-match.  Require at
+            # least 3 chars; additionally require either a digit or ≥6
+            # chars or corroborating manufacturer match — otherwise a
+            # short all-letter token like "USB" could land anywhere.
+            if (len(mfr_canon) < 3 or
+                (not re.search(r"\d", mfr_canon)
+                 and len(mfr_canon) < 6
+                 and not manuf_in_fp)):
+                continue
 
-            # Path 1: full canonical Mfr# is embedded in the BOM footprint.
-            # Short (3-char) MPNs need manufacturer corroboration to avoid
-            # "757"-style false positives in unrelated footprints.
-            if mfr_canon in fp_canon:
+            # Path 1: full canonical Mfr# is embedded in the BOM footprint
+            # (optionally through X-wildcard positions). Short (3-char)
+            # MPNs need manufacturer corroboration to avoid "757"-style
+            # false positives in unrelated footprints.
+            if fp_contains(mfr_canon, fp_canon):
                 if len(mfr_canon) < 4 and not manuf_in_fp:
                     continue
                 consume(d, c, note=f"matched via footprint hint ({c.mfr})")
@@ -692,10 +720,54 @@ def match_cart_to_demand(demand_groups, cart_lines):
                     prefix = mfr_canon[:plen]
                     if not re.search(r"\d", prefix):
                         continue
-                    if prefix in fp_canon:
+                    if fp_contains(prefix, fp_canon):
                         consume(d, c, note=f"matched via footprint hint "
                                             f"({c.mfr} family prefix {prefix})")
                         break
+
+    # ── Geometric matcher for terminal-block / pin-header connectors ────────
+    # Phoenix (and similar) use two parallel part-numbering schemes: an
+    # internal order number ("1715035") and a marketing name ("MKDS 1,5/3")
+    # that share no characters.  Footprints name the marketing form, carts
+    # name the internal form — so neither substring nor prefix match works.
+    # Instead: parse (positions × pitch) from both sides and match on that.
+    def parse_fp_geom(fp: str):
+        """Return (positions, pitch_mm) or (None, None) from a KiCad connector
+        footprint name like 'TerminalBlock_Phoenix_MKDS-1,5-3_1x03_P5.00mm_...'
+        or 'Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical'."""
+        if not fp: return (None, None)
+        m_pos   = re.search(r"1x(\d+)", fp)
+        m_pitch = re.search(r"P(\d+(?:\.\d+)?)mm", fp)
+        pos   = int(m_pos.group(1))        if m_pos   else None
+        pitch = float(m_pitch.group(1))    if m_pitch else None
+        return (pos, pitch)
+
+    def parse_cart_conn_geom(desc: str):
+        """Return (positions, pitch_mm) from Mouser desc like
+        'Fixed Terminal Blocks 3P 5mm 90DEG' or '2P 3.5mm'."""
+        if not desc: return (None, None)
+        s = desc.lower()
+        m_pos   = re.search(r"\b(\d+)\s*p\b", s)
+        m_pitch = re.search(r"(\d+(?:\.\d+)?)\s*mm", s)
+        pos   = int(m_pos.group(1))        if m_pos   else None
+        pitch = float(m_pitch.group(1))    if m_pitch else None
+        return (pos, pitch)
+
+    for d in demand_items:
+        if d.kind != "J" or demand_remaining[id(d)] <= 0:
+            continue
+        d_pos, d_pitch = parse_fp_geom(d.footprint)
+        if d_pos is None or d_pitch is None:
+            continue
+        for c in cart_lines:
+            if demand_remaining[id(d)] <= 0: break
+            if cart_remaining[c.line] <= 0:  continue
+            if c.kind_hint != "J":           continue
+            c_pos, c_pitch = parse_cart_conn_geom(c.desc)
+            if c_pos != d_pos: continue
+            if c_pitch is None or abs(c_pitch - d_pitch) > 0.1: continue
+            consume(d, c, note=f"matched geometrically ({d_pos} pos × "
+                                f"{d_pitch}mm pitch)")
 
     # ── Build output lists ─────────────────────────────────────────────────
     add_rows = []
