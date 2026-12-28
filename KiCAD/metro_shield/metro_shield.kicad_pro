@@ -516,6 +516,24 @@
         "bus_width": 12,
         "clearance": 0.25,
         "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.4,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "HighCurrent",
+        "pcb_color": "rgb(250, 255, 182)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 2.0,
+        "tuning_profile": "",
+        "via_diameter": 1.2,
+        "via_drill": 0.6,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.25,
+        "diff_pair_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -553,7 +571,6 @@
       "version": 5
     },
     "net_colors": null,
-    "netclass_assignments": null,
     "netclametro_shieldtterns": [
       {
         "netclass": "Power",
@@ -583,7 +600,41 @@
         "netclass": "PA_DRAIN",
         "pattern": "SOURCE_SENSE_B"
       }
-    ]
+    ],
+    "netclass_assignments": {
+      "+12V": [
+        "Power"
+      ],
+      "+13.8V": [
+        "HighCurrent",
+        "Power"
+      ],
+      "+3.3V": [
+        "Power"
+      ],
+      "+5V": [
+        "Power"
+      ],
+      "-12V": [
+        "Power"
+      ],
+      "Net-(D1-A)": [
+        "HighCurrent"
+      ],
+      "Net-(J5-Pin_2)": [
+        "HighCurrent"
+      ],
+      "Net-(U6-VI)": [
+        "Power"
+      ],
+      "SS_PA_POWER": [
+        "HighCurrent"
+      ],
+      "SS_PWR_PRE": [
+        "HighCurrent"
+      ]
+    },
+    "netclass_patterns": []
   },
   "pcbnew": {
     "last_paths": {
@@ -713,7 +764,7 @@
         "uuid": "7b9fe991-54d6-43c4-a637-0ed9ee982c42"
       }
     ],
-    "used_designators": "R4,R24-25",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
@@ -722,8 +773,24 @@
       "metro_shield"
     ],
     [
-      "6995ca2b-35a4-4871-8cf2-3a0067e62105",
-      "PA_Stage"
+      "970d0fb2-a9e9-4965-a6f4-2aa8e1dd8a2d",
+      "Arduino"
+    ],
+    [
+      "500b86f4-2bcb-404e-a108-838058ea08ce",
+      "Sidetone"
+    ],
+    [
+      "45936cac-0f5b-461d-99c2-f120f068ea00",
+      "Power"
+    ],
+    [
+      "dbb871f6-aa08-461a-a576-0272bf432e12",
+      "USB"
+    ],
+    [
+      "2e6772ef-6d95-4927-909d-f68c2595140f",
+      "DAC"
     ]
   ],
   "text_variables": {},

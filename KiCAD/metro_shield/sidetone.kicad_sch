@@ -2473,6 +2473,12 @@
 		(uuid "674abdfe-359e-4585-be02-bbb2598d6d02")
 	)
 	(junction
+		(at 38.1 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7c4e64c8-55ce-4a82-ac8a-438cd27a8735")
+	)
+	(junction
 		(at 83.82 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2483,6 +2489,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9b2df4f3-fdf4-4019-87dc-e63d40a71c3e")
+	)
+	(junction
+		(at 68.58 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9c9dbd2a-f429-4aeb-9a6e-af59f39b78db")
 	)
 	(junction
 		(at 149.86 74.93)
@@ -2506,13 +2518,7 @@
 		(at 68.58 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d8ae0dd8-8857-43aa-b9bc-7dbfc110c161")
-	)
-	(junction
-		(at 68.58 46.99)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e8717633-f238-4fe0-9fc5-3146dac88b22")
+		(uuid "db6dac4d-f175-4f46-a2cb-7b81a206be8c")
 	)
 	(no_connect
 		(at 148.59 104.14)
@@ -2521,6 +2527,18 @@
 	(no_connect
 		(at 151.13 104.14)
 		(uuid "30bdcf15-c6e1-4aa7-a028-e95920b475f0")
+	)
+	(no_connect
+		(at 36.83 30.48)
+		(uuid "72ef7f6e-8032-422a-801d-d3857f1a41ec")
+	)
+	(no_connect
+		(at 35.56 58.42)
+		(uuid "94280240-dc60-4d27-8423-5d1558ca3f44")
+	)
+	(no_connect
+		(at 36.83 44.45)
+		(uuid "ded9c8a3-d2dc-4aa5-b0bc-9343d6bc6949")
 	)
 	(wire
 		(pts
@@ -2995,7 +3013,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "C67")
 					(unit 1)
 				)
@@ -3073,125 +3091,9 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "#PWR0189")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "xmitter:CD74HC4050E")
-		(at 95.25 90.17 0)
-		(unit 4)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "12e6b270-2497-46ac-a7e8-b549bd324b3e")
-		(property "Reference" "U14"
-			(at 95.25 81.28 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CD74HC4050E"
-			(at 95.25 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "xmitter:DIP-16_W7.62mm"
-			(at 95.25 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/cd74hc4050.pdf"
-			(at 95.25 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Hex non-inverting buffer, HC family (CMOS), 5V tolerant inputs on 3.3V V_DD. Use for logic buffering / level translation / high-impedance isolation."
-			(at 95.25 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "6"
-			(uuid "0b56a2f7-4fc1-4862-abe2-0ebefdca763a")
-		)
-		(pin "12"
-			(uuid "b577a2f4-9f70-4f7d-b1cd-836170bc2b58")
-		)
-		(pin "1"
-			(uuid "26da153e-b1e4-449e-b9ff-f60d863ae5f8")
-		)
-		(pin "14"
-			(uuid "5562be41-8de8-47db-a70d-2bd2f4884a3e")
-		)
-		(pin "7"
-			(uuid "a795262c-972b-418d-a403-e2d452ae9f8a")
-		)
-		(pin "4"
-			(uuid "4e681df5-22d4-4574-9ad6-0309b8132544")
-		)
-		(pin "2"
-			(uuid "99615060-2ab7-4afe-b614-6446375d744c")
-		)
-		(pin "10"
-			(uuid "3529d516-5186-406a-9e8f-3e7b8377b2ac")
-		)
-		(pin "5"
-			(uuid "b5bfdb83-6be5-4bbe-89cd-bbb7076429be")
-		)
-		(pin "9"
-			(uuid "43c2ebde-18ac-46de-9074-6e276f074749")
-		)
-		(pin "11"
-			(uuid "d9df02a9-5d97-4c33-acd4-20d1da94f673")
-		)
-		(pin "15"
-			(uuid "171a540a-669b-43a6-9aec-53fedc654c13")
-		)
-		(pin "3"
-			(uuid "744c4a2b-ce48-4c63-8168-793096b57beb")
-		)
-		(pin "8"
-			(uuid "8e66bc2f-eddd-4fc0-bcb7-236df65ba957")
-		)
-		(instances
-			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
-					(reference "U14")
-					(unit 4)
 				)
 			)
 		)
@@ -3268,9 +3170,125 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "#PWR0184")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "xmitter:CD74HC4050E")
+		(at 27.94 58.42 0)
+		(unit 6)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "149ec8c9-5485-47bb-acb1-99e99ea3ed2c")
+		(property "Reference" "U1"
+			(at 27.94 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CD74HC4050E"
+			(at 27.94 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "xmitter:DIP-16_W7.62mm"
+			(at 27.94 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/cd74hc4050.pdf"
+			(at 27.94 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Hex non-inverting buffer, HC family (CMOS), 5V tolerant inputs on 3.3V V_DD. Use for logic buffering / level translation / high-impedance isolation."
+			(at 27.94 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "7f42a788-3949-4c69-a714-34fdb2bbaba6")
+		)
+		(pin "11"
+			(uuid "51bdd450-a6b7-4ebb-be01-2a29b012345e")
+		)
+		(pin "3"
+			(uuid "34fd38fa-cf9e-4b24-b4b8-0c295cbb45db")
+		)
+		(pin "1"
+			(uuid "094cd2c3-8012-4345-8683-c7214c4b2f1f")
+		)
+		(pin "14"
+			(uuid "2395ecfb-b653-4a0c-a80f-5f530ad400fa")
+		)
+		(pin "6"
+			(uuid "4512a5a0-2704-490b-8d8d-13641fc85e10")
+		)
+		(pin "5"
+			(uuid "697888cd-4cdf-4700-bbf3-d7df16663425")
+		)
+		(pin "9"
+			(uuid "ea9c1c09-6fbc-4dde-8333-7d36d8fac2dc")
+		)
+		(pin "4"
+			(uuid "f064ae8e-3e21-4872-ae37-f729d2006f51")
+		)
+		(pin "15"
+			(uuid "e9ec041c-c416-4bac-a93f-d880498a0992")
+		)
+		(pin "12"
+			(uuid "40b905a8-24ac-4253-9b23-051e57fe68df")
+		)
+		(pin "10"
+			(uuid "d4b92f1a-31c5-4a35-a1e1-176eb2d92764")
+		)
+		(pin "2"
+			(uuid "85483294-41c7-4d77-abdb-42dfe54ea2f8")
+		)
+		(pin "8"
+			(uuid "0536a71c-00bd-41cb-84ff-2d3fcdbd46ca")
+		)
+		(instances
+			(project "metro_shield"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
+					(reference "U1")
+					(unit 6)
 				)
 			)
 		)
@@ -3348,9 +3366,125 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "R91")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "xmitter:CD74HC4050E")
+		(at 76.2 63.5 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1cef636e-ff48-49ca-be28-b8caf58cb84b")
+		(property "Reference" "U1"
+			(at 76.2 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CD74HC4050E"
+			(at 76.2 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "xmitter:DIP-16_W7.62mm"
+			(at 76.2 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/cd74hc4050.pdf"
+			(at 76.2 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Hex non-inverting buffer, HC family (CMOS), 5V tolerant inputs on 3.3V V_DD. Use for logic buffering / level translation / high-impedance isolation."
+			(at 76.2 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "7f42a788-3949-4c69-a714-34fdb2bbaba7")
+		)
+		(pin "11"
+			(uuid "51bdd450-a6b7-4ebb-be01-2a29b012345f")
+		)
+		(pin "3"
+			(uuid "34fd38fa-cf9e-4b24-b4b8-0c295cbb45dc")
+		)
+		(pin "1"
+			(uuid "094cd2c3-8012-4345-8683-c7214c4b2f20")
+		)
+		(pin "14"
+			(uuid "2395ecfb-b653-4a0c-a80f-5f530ad400fb")
+		)
+		(pin "6"
+			(uuid "4512a5a0-2704-490b-8d8d-13641fc85e11")
+		)
+		(pin "5"
+			(uuid "697888cd-4cdf-4700-bbf3-d7df16663426")
+		)
+		(pin "9"
+			(uuid "ea9c1c09-6fbc-4dde-8333-7d36d8fac2dd")
+		)
+		(pin "4"
+			(uuid "f064ae8e-3e21-4872-ae37-f729d2006f52")
+		)
+		(pin "15"
+			(uuid "e9ec041c-c416-4bac-a93f-d880498a0993")
+		)
+		(pin "12"
+			(uuid "40b905a8-24ac-4253-9b23-051e57fe68e0")
+		)
+		(pin "10"
+			(uuid "d4b92f1a-31c5-4a35-a1e1-176eb2d92765")
+		)
+		(pin "2"
+			(uuid "85483294-41c7-4d77-abdb-42dfe54ea2f9")
+		)
+		(pin "8"
+			(uuid "0536a71c-00bd-41cb-84ff-2d3fcdbd46cb")
+		)
+		(instances
+			(project "metro_shield"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
+					(reference "U1")
+					(unit 3)
 				)
 			)
 		)
@@ -3427,7 +3561,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "#PWR0139")
 					(unit 1)
 				)
@@ -3507,7 +3641,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "C70")
 					(unit 1)
 				)
@@ -3587,9 +3721,241 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "C73")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "xmitter:CD74HC4050E")
+		(at 76.2 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "22d83233-ed51-4e39-809b-4d4b0f220a0b")
+		(property "Reference" "U1"
+			(at 76.2 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CD74HC4050E"
+			(at 76.2 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "xmitter:DIP-16_W7.62mm"
+			(at 76.2 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/cd74hc4050.pdf"
+			(at 76.2 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Hex non-inverting buffer, HC family (CMOS), 5V tolerant inputs on 3.3V V_DD. Use for logic buffering / level translation / high-impedance isolation."
+			(at 76.2 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "7f42a788-3949-4c69-a714-34fdb2bbaba8")
+		)
+		(pin "11"
+			(uuid "51bdd450-a6b7-4ebb-be01-2a29b0123460")
+		)
+		(pin "3"
+			(uuid "34fd38fa-cf9e-4b24-b4b8-0c295cbb45dd")
+		)
+		(pin "1"
+			(uuid "094cd2c3-8012-4345-8683-c7214c4b2f21")
+		)
+		(pin "14"
+			(uuid "2395ecfb-b653-4a0c-a80f-5f530ad400fc")
+		)
+		(pin "6"
+			(uuid "4512a5a0-2704-490b-8d8d-13641fc85e12")
+		)
+		(pin "5"
+			(uuid "697888cd-4cdf-4700-bbf3-d7df16663427")
+		)
+		(pin "9"
+			(uuid "ea9c1c09-6fbc-4dde-8333-7d36d8fac2de")
+		)
+		(pin "4"
+			(uuid "f064ae8e-3e21-4872-ae37-f729d2006f53")
+		)
+		(pin "15"
+			(uuid "e9ec041c-c416-4bac-a93f-d880498a0994")
+		)
+		(pin "12"
+			(uuid "40b905a8-24ac-4253-9b23-051e57fe68e1")
+		)
+		(pin "10"
+			(uuid "d4b92f1a-31c5-4a35-a1e1-176eb2d92766")
+		)
+		(pin "2"
+			(uuid "85483294-41c7-4d77-abdb-42dfe54ea2fa")
+		)
+		(pin "8"
+			(uuid "0536a71c-00bd-41cb-84ff-2d3fcdbd46cc")
+		)
+		(instances
+			(project "metro_shield"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "xmitter:CD74HC4050E")
+		(at 95.25 90.17 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "25fe648a-b62f-403c-9b4b-0287cdbc9a0c")
+		(property "Reference" "U1"
+			(at 95.25 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CD74HC4050E"
+			(at 95.25 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "xmitter:DIP-16_W7.62mm"
+			(at 95.25 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/cd74hc4050.pdf"
+			(at 95.25 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Hex non-inverting buffer, HC family (CMOS), 5V tolerant inputs on 3.3V V_DD. Use for logic buffering / level translation / high-impedance isolation."
+			(at 95.25 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "7f42a788-3949-4c69-a714-34fdb2bbaba9")
+		)
+		(pin "11"
+			(uuid "51bdd450-a6b7-4ebb-be01-2a29b0123461")
+		)
+		(pin "3"
+			(uuid "34fd38fa-cf9e-4b24-b4b8-0c295cbb45de")
+		)
+		(pin "1"
+			(uuid "094cd2c3-8012-4345-8683-c7214c4b2f22")
+		)
+		(pin "14"
+			(uuid "2395ecfb-b653-4a0c-a80f-5f530ad400fd")
+		)
+		(pin "6"
+			(uuid "4512a5a0-2704-490b-8d8d-13641fc85e13")
+		)
+		(pin "5"
+			(uuid "697888cd-4cdf-4700-bbf3-d7df16663428")
+		)
+		(pin "9"
+			(uuid "ea9c1c09-6fbc-4dde-8333-7d36d8fac2df")
+		)
+		(pin "4"
+			(uuid "f064ae8e-3e21-4872-ae37-f729d2006f54")
+		)
+		(pin "15"
+			(uuid "e9ec041c-c416-4bac-a93f-d880498a0995")
+		)
+		(pin "12"
+			(uuid "40b905a8-24ac-4253-9b23-051e57fe68e2")
+		)
+		(pin "10"
+			(uuid "d4b92f1a-31c5-4a35-a1e1-176eb2d92767")
+		)
+		(pin "2"
+			(uuid "85483294-41c7-4d77-abdb-42dfe54ea2fb")
+		)
+		(pin "8"
+			(uuid "0536a71c-00bd-41cb-84ff-2d3fcdbd46cd")
+		)
+		(instances
+			(project "metro_shield"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
+					(reference "U1")
+					(unit 2)
 				)
 			)
 		)
@@ -3667,9 +4033,125 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "R84")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "xmitter:CD74HC4050E")
+		(at 29.21 30.48 0)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "29be1e5b-3822-48d9-bb6a-84af4565afda")
+		(property "Reference" "U1"
+			(at 29.21 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CD74HC4050E"
+			(at 29.21 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "xmitter:DIP-16_W7.62mm"
+			(at 29.21 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/cd74hc4050.pdf"
+			(at 29.21 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Hex non-inverting buffer, HC family (CMOS), 5V tolerant inputs on 3.3V V_DD. Use for logic buffering / level translation / high-impedance isolation."
+			(at 29.21 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "7f42a788-3949-4c69-a714-34fdb2bbabaa")
+		)
+		(pin "11"
+			(uuid "51bdd450-a6b7-4ebb-be01-2a29b0123462")
+		)
+		(pin "3"
+			(uuid "34fd38fa-cf9e-4b24-b4b8-0c295cbb45df")
+		)
+		(pin "1"
+			(uuid "094cd2c3-8012-4345-8683-c7214c4b2f23")
+		)
+		(pin "14"
+			(uuid "2395ecfb-b653-4a0c-a80f-5f530ad400fe")
+		)
+		(pin "6"
+			(uuid "4512a5a0-2704-490b-8d8d-13641fc85e14")
+		)
+		(pin "5"
+			(uuid "697888cd-4cdf-4700-bbf3-d7df16663429")
+		)
+		(pin "9"
+			(uuid "ea9c1c09-6fbc-4dde-8333-7d36d8fac2e0")
+		)
+		(pin "4"
+			(uuid "f064ae8e-3e21-4872-ae37-f729d2006f55")
+		)
+		(pin "15"
+			(uuid "e9ec041c-c416-4bac-a93f-d880498a0996")
+		)
+		(pin "12"
+			(uuid "40b905a8-24ac-4253-9b23-051e57fe68e3")
+		)
+		(pin "10"
+			(uuid "d4b92f1a-31c5-4a35-a1e1-176eb2d92768")
+		)
+		(pin "2"
+			(uuid "85483294-41c7-4d77-abdb-42dfe54ea2fc")
+		)
+		(pin "8"
+			(uuid "0536a71c-00bd-41cb-84ff-2d3fcdbd46ce")
+		)
+		(instances
+			(project "metro_shield"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
+					(reference "U1")
+					(unit 4)
 				)
 			)
 		)
@@ -3746,7 +4228,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "R95")
 					(unit 1)
 				)
@@ -3826,7 +4308,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "R89")
 					(unit 1)
 				)
@@ -3905,8 +4387,87 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "#PWR0119")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "xmitter:GND")
+		(at 20.32 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3a3e15b7-7c1b-4127-aa80-803992ed662c")
+		(property "Reference" "#PWR03"
+			(at 20.32 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 20.32 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 20.32 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 20.32 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Project-local GND with hidden Value text (see xmitter.kicad_sym)"
+			(at 20.32 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e8e42db7-b2fb-4dc4-916e-0ece095c8ebe")
+		)
+		(instances
+			(project "metro_shield"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -3984,7 +4545,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "#PWR0192")
 					(unit 1)
 				)
@@ -4063,7 +4624,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "#PWR0140")
 					(unit 1)
 				)
@@ -4142,8 +4703,87 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "#PWR0138")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "xmitter:GND")
+		(at 45.72 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4a140f85-016d-4696-ac19-f47c7bfb3cab")
+		(property "Reference" "#PWR07"
+			(at 45.72 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 45.72 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Project-local GND with hidden Value text (see xmitter.kicad_sym)"
+			(at 45.72 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6409cfde-0288-4aaa-a889-7630adbfe05c")
+		)
+		(instances
+			(project "metro_shield"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -4239,7 +4879,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "U19")
 					(unit 1)
 				)
@@ -4320,7 +4960,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "C68")
 					(unit 1)
 				)
@@ -4399,7 +5039,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "#PWR0125")
 					(unit 1)
 				)
@@ -4479,7 +5119,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "D8")
 					(unit 1)
 				)
@@ -4561,8 +5201,88 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "C69")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 41.91 119.38 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5c5e16a1-f7e9-439f-91b7-6e6fd9175be5")
+		(property "Reference" "C2"
+			(at 41.91 111.76 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 41.91 114.3 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+			(at 45.72 118.4148 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 41.91 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 41.91 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "85eccfd8-e3d3-44c0-a1b9-0279a7c2ca76")
+		)
+		(pin "2"
+			(uuid "3dafc397-40b1-4331-9f8a-397b114db8b7")
+		)
+		(instances
+			(project "metro_shield"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -4641,7 +5361,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "R93")
 					(unit 1)
 				)
@@ -4723,7 +5443,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "R96")
 					(unit 1)
 				)
@@ -4802,7 +5522,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "#PWR0185")
 					(unit 1)
 				)
@@ -4882,7 +5602,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "D11")
 					(unit 1)
 				)
@@ -5000,7 +5720,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "RV2")
 					(unit 1)
 				)
@@ -5082,7 +5802,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "C74")
 					(unit 1)
 				)
@@ -5164,7 +5884,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "C75")
 					(unit 1)
 				)
@@ -5246,125 +5966,9 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "C79")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "xmitter:CD74HC4050E")
-		(at 76.2 63.5 0)
-		(unit 5)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a60298d6-b93c-42c2-a854-f0fd54a56319")
-		(property "Reference" "U14"
-			(at 76.2 54.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CD74HC4050E"
-			(at 76.2 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "xmitter:DIP-16_W7.62mm"
-			(at 76.2 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/cd74hc4050.pdf"
-			(at 76.2 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Hex non-inverting buffer, HC family (CMOS), 5V tolerant inputs on 3.3V V_DD. Use for logic buffering / level translation / high-impedance isolation."
-			(at 76.2 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "6"
-			(uuid "0b56a2f7-4fc1-4862-abe2-0ebefdca7640")
-		)
-		(pin "12"
-			(uuid "84f5cbec-2256-4900-b0b5-288e3fd9aa2b")
-		)
-		(pin "1"
-			(uuid "26da153e-b1e4-449e-b9ff-f60d863ae5fe")
-		)
-		(pin "14"
-			(uuid "5562be41-8de8-47db-a70d-2bd2f4884a44")
-		)
-		(pin "7"
-			(uuid "a795262c-972b-418d-a403-e2d452ae9f90")
-		)
-		(pin "4"
-			(uuid "4e681df5-22d4-4574-9ad6-0309b813254a")
-		)
-		(pin "2"
-			(uuid "99615060-2ab7-4afe-b614-6446375d7452")
-		)
-		(pin "10"
-			(uuid "c7446e29-14cc-48fb-9eca-c4e8e65b0555")
-		)
-		(pin "5"
-			(uuid "b5bfdb83-6be5-4bbe-89cd-bbb7076429c4")
-		)
-		(pin "9"
-			(uuid "6af2c7de-bf0c-4b57-b93e-2fff2ce12129")
-		)
-		(pin "11"
-			(uuid "37d4e863-a0d8-45fd-abce-8a1b6d3cb012")
-		)
-		(pin "15"
-			(uuid "171a540a-669b-43a6-9aec-53fedc654c19")
-		)
-		(pin "3"
-			(uuid "744c4a2b-ce48-4c63-8168-793096b57bf1")
-		)
-		(pin "8"
-			(uuid "8e66bc2f-eddd-4fc0-bcb7-236df65ba95d")
-		)
-		(instances
-			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
-					(reference "U14")
-					(unit 5)
 				)
 			)
 		)
@@ -5444,7 +6048,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "R92")
 					(unit 1)
 				)
@@ -5522,8 +6126,361 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "#PWR0190")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "xmitter:CD74HC4050E")
+		(at 38.1 132.08 0)
+		(unit 7)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a802cefd-bdfe-492f-89b1-d1c52737bd76")
+		(property "Reference" "U1"
+			(at 44.45 130.8099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "CD74HC4050E"
+			(at 44.45 133.3499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "xmitter:DIP-16_W7.62mm"
+			(at 38.1 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/cd74hc4050.pdf"
+			(at 38.1 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Hex non-inverting buffer, HC family (CMOS), 5V tolerant inputs on 3.3V V_DD. Use for logic buffering / level translation / high-impedance isolation."
+			(at 38.1 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "7f42a788-3949-4c69-a714-34fdb2bbabab")
+		)
+		(pin "11"
+			(uuid "51bdd450-a6b7-4ebb-be01-2a29b0123463")
+		)
+		(pin "3"
+			(uuid "34fd38fa-cf9e-4b24-b4b8-0c295cbb45e0")
+		)
+		(pin "1"
+			(uuid "094cd2c3-8012-4345-8683-c7214c4b2f24")
+		)
+		(pin "14"
+			(uuid "2395ecfb-b653-4a0c-a80f-5f530ad400ff")
+		)
+		(pin "6"
+			(uuid "4512a5a0-2704-490b-8d8d-13641fc85e15")
+		)
+		(pin "5"
+			(uuid "697888cd-4cdf-4700-bbf3-d7df1666342a")
+		)
+		(pin "9"
+			(uuid "ea9c1c09-6fbc-4dde-8333-7d36d8fac2e1")
+		)
+		(pin "4"
+			(uuid "f064ae8e-3e21-4872-ae37-f729d2006f56")
+		)
+		(pin "15"
+			(uuid "e9ec041c-c416-4bac-a93f-d880498a0997")
+		)
+		(pin "12"
+			(uuid "40b905a8-24ac-4253-9b23-051e57fe68e4")
+		)
+		(pin "10"
+			(uuid "d4b92f1a-31c5-4a35-a1e1-176eb2d92769")
+		)
+		(pin "2"
+			(uuid "85483294-41c7-4d77-abdb-42dfe54ea2fd")
+		)
+		(pin "8"
+			(uuid "0536a71c-00bd-41cb-84ff-2d3fcdbd46cf")
+		)
+		(instances
+			(project "metro_shield"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
+					(reference "U1")
+					(unit 7)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 38.1 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b237c4a4-b013-4b94-aec1-42e38408c13b")
+		(property "Reference" "#PWR08"
+			(at 38.1 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 36.576 113.792 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 38.1 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d87ee581-f612-43ef-8f3a-f2a9598d5074")
+		)
+		(instances
+			(project "metro_shield"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "xmitter:GND")
+		(at 21.59 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b240275c-d196-46ca-ad19-eb891eb822da")
+		(property "Reference" "#PWR04"
+			(at 21.59 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 21.59 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 21.59 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 21.59 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Project-local GND with hidden Value text (see xmitter.kicad_sym)"
+			(at 21.59 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "77aff609-96ba-458c-afb1-034ac1ca0b3a")
+		)
+		(instances
+			(project "metro_shield"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "xmitter:GND")
+		(at 21.59 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b36869bb-d1f1-482b-88a9-79f9ab69fd70")
+		(property "Reference" "#PWR05"
+			(at 21.59 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 21.59 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 21.59 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 21.59 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Project-local GND with hidden Value text (see xmitter.kicad_sym)"
+			(at 21.59 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "52fe4046-264d-44d3-86cc-0d620440d2c3")
+		)
+		(instances
+			(project "metro_shield"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -5602,125 +6559,9 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "R86")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "xmitter:CD74HC4050E")
-		(at 76.2 46.99 0)
-		(unit 3)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b8fdd84c-65d3-4232-a0aa-169c63e5a403")
-		(property "Reference" "U14"
-			(at 76.2 38.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CD74HC4050E"
-			(at 76.2 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "xmitter:DIP-16_W7.62mm"
-			(at 76.2 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/cd74hc4050.pdf"
-			(at 76.2 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Hex non-inverting buffer, HC family (CMOS), 5V tolerant inputs on 3.3V V_DD. Use for logic buffering / level translation / high-impedance isolation."
-			(at 76.2 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "6"
-			(uuid "593537ea-4d65-4714-b71f-da5c119c90ba")
-		)
-		(pin "12"
-			(uuid "b577a2f4-9f70-4f7d-b1cd-836170bc2b5a")
-		)
-		(pin "1"
-			(uuid "26da153e-b1e4-449e-b9ff-f60d863ae5fa")
-		)
-		(pin "14"
-			(uuid "5562be41-8de8-47db-a70d-2bd2f4884a40")
-		)
-		(pin "7"
-			(uuid "b503ec26-c2e1-4421-81ed-c30d54c11eaa")
-		)
-		(pin "4"
-			(uuid "4e681df5-22d4-4574-9ad6-0309b8132546")
-		)
-		(pin "2"
-			(uuid "99615060-2ab7-4afe-b614-6446375d744e")
-		)
-		(pin "10"
-			(uuid "c7446e29-14cc-48fb-9eca-c4e8e65b0551")
-		)
-		(pin "5"
-			(uuid "b5bfdb83-6be5-4bbe-89cd-bbb7076429c0")
-		)
-		(pin "9"
-			(uuid "6af2c7de-bf0c-4b57-b93e-2fff2ce12125")
-		)
-		(pin "11"
-			(uuid "d9df02a9-5d97-4c33-acd4-20d1da94f675")
-		)
-		(pin "15"
-			(uuid "171a540a-669b-43a6-9aec-53fedc654c15")
-		)
-		(pin "3"
-			(uuid "744c4a2b-ce48-4c63-8168-793096b57bed")
-		)
-		(pin "8"
-			(uuid "8e66bc2f-eddd-4fc0-bcb7-236df65ba959")
-		)
-		(instances
-			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
-					(reference "U14")
-					(unit 3)
 				)
 			)
 		)
@@ -5797,9 +6638,125 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "#PWR0191")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "xmitter:CD74HC4050E")
+		(at 29.21 44.45 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cd7460b6-7768-4277-9a18-0d1f718a0730")
+		(property "Reference" "U1"
+			(at 29.21 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CD74HC4050E"
+			(at 29.21 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "xmitter:DIP-16_W7.62mm"
+			(at 29.21 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/cd74hc4050.pdf"
+			(at 29.21 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Hex non-inverting buffer, HC family (CMOS), 5V tolerant inputs on 3.3V V_DD. Use for logic buffering / level translation / high-impedance isolation."
+			(at 29.21 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "7f42a788-3949-4c69-a714-34fdb2bbabac")
+		)
+		(pin "11"
+			(uuid "51bdd450-a6b7-4ebb-be01-2a29b0123464")
+		)
+		(pin "3"
+			(uuid "34fd38fa-cf9e-4b24-b4b8-0c295cbb45e1")
+		)
+		(pin "1"
+			(uuid "094cd2c3-8012-4345-8683-c7214c4b2f25")
+		)
+		(pin "14"
+			(uuid "2395ecfb-b653-4a0c-a80f-5f530ad40100")
+		)
+		(pin "6"
+			(uuid "4512a5a0-2704-490b-8d8d-13641fc85e16")
+		)
+		(pin "5"
+			(uuid "697888cd-4cdf-4700-bbf3-d7df1666342b")
+		)
+		(pin "9"
+			(uuid "ea9c1c09-6fbc-4dde-8333-7d36d8fac2e2")
+		)
+		(pin "4"
+			(uuid "f064ae8e-3e21-4872-ae37-f729d2006f57")
+		)
+		(pin "15"
+			(uuid "e9ec041c-c416-4bac-a93f-d880498a0998")
+		)
+		(pin "12"
+			(uuid "40b905a8-24ac-4253-9b23-051e57fe68e5")
+		)
+		(pin "10"
+			(uuid "d4b92f1a-31c5-4a35-a1e1-176eb2d9276a")
+		)
+		(pin "2"
+			(uuid "85483294-41c7-4d77-abdb-42dfe54ea2fe")
+		)
+		(pin "8"
+			(uuid "0536a71c-00bd-41cb-84ff-2d3fcdbd46d0")
+		)
+		(instances
+			(project "metro_shield"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
+					(reference "U1")
+					(unit 5)
 				)
 			)
 		)
@@ -5879,7 +6836,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "R94")
 					(unit 1)
 				)
@@ -5958,7 +6915,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "#PWR0141")
 					(unit 1)
 				)
@@ -6038,8 +6995,87 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "R90")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "xmitter:GND")
+		(at 38.1 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e649d20b-bc4d-424b-a47b-3b140eeda43d")
+		(property "Reference" "#PWR06"
+			(at 38.1 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.1 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Project-local GND with hidden Value text (see xmitter.kicad_sym)"
+			(at 38.1 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c5b8f9b4-137e-4714-aa07-7f48d3d015c2")
+		)
+		(instances
+			(project "metro_shield"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -6117,7 +7153,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "#PWR0151")
 					(unit 1)
 				)
@@ -6199,7 +7235,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "C76")
 					(unit 1)
 				)
@@ -6281,7 +7317,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "J4")
 					(unit 1)
 				)
@@ -6363,7 +7399,7 @@
 		)
 		(instances
 			(project "metro_shield"
-				(path "/f83a180d-5227-4206-adbe-e411a2fb439b/500b86f4-2bcb-404e-a108-838058ea08ce"
+				(path "/7b9fe991-54d6-43c4-a637-0ed9ee982c42/500b86f4-2bcb-404e-a108-838058ea08ce"
 					(reference "D10")
 					(unit 1)
 				)
